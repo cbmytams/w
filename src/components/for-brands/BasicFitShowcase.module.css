@@ -1,9 +1,9 @@
 .case {
   --basic-paper: #f5f5f2;
-  --basic-ink: #151916;
+  --basic-ink: #19201e;
   --basic-muted: #6c706b;
-  --basic-rule: #15191624;
-  --basic-accent: #e34b2d;
+  --basic-rule: #19201e24;
+  --basic-accent: #c94426;
   background: var(--basic-paper);
   color: var(--basic-ink);
   padding: 34px 6% 38px;
@@ -45,7 +45,7 @@
   position: relative;
   width: min(360px, 100%);
   height: clamp(82px, 7.8vw, 118px);
-  filter: drop-shadow(0 14px 26px #e34b2d14);
+  filter: drop-shadow(0 14px 26px #c9442614);
 }
 
 .brandLogo img {
@@ -124,7 +124,7 @@
   background: #111411;
   color: white;
   isolation: isolate;
-  box-shadow: 0 22px 50px #15191618;
+  box-shadow: 0 22px 50px #19201e18;
 }
 
 .previewCard::after {
@@ -135,7 +135,7 @@
   pointer-events: none;
   background:
     linear-gradient(180deg, #0000003a 0%, transparent 34%, #000000d9 100%),
-    linear-gradient(90deg, transparent 0%, #e34b2d1f 100%);
+    linear-gradient(90deg, transparent 0%, #c944261f 100%);
 }
 
 .video {
@@ -259,7 +259,7 @@
 .footer span + span::before {
   content: "/";
   margin-right: 18px;
-  color: #15191673;
+  color: #19201e73;
 }
 
 .footer small {

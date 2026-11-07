@@ -1,7 +1,7 @@
 .story {
   --font-heading: var(--font-outfit);
   --book-paper: #f5f5f2;
-  --book-ink: #161918;
+  --book-ink: #19201e;
   --book-accent: #f45a32;
   --book-white: #f5f5ef;
   --book-muted: #b6bbb5;
@@ -47,7 +47,7 @@
   margin: 0 0 28px;
 }
 .intro h1 span {
-  color: #d74624;
+  color: #c94426;
 }
 .intro p {
   font-size: 17px;

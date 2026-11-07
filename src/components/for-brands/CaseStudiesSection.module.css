@@ -1,7 +1,7 @@
 .section {
   --case-ink: #121513;
   --case-paper: #f5f5f2;
-  --case-accent: #ff663d;
+  --case-accent: #f45a32;
   --case-rule: #ffffff28;
   background: var(--case-ink);
   color: var(--case-paper);

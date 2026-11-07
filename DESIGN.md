@@ -15,6 +15,15 @@ Couverture fermée sur fond minéral, ouverture vers une scène anthracite, quat
 - Accent vermillon `#f45a32` pour la progression, les sceaux et les chiffres, jamais pour de grandes surfaces.
 - Les images apportent leur propre couleur; leurs zones de texte reçoivent une ombre lisible, sans filtre opaque uniforme.
 
+### Charte graphique v1 (7 novembre 2026)
+
+Trois oranges, chacun selon le fond. N'en introduire aucun autre.
+
+- `#c94426`, orange Wafia sur fond clair. Titres, chiffres, aplats, éléments graphiques. Contraste 4,4:1 sur ivoire.
+- `#c23a1f`, orange texte sur fond clair. Petits textes et liens. Contraste 4,9:1 sur ivoire.
+- `#f45a32`, orange sur fond sombre (`#121513`, `#101311`, couverture du dossier). Contraste 5,6:1.
+- Encre unique `#19201e`. Les noirs `#161918` et `#151916` sont abandonnés, ainsi que les oranges `#d74624`, `#e34b2d`, `#ff663d` et `#f97316`.
+
 ## Typographie
 
 Outfit pour les titres et grands chiffres; Plus Jakarta Sans pour la lecture. Titres courts et directs, phrases de campagne concrètes, libellés en petites capitales. Aucun crénage négatif. Les vrais chiffres du projet restent associés à leur unité.
