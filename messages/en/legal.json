@@ -19,7 +19,7 @@
       "title": "Legal notice",
       "description": "Publisher, hosting and intellectual property of the Wafia website.",
       "lede": "The publisher and host of the wafia.fr website.",
-      "updatedAt": "September 22, 2026",
+      "updatedAt": "December 19, 2026",
       "sections": [
         {
           "title": "Publisher",
@@ -29,11 +29,11 @@
               "items": [
                 {
                   "label": "Company",
-                  "value": "Wafia Agency SASU"
+                  "value": "WAFIA (SASU)"
                 },
                 {
                   "label": "Registered office",
-                  "value": "Villeneuve-le-Roi, 94290 — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
                 },
                 {
                   "label": "Trade and Companies Register (RCS)",
@@ -54,6 +54,10 @@
                 {
                   "label": "Contact",
                   "value": "contact@wafia.fr"
+                },
+                {
+                  "label": "Phone",
+                  "value": "+33 7 67 36 74 70"
                 }
               ]
             }
@@ -86,7 +90,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The site’s content, its logo and the Wafia brand are protected by intellectual property law. Any reproduction or use without the prior written authorization of Wafia Agency is prohibited."
+              "text": "The site’s content, its logo and the Wafia brand are protected by intellectual property law. Any reproduction or use without the prior written authorization of WAFIA is prohibited."
             }
           ]
         }
@@ -95,8 +99,8 @@
     "privacy": {
       "title": "Privacy policy",
       "description": "How your personal data is collected, used and protected on the Wafia website.",
-      "lede": "How Wafia Agency processes the data submitted through wafia.fr.",
-      "updatedAt": "September 22, 2026",
+      "lede": "How WAFIA processes the data submitted through wafia.fr.",
+      "updatedAt": "December 19, 2026",
       "sections": [
         {
           "title": "Data controller",
@@ -106,11 +110,11 @@
               "items": [
                 {
                   "label": "Company",
-                  "value": "Wafia Agency SASU"
+                  "value": "WAFIA (SASU)"
                 },
                 {
                   "label": "Registered office",
-                  "value": "Villeneuve-le-Roi, 94290 — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
                 },
                 {
                   "label": "Contact",
@@ -152,7 +156,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Contact data is kept for 3 years from the last exchange, and applications for 2 years. The data is intended for the teams of Wafia Agency and its subcontractors: OVH (hosting), Sentry (technical error monitoring) and Upstash (form protection). Some of them may be located outside the European Union, under the European Commission’s standard contractual clauses."
+              "text": "Contact data is kept for 3 years from the last exchange, and applications for 2 years. The data is intended for the teams of WAFIA and its subcontractors: OVH (hosting), Sentry (technical error monitoring) and Upstash (form protection). Some of them may be located outside the European Union, under the European Commission’s standard contractual clauses."
             }
           ]
         },
@@ -180,7 +184,7 @@
       "title": "Cookie policy",
       "description": "Information about the cookies used on the Wafia website and how to manage them.",
       "lede": "The cookies set on wafia.fr and how to manage them.",
-      "updatedAt": "September 22, 2026",
+      "updatedAt": "December 19, 2026",
       "sections": [
         {
           "title": "What is a cookie?",
@@ -196,13 +200,12 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "No advertising cookies or social network pixels are set on wafia.fr."
+              "text": "No advertising cookies, social network pixels or audience measurement tools are set on wafia.fr."
             },
             {
               "type": "list",
               "items": [
-                "Sentry — technical error detection, session duration.",
-                "Google Analytics — audience measurement, loaded only after your consent."
+                "Sentry — technical error detection, session duration."
               ]
             }
           ]

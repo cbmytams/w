@@ -1,0 +1,4 @@
+Contact: mailto:contact@wafia.fr
+Expires: 2027-11-30T23:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://wafia.fr/.well-known/security.txt

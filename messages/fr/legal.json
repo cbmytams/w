@@ -19,7 +19,7 @@
       "title": "Mentions légales",
       "description": "Éditeur, hébergement et propriété intellectuelle du site Wafia.",
       "lede": "L'éditeur et l'hébergeur du site wafia.fr.",
-      "updatedAt": "22 septembre 2026",
+      "updatedAt": "19 décembre 2026",
       "sections": [
         {
           "title": "Éditeur",
@@ -29,11 +29,11 @@
               "items": [
                 {
                   "label": "Société",
-                  "value": "Wafia Agency SASU"
+                  "value": "WAFIA (SASU)"
                 },
                 {
                   "label": "Siège social",
-                  "value": "Villeneuve-le-Roi, 94290 — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
                 },
                 {
                   "label": "RCS",
@@ -54,6 +54,10 @@
                 {
                   "label": "Contact",
                   "value": "contact@wafia.fr"
+                },
+                {
+                  "label": "Téléphone",
+                  "value": "+33 7 67 36 74 70"
                 }
               ]
             }
@@ -86,7 +90,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Les contenus du site, son logo et la marque Wafia sont protégés par le droit de la propriété intellectuelle. Toute reproduction ou exploitation sans autorisation écrite préalable de Wafia Agency est interdite."
+              "text": "Les contenus du site, son logo et la marque Wafia sont protégés par le droit de la propriété intellectuelle. Toute reproduction ou exploitation sans autorisation écrite préalable de WAFIA est interdite."
             }
           ]
         }
@@ -95,8 +99,8 @@
     "privacy": {
       "title": "Politique de confidentialité",
       "description": "Collecte, utilisation et protection de vos données personnelles sur le site Wafia.",
-      "lede": "Comment Wafia Agency traite les données transmises via wafia.fr.",
-      "updatedAt": "22 septembre 2026",
+      "lede": "Comment WAFIA traite les données transmises via wafia.fr.",
+      "updatedAt": "19 décembre 2026",
       "sections": [
         {
           "title": "Responsable du traitement",
@@ -106,11 +110,11 @@
               "items": [
                 {
                   "label": "Société",
-                  "value": "Wafia Agency SASU"
+                  "value": "WAFIA (SASU)"
                 },
                 {
                   "label": "Siège social",
-                  "value": "Villeneuve-le-Roi, 94290 — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
                 },
                 {
                   "label": "Contact",
@@ -152,7 +156,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Les données de contact sont conservées 3 ans à compter du dernier échange, les candidatures 2 ans. Elles sont destinées aux équipes de Wafia Agency et à ses sous-traitants : OVH (hébergement), Sentry (surveillance des erreurs techniques) et Upstash (protection des formulaires). Certains peuvent être situés hors de l'Union européenne, dans le cadre des clauses contractuelles types de la Commission européenne."
+              "text": "Les données de contact sont conservées 3 ans à compter du dernier échange, les candidatures 2 ans. Elles sont destinées aux équipes de WAFIA et à ses sous-traitants : OVH (hébergement), Sentry (surveillance des erreurs techniques) et Upstash (protection des formulaires). Certains peuvent être situés hors de l'Union européenne, dans le cadre des clauses contractuelles types de la Commission européenne."
             }
           ]
         },
@@ -180,7 +184,7 @@
       "title": "Politique de cookies",
       "description": "Informations sur les cookies utilisés par le site Wafia et sur leur gestion.",
       "lede": "Les cookies déposés sur wafia.fr et la façon de les gérer.",
-      "updatedAt": "22 septembre 2026",
+      "updatedAt": "19 décembre 2026",
       "sections": [
         {
           "title": "Qu'est-ce qu'un cookie ?",
@@ -196,13 +200,12 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Aucun cookie publicitaire ni pixel de réseau social n'est déposé sur wafia.fr."
+              "text": "Aucun cookie publicitaire, pixel de réseau social ni outil de mesure d'audience n'est déposé sur wafia.fr."
             },
             {
               "type": "list",
               "items": [
-                "Sentry — détection des erreurs techniques, durée de session.",
-                "Google Analytics — mesure d'audience, chargé uniquement après votre consentement."
+                "Sentry — détection des erreurs techniques, durée de session."
               ]
             }
           ]
