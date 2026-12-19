@@ -17,7 +17,7 @@
   "documents": {
     "mentions": {
       "title": "法律声明",
-      "description": "Wafia网站的发布方、托管服务与知识产权信息。",
+      "description": "wafia网站的发布方、托管服务与知识产权信息。",
       "lede": "wafia.fr网站的发布方与托管方。",
       "updatedAt": "2026年12月19日",
       "sections": [
@@ -90,7 +90,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "本网站的内容、标志及Wafia品牌均受知识产权法保护。未经WAFIA事先书面许可，禁止任何复制或使用。"
+              "text": "本网站的内容、标志及wafia品牌均受知识产权法保护。未经WAFIA事先书面许可，禁止任何复制或使用。"
             }
           ]
         }
@@ -98,7 +98,7 @@
     },
     "privacy": {
       "title": "隐私政策",
-      "description": "Wafia网站上您的个人数据的收集、使用与保护。",
+      "description": "wafia网站上您的个人数据的收集、使用与保护。",
       "lede": "WAFIA如何处理通过wafia.fr提交的数据。",
       "updatedAt": "2026年12月19日",
       "sections": [
@@ -182,7 +182,7 @@
     },
     "cookies": {
       "title": "Cookie政策",
-      "description": "关于Wafia网站所用Cookie及其管理方式的说明。",
+      "description": "关于wafia网站所用Cookie及其管理方式的说明。",
       "lede": "wafia.fr上设置的Cookie及其管理方式。",
       "updatedAt": "2026年12月19日",
       "sections": [

@@ -17,7 +17,7 @@
   "documents": {
     "mentions": {
       "title": "Legal notice",
-      "description": "Publisher, hosting and intellectual property of the Wafia website.",
+      "description": "Publisher, hosting and intellectual property of the wafia website.",
       "lede": "The publisher and host of the wafia.fr website.",
       "updatedAt": "December 19, 2026",
       "sections": [
@@ -90,7 +90,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "The site’s content, its logo and the Wafia brand are protected by intellectual property law. Any reproduction or use without the prior written authorization of WAFIA is prohibited."
+              "text": "The site’s content, its logo and the wafia brand are protected by intellectual property law. Any reproduction or use without the prior written authorization of WAFIA is prohibited."
             }
           ]
         }
@@ -98,7 +98,7 @@
     },
     "privacy": {
       "title": "Privacy policy",
-      "description": "How your personal data is collected, used and protected on the Wafia website.",
+      "description": "How your personal data is collected, used and protected on the wafia website.",
       "lede": "How WAFIA processes the data submitted through wafia.fr.",
       "updatedAt": "December 19, 2026",
       "sections": [
@@ -182,7 +182,7 @@
     },
     "cookies": {
       "title": "Cookie policy",
-      "description": "Information about the cookies used on the Wafia website and how to manage them.",
+      "description": "Information about the cookies used on the wafia website and how to manage them.",
       "lede": "The cookies set on wafia.fr and how to manage them.",
       "updatedAt": "December 19, 2026",
       "sections": [

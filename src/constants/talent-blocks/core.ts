@@ -3,7 +3,7 @@ export const TALENT_HERO = {
   title: "Votre talent.",
   titleHighlight: "mérite une structure.",
   subtitle:
-    "Wafia accompagne les créateurs, artistes, comédiens, musiciens et profils hybrides quand l'image, les projets, les revenus et les droits doivent enfin tenir dans le même cadre.",
+    "wafia accompagne les créateurs, artistes, comédiens, musiciens et profils hybrides quand l'image, les projets, les revenus et les droits doivent enfin tenir dans le même cadre.",
   ctaPrimary: "Nous contacter",
   ctaSecondary: "Notre approche",
   callsAvailable: 0,

@@ -1,7 +1,7 @@
 {
   "ogLocale": "en_US",
   "site": {
-    "title": "Wafia | Influence, Talent & Studio",
+    "title": "wafia | Influence, Talent & Studio",
     "description": "Hybrid agency: influencer marketing, 360° talent management, creative studio and strategy. Structured campaigns, structured talent, production you can reuse.",
     "keywords": [
       "influencer marketing",
@@ -13,9 +13,9 @@
     ]
   },
   "home": {
-    "title": "Wafia | Influencer marketing agency for brands",
-    "description": "Wafia structures brand influencer campaigns: strategy, creator casting, studio production, paid distribution and reporting. Campaigns built as brand assets.",
-    "shortDescription": "Wafia structures brand influencer campaigns: strategy, creator casting, studio production, paid distribution and reporting.",
+    "title": "wafia | Influencer marketing agency for brands",
+    "description": "wafia structures brand influencer campaigns: strategy, creator casting, studio production, paid distribution and reporting. Campaigns built as brand assets.",
+    "shortDescription": "wafia structures brand influencer campaigns: strategy, creator casting, studio production, paid distribution and reporting.",
     "breadcrumb": "Home"
   }
 }

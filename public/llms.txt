@@ -1,4 +1,4 @@
-# Wafia
+# wafia
 > Agence d'influence pour les marques : stratégie, casting créateurs, production studio, diffusion paid et reporting.
 > Canonical source: https://wafia.fr
 > Languages: fr-FR (default), en (/en)

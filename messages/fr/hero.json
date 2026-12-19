@@ -1,8 +1,8 @@
 {
-  "sectionLabel": "Wafia, du premier brief à la diffusion",
+  "sectionLabel": "wafia, du premier brief à la diffusion",
   "intro": {
     "title": "Des campagnes<br></br>créateurs<br></br><accent>structurées.</accent>",
-    "text": "Une idée juste. Les bons créateurs. Des contenus qui restent. Wafia réunit influence, création, production et ads pour faire avancer votre marque.",
+    "text": "Une idée juste. Les bons créateurs. Des contenus qui restent. wafia réunit influence, création, production et ads pour faire avancer votre marque.",
     "seeWork": "Voir nos réalisations",
     "openBook": "Ouvrir le dossier",
     "disciplines": ["Influence", "Création", "Production", "Ads"]
@@ -12,7 +12,7 @@
     "tagline": "Des idées à leur diffusion."
   },
   "bookHeader": {
-    "title": "Le dossier Wafia"
+    "title": "Le dossier wafia"
   },
   "panel": {
     "ariaLabel": "Nos expertises",

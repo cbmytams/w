@@ -18,6 +18,6 @@ export const TALENT_FAQ = [
   },
   {
     q: "Quelle différence avec une agence classique ?",
-    a: "Une agence classique cherche souvent l'opportunité suivante. Wafia construit l'architecture autour du talent : image, offres, revenus, droits, production, équipe et autonomie.",
+    a: "Une agence classique cherche souvent l'opportunité suivante. wafia construit l'architecture autour du talent : image, offres, revenus, droits, production, équipe et autonomie.",
   },
 ] as const;

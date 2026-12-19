@@ -1,8 +1,8 @@
 {
-  "sectionLabel": "Wafia，从第一份需求简报到内容传播",
+  "sectionLabel": "wafia，从第一份需求简报到内容传播",
   "intro": {
     "title": "创作者<br></br>营销活动，<br></br><accent>结构清晰。</accent>",
-    "text": "恰当的创意，合适的创作者，能长久留存的内容。Wafia将达人营销、创意、制作与广告融为一体，助力您的品牌向前发展。",
+    "text": "恰当的创意，合适的创作者，能长久留存的内容。wafia将达人营销、创意、制作与广告融为一体，助力您的品牌向前发展。",
     "seeWork": "查看我们的作品",
     "openBook": "翻开手册",
     "disciplines": ["达人营销", "创意", "制作", "广告投放"]
@@ -12,7 +12,7 @@
     "tagline": "从创意到传播。"
   },
   "bookHeader": {
-    "title": "Wafia手册"
+    "title": "wafia手册"
   },
   "panel": {
     "ariaLabel": "我们的专业能力",

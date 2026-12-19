@@ -14,8 +14,8 @@
     }
   },
   "common": {
-    "logoAlt": "Wafia",
-    "homeAriaLabel": "Wafia，首页",
+    "logoAlt": "wafia",
+    "homeAriaLabel": "wafia，首页",
     "back": "返回"
   },
   "hub": {

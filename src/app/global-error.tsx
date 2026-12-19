@@ -22,7 +22,7 @@ export default function GlobalError({
   return (
     <html lang="fr">
       <head>
-        <title>Wafia</title>
+        <title>wafia</title>
         <meta name="robots" content="noindex, follow" />
       </head>
       <body className="min-h-screen flex items-center justify-center px-6">
@@ -30,7 +30,7 @@ export default function GlobalError({
           id="main-content"
           className="max-w-lg rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm"
         >
-          <h1 className="text-2xl font-bold">Wafia</h1>
+          <h1 className="text-2xl font-bold">wafia</h1>
           <p lang="fr" className="mt-3 text-sm text-slate-600">
             Une erreur inattendue est survenue. Réessayez ou revenez plus tard.
           </p>

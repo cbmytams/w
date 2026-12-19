@@ -14,8 +14,8 @@
     }
   },
   "common": {
-    "logoAlt": "Wafia",
-    "homeAriaLabel": "Wafia, home",
+    "logoAlt": "wafia",
+    "homeAriaLabel": "wafia, home",
     "back": "Back"
   },
   "hub": {

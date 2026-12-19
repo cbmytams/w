@@ -1,6 +1,6 @@
 export const TALENT_OS_SYSTEM = {
   id: "os",
-  title: "Wafia OS",
+  title: "wafia OS",
   highlightWord: "OS",
   subtitle: "Votre système de pilotage.",
   description:
@@ -25,7 +25,7 @@ export const TALENT_OS_SYSTEM = {
     },
     {
       title: "Ressources",
-      description: "Accès à toute la base de connaissance Wafia.",
+      description: "Accès à toute la base de connaissance wafia.",
       icon: "📚",
     },
   ],

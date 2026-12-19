@@ -17,7 +17,7 @@
   "documents": {
     "mentions": {
       "title": "Mentions légales",
-      "description": "Éditeur, hébergement et propriété intellectuelle du site Wafia.",
+      "description": "Éditeur, hébergement et propriété intellectuelle du site wafia.",
       "lede": "L'éditeur et l'hébergeur du site wafia.fr.",
       "updatedAt": "19 décembre 2026",
       "sections": [
@@ -90,7 +90,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Les contenus du site, son logo et la marque Wafia sont protégés par le droit de la propriété intellectuelle. Toute reproduction ou exploitation sans autorisation écrite préalable de WAFIA est interdite."
+              "text": "Les contenus du site, son logo et la marque wafia sont protégés par le droit de la propriété intellectuelle. Toute reproduction ou exploitation sans autorisation écrite préalable de WAFIA est interdite."
             }
           ]
         }
@@ -98,7 +98,7 @@
     },
     "privacy": {
       "title": "Politique de confidentialité",
-      "description": "Collecte, utilisation et protection de vos données personnelles sur le site Wafia.",
+      "description": "Collecte, utilisation et protection de vos données personnelles sur le site wafia.",
       "lede": "Comment WAFIA traite les données transmises via wafia.fr.",
       "updatedAt": "19 décembre 2026",
       "sections": [
@@ -182,7 +182,7 @@
     },
     "cookies": {
       "title": "Politique de cookies",
-      "description": "Informations sur les cookies utilisés par le site Wafia et sur leur gestion.",
+      "description": "Informations sur les cookies utilisés par le site wafia et sur leur gestion.",
       "lede": "Les cookies déposés sur wafia.fr et la façon de les gérer.",
       "updatedAt": "19 décembre 2026",
       "sections": [

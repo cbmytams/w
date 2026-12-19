@@ -34,14 +34,14 @@ export const TEAM: TeamMember[] = [
       "350+ collaborations marques",
       "~400 talents activés",
     ],
-    quote: "Wafia n’est pas une agence : c’est une architecture.",
+    quote: "wafia n’est pas une agence : c’est une architecture.",
     longSections: [
       {
         title: "Mon approche",
         text: "Depuis 8 ans, j'observe le marché de l'influence évoluer. J'ai compris que la valeur ne réside pas dans le nombre de followers, mais dans la capacité à créer des écosystèmes durables.",
       },
       {
-        title: "Ce que je construis chez Wafia",
+        title: "Ce que je construis chez wafia",
         bullets: [
           "Stratégie & consulting pour marques et talents",
           "Talent management avec une vision long terme",
@@ -68,7 +68,7 @@ export const TEAM: TeamMember[] = [
     quote: "On ne gère pas des chiffres. On construit des carrières.",
     longSections: [
       {
-        title: "Mon rôle chez Wafia",
+        title: "Mon rôle chez wafia",
         text: "Je pilote la direction artistique et la stratégie des talents, en assurant une cohérence visuelle et narrative pour chacun de nos partenaires.",
       },
       {

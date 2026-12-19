@@ -1,7 +1,7 @@
 {
   "ogLocale": "fr_FR",
   "site": {
-    "title": "Wafia | Influence, Talents & Studio",
+    "title": "wafia | Influence, Talents & Studio",
     "description": "Agence hybride : influence marketing, talent management 360, studio créatif et stratégie. Campagnes cadrées, talents structurés, production exploitable.",
     "keywords": [
       "influence marketing",
@@ -13,9 +13,9 @@
     ]
   },
   "home": {
-    "title": "Wafia | Agence d'influence pour les marques",
-    "description": "Wafia structure les campagnes d'influence des marques : stratégie, casting créateurs, production studio, diffusion paid et reporting. Des campagnes pensées comme des actifs de marque.",
-    "shortDescription": "Wafia structure les campagnes d'influence des marques : stratégie, casting créateurs, production studio, diffusion paid et reporting.",
+    "title": "wafia | Agence d'influence pour les marques",
+    "description": "wafia structure les campagnes d'influence des marques : stratégie, casting créateurs, production studio, diffusion paid et reporting. Des campagnes pensées comme des actifs de marque.",
+    "shortDescription": "wafia structure les campagnes d'influence des marques : stratégie, casting créateurs, production studio, diffusion paid et reporting.",
     "breadcrumb": "Accueil"
   }
 }

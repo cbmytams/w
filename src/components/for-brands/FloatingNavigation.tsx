@@ -204,7 +204,7 @@ export function FloatingNavigation({
       >
         <div className={styles.mobileTop}>
           <span className={styles.logo} id="brands-menu-title">
-            <Image src="/wafia.svg" width={711} height={231} alt="Wafia" />
+            <Image src="/wafia.svg" width={711} height={231} alt="wafia" />
           </span>
           <button autoFocus onClick={closeMenu} aria-label={t("closeMenu")}>
             <X size={25} />

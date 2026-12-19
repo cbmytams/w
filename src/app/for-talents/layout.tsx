@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: sitePaths.forTalents,
   },
   openGraph: {
-    title: "Wafia | Talent Management 360 & Stratégie d'Image",
+    title: "wafia | Talent Management 360 & Stratégie d'Image",
     description:
       "Image, projets, revenus, droits, production et opportunités pour créateurs, artistes, comédiens, musiciens et talents hybrides.",
     url: sitePaths.forTalents,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wafia | Talent Management 360 & Stratégie d'Image",
+    title: "wafia | Talent Management 360 & Stratégie d'Image",
     description:
       "Image, projets, revenus, droits, production et opportunités pour créateurs, artistes, comédiens, musiciens et talents hybrides.",
   },

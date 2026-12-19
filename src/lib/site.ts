@@ -56,8 +56,8 @@ function resolveSiteSocials(): string[] {
 }
 
 export const siteConfig = {
-  name: "Wafia",
-  legalName: "Wafia",
+  name: "wafia",
+  legalName: "WAFIA",
   description:
     "Agence hybride : influence marketing, talent management 360, studio créatif et stratégie. Campagnes cadrées, talents structurés, production exploitable.",
   url: resolveSiteOrigin(),

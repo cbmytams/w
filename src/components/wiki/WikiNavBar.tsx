@@ -106,7 +106,7 @@ export default function WikiNavBar({
           animate={{ opacity: 1, x: 0 }}
           onClick={handleRetour}
           disabled={isTransitioning}
-          aria-label="Retour au site Wafia"
+          aria-label="Retour au site wafia"
           className={`flex items-center gap-2 absolute left-6 bottom-4 z-10 hover:opacity-60 transition-opacity focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 rounded-sm cursor-pointer ${isTransitioning ? "wiki-retour--transitioning pointer-events-none" : ""}`}
           style={{ color: "var(--wiki-ink)" }}
         >
@@ -114,7 +114,7 @@ export default function WikiNavBar({
             <ArrowUp size={20} strokeWidth={1.5} />
           </span>
           <span className="wiki-retour-label text-xs font-mono uppercase tracking-widest hidden sm:block">
-            Retour à Wafia
+            Retour à wafia
           </span>
         </motion.button>
       )}

@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(siteConfig.url),
     title: {
       default: title,
-      template: "%s | Wafia",
+      template: "%s | wafia",
     },
     description,
     keywords: t.raw("site.keywords") as string[],
@@ -54,7 +54,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: siteConfig.ogImage,
           width: 1200,
           height: 630,
-          alt: "Wafia",
+          alt: "wafia",
         },
       ],
     },
