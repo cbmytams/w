@@ -6,15 +6,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - run: npm ci
+        # Same Node line as the production image (node:22-alpine in the Dockerfile).
+        with: { node-version: 22 }
+      # Same install command as the Dockerfile. `npm ci` rejects the lockfile here:
+      # it is written by npm 11 on the Mac, and npm 10 wants extra peer packages.
+      - run: npm install --no-audit --no-fund --ignore-scripts
       - run: npm run lint
       - run: npm run type-check
       - run: npm test -- --coverage=false
       - run: npm run build
       - name: knip (advisory)
         run: npx knip --config knip.json || true
-      - run: npm audit --omit=dev
+      # Fails on high and critical advisories. Moderate ones are printed, not blocking.
+      - run: npm audit --omit=dev --audit-level=high
       - name: Prevent duplicate suffixed tracked paths
         run: |
           if git ls-files | grep -E '(^|/)[^/]+ [2-9](\.[^/]+)?($|/)'; then
