@@ -74,6 +74,10 @@
   max-width: 390px;
   margin: 0;
   font-family: var(--font-outfit), sans-serif;
+  font-variant-ligatures: none;
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
   font-size: clamp(30px, 3.2vw, 46px);
   font-weight: 700;
   line-height: 1.08;
@@ -118,6 +122,9 @@
 .previewCard {
   position: relative;
   display: block;
+  /* Keep each card inside its column: with an aspect ratio, the min-height
+     would otherwise widen it past the track. */
+  justify-self: stretch;
   aspect-ratio: 9 / 16;
   min-height: 390px;
   overflow: hidden;
@@ -400,4 +407,15 @@
     transition: none;
     transform: none;
   }
+}
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.case {
+  --selection-bg: #19201e;
+  --selection-ink: #f5f5f2;
+}
+.previewCard,
+.cta {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
 }

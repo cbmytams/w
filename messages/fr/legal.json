@@ -12,13 +12,13 @@
   },
   "page": {
     "eyebrow": "Document officiel",
-    "updated": "Mise à jour : {date}"
+    "updated": "Mise à jour\u00a0: {date}"
   },
   "documents": {
     "mentions": {
       "title": "Mentions légales",
       "description": "Éditeur, hébergement et propriété intellectuelle du site wafia.",
-      "lede": "L'éditeur et l'hébergeur du site wafia.fr.",
+      "lede": "L’éditeur et l’hébergeur du site wafia.fr.",
       "updatedAt": "19 décembre 2026",
       "sections": [
         {
@@ -33,7 +33,7 @@
                 },
                 {
                   "label": "Siège social",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi, France"
                 },
                 {
                   "label": "RCS",
@@ -75,7 +75,7 @@
                 },
                 {
                   "label": "Adresse",
-                  "value": "2 rue Kellermann, 59100 Roubaix — France"
+                  "value": "2 rue Kellermann, 59100 Roubaix, France"
                 },
                 {
                   "label": "Téléphone",
@@ -114,7 +114,7 @@
                 },
                 {
                   "label": "Siège social",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi, France"
                 },
                 {
                   "label": "Contact",
@@ -129,7 +129,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Uniquement les données nécessaires au traitement de votre demande :"
+              "text": "Uniquement les données nécessaires au traitement de votre demande\u00a0:"
             },
             {
               "type": "list",
@@ -147,7 +147,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Vos données servent à répondre à votre demande de contact ou de devis et à étudier votre candidature (mesures précontractuelles, art. 6.1.b du RGPD), ainsi qu'à assurer la sécurité du site (intérêt légitime, art. 6.1.f du RGPD)."
+              "text": "Vos données servent à répondre à votre demande de contact ou de devis et à étudier votre candidature (mesures précontractuelles, art. 6.1.b du RGPD), ainsi qu’à assurer la sécurité du site (intérêt légitime, art. 6.1.f du RGPD)."
             }
           ]
         },
@@ -156,7 +156,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Les données de contact sont conservées 3 ans à compter du dernier échange, les candidatures 2 ans. Elles sont destinées aux équipes de WAFIA et à ses sous-traitants : OVH (hébergement), Sentry (surveillance des erreurs techniques) et Upstash (protection des formulaires). Certains peuvent être situés hors de l'Union européenne, dans le cadre des clauses contractuelles types de la Commission européenne."
+              "text": "Les données de contact sont conservées 3 ans à compter du dernier échange, les candidatures 2 ans. Elles sont destinées aux équipes de WAFIA et à ses sous-traitants\u00a0: OVH (hébergement), Sentry (surveillance des erreurs techniques) et Upstash (protection des formulaires). Certains peuvent être situés hors de l’Union européenne, dans le cadre des clauses contractuelles types de la Commission européenne."
             }
           ]
         },
@@ -165,7 +165,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Conformément aux articles 15 à 22 du RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition, ainsi que du droit de retirer votre consentement à tout moment. Pour les exercer, écrivez-nous à contact@wafia.fr."
+              "text": "Conformément aux articles 15 à 22 du RGPD, vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation, de portabilité et d’opposition, ainsi que du droit de retirer votre consentement à tout moment. Pour les exercer, écrivez-nous à contact@wafia.fr."
             }
           ]
         },
@@ -187,7 +187,7 @@
       "updatedAt": "19 décembre 2026",
       "sections": [
         {
-          "title": "Qu'est-ce qu'un cookie ?",
+          "title": "Qu’est-ce qu’un cookie\u00a0?",
           "blocks": [
             {
               "type": "paragraph",
@@ -200,12 +200,12 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Aucun cookie publicitaire, pixel de réseau social ni outil de mesure d'audience n'est déposé sur wafia.fr."
+              "text": "Aucun cookie publicitaire, pixel de réseau social ni outil de mesure d’audience n’est déposé sur wafia.fr."
             },
             {
               "type": "list",
               "items": [
-                "Sentry — détection des erreurs techniques, durée de session."
+                "Sentry\u00a0: détection des erreurs techniques, durée de session."
               ]
             }
           ]

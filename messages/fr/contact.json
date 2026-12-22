@@ -5,12 +5,12 @@
       "description": "Parlons de vos objectifs de marque et de croissance."
     },
     "brands": {
-      "title": "Contact Marques",
-      "description": "Parlez-nous de votre campagne créateurs. Réponse sous 24h."
+      "title": "Contact marques",
+      "description": "Parlez-nous de votre campagne créateurs. Réponse sous 24\u00a0h."
     },
     "talents": {
-      "title": "Contact Talents",
-      "description": "Parlez-nous de votre carrière. Réponse sous 24h."
+      "title": "Contact talents",
+      "description": "Parlez-nous de votre carrière. Réponse sous 24\u00a0h."
     }
   },
   "common": {
@@ -21,7 +21,7 @@
   "hub": {
     "eyebrow": "Contact",
     "title": "Parlons de votre projet.",
-    "intro": "Une campagne de marque ou un parcours de talent : choisissez votre entrée, nous revenons vers vous sous 24h.",
+    "intro": "Une campagne de marque ou un parcours de talent\u00a0: choisissez votre entrée, nous revenons vers vous sous 24\u00a0h.",
     "brandsCta": "Je suis une marque",
     "talentsCta": "Je suis un talent"
   },
@@ -29,7 +29,7 @@
     "brands": {
       "eyebrow": "Contact marques",
       "title": "Remplissez le dossier.",
-      "intro": "Le brief qui lance tout : votre marque, vos coordonnées, votre projet. Vous recevez sous 24h un premier cadrage.",
+      "intro": "Le brief qui lance tout\u00a0: votre marque, vos coordonnées, votre projet. Vous recevez sous 24\u00a0h un premier cadrage.",
       "fields": {
         "company": {
           "label": "Entreprise",
@@ -40,7 +40,7 @@
           "placeholder": "Prénom Nom"
         },
         "email": {
-          "label": "Email pro",
+          "label": "E-mail pro",
           "placeholder": "vous@marque.fr"
         },
         "objective": {
@@ -52,7 +52,7 @@
     "talents": {
       "eyebrow": "Contact talents",
       "title": "Remplissez le dossier.",
-      "intro": "Qui vous êtes, où vous suivre, où vous voulez aller. Nous revenons vers vous sous 24h.",
+      "intro": "Qui vous êtes, où vous suivre, où vous voulez aller. Nous revenons vers vous sous 24\u00a0h.",
       "fields": {
         "name": {
           "label": "Nom complet",
@@ -63,7 +63,7 @@
           "placeholder": "@pseudo"
         },
         "email": {
-          "label": "Email",
+          "label": "E-mail",
           "placeholder": "vous@email.fr"
         },
         "objective": {
@@ -74,14 +74,14 @@
     },
     "hint": "20 caractères minimum.",
     "error": "L’envoi a échoué. Vérifiez votre connexion puis réessayez.",
-    "note": "<highlight>Réponse sous 24h.</highlight> Un interlocuteur, pas un tunnel de vente.",
+    "note": "<highlight>Réponse sous 24\u00a0h.</highlight> Un interlocuteur, pas un tunnel de vente.",
     "sending": "Envoi en cours",
     "submit": "Envoyer le dossier",
-    "rgpd": "En envoyant ce dossier, vous acceptez que WAFIA traite vos données pour répondre à votre demande (conservation 3 ans). Droits d’accès, de rectification et de suppression : contact@wafia.fr. <privacy>Politique de confidentialité</privacy>",
+    "rgpd": "En envoyant ce dossier, vous acceptez que WAFIA traite vos données pour répondre à votre demande (conservation 3 ans). Droits d’accès, de rectification et de suppression\u00a0: contact@wafia.fr. <privacy>Politique de confidentialité</privacy>",
     "success": {
       "eyebrow": "Dossier reçu",
       "title": "Merci, c’est bien reçu.",
-      "text": "Nous revenons vers vous sous 24h.",
+      "text": "Nous revenons vers vous sous 24\u00a0h.",
       "back": "Retour"
     }
   }

@@ -1,7 +1,7 @@
 .section {
   --clients-paper: #f5f5ef;
   --clients-ink: #19201e;
-  --clients-rule: #19201e20;
+  --clients-rule: #19201e24;
   --clients-accent: #c94426;
   --clients-gutter: 6%;
   --clients-header-height: 92px;
@@ -13,7 +13,7 @@
   overflow: hidden;
   background: var(--clients-paper);
   color: var(--clients-ink);
-  border-block: 1px solid #19201e1c;
+  border-block: 1px solid #19201e24;
   font-family: var(--font-plus-jakarta), sans-serif;
   letter-spacing: 0;
 }
@@ -37,6 +37,11 @@
   font:
     520 clamp(22px, 2vw, 27px) / 1 var(--font-outfit),
     sans-serif;
+  /* The font shorthand resets the heading rule of globals.css. */
+  font-variant-ligatures: none;
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
   white-space: nowrap;
 }
 

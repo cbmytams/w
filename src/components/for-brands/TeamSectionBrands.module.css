@@ -2,7 +2,7 @@
   --team-paper: #f5f5f2;
   --team-ink: #19201e;
   --team-muted: #5f6561;
-  --team-line: rgb(25 32 30 / 16%);
+  --team-line: #19201e24;
   --team-accent: #c23a1f;
   position: relative;
   overflow: clip;
@@ -10,7 +10,7 @@
   background: var(--team-paper);
   border-block: 1px solid var(--team-line);
   font-family: var(--font-plus-jakarta), sans-serif;
-  scroll-margin-top: 80px;
+  scroll-margin-top: var(--site-header-height);
 }
 
 .inner {

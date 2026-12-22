@@ -10,7 +10,7 @@ export default function NotFoundClient() {
   const t = useTranslations("errors");
 
   return (
-    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#050505] text-white selection:bg-orange-500/30">
+    <main className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden [--selection-bg:#f5f5f2] [--selection-ink:#19201e] bg-[#050505] text-white">
       {/* Background ambient noise/grid */}
       <div className="absolute inset-0 z-0 flex items-center justify-center pointer-events-none">
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] opacity-20"></div>
@@ -70,7 +70,7 @@ export default function NotFoundClient() {
         >
           <OrbLink
             href="/"
-            className="group relative flex w-full sm:w-auto items-center justify-center gap-2 overflow-hidden rounded-full bg-white px-8 py-4 text-sm font-semibold text-black transition-transform hover:scale-105 active:scale-95 shadow-xl shadow-white/5"
+            className="group relative flex w-full sm:w-auto items-center justify-center gap-2 overflow-hidden rounded-full bg-white px-8 py-4 text-sm font-semibold text-black [--selection-bg:#19201e] [--selection-ink:#f5f5f2] transition-transform hover:scale-105 active:scale-95 shadow-xl shadow-white/5"
           >
             <Home className="h-4 w-4" />
             {t("notFound.home")}

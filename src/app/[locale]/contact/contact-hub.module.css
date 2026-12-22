@@ -23,6 +23,8 @@
   display: block;
   height: 26px;
   width: auto;
+  /* wafia.svg keeps 5.09% of empty space on its left: align the drawn letters. */
+  translate: -5.09% 0;
 }
 
 .back {
@@ -33,7 +35,7 @@
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
-  border-bottom: 1px solid rgb(25 32 30 / 16%);
+  border-bottom: 1px solid #19201e24;
   padding-bottom: 3px;
   transition:
     color 0.2s ease,
@@ -41,12 +43,12 @@
 }
 
 .back:hover {
-  color: #c94426;
-  border-color: #c94426;
+  color: #c23a1f;
+  border-color: #c23a1f;
 }
 
 .back:focus-visible {
-  outline: 2px solid #c94426;
+  outline: 2px solid #c23a1f;
   outline-offset: 3px;
 }
 
@@ -59,7 +61,7 @@
 
 .eyebrow {
   margin: 0 0 20px;
-  color: #c94426;
+  color: #c23a1f;
   font-size: 11px;
   font-weight: 760;
   letter-spacing: 0.14em;
@@ -119,13 +121,13 @@
 }
 
 .secondary:hover {
-  border-color: #c94426;
-  color: #c94426;
+  border-color: #c23a1f;
+  color: #c23a1f;
 }
 
 .primary:focus-visible,
 .secondary:focus-visible {
-  outline: 2px solid #c94426;
+  outline: 2px solid #c23a1f;
   outline-offset: 3px;
 }
 
@@ -177,7 +179,7 @@
 }
 
 .locales a:focus-visible {
-  outline: 2px solid #c94426;
+  outline: 2px solid #c23a1f;
   outline-offset: 3px;
 }
 
@@ -207,4 +209,10 @@
   .locales a {
     min-width: 36px;
   }
+}
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.primary {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
 }

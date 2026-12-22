@@ -15,7 +15,7 @@
   --drawer-paper: #f5f5f2;
   --drawer-ink: #19201e;
   --drawer-muted: #626763;
-  --drawer-line: rgb(25 32 30 / 17%);
+  --drawer-line: #19201e24;
   --drawer-accent: #c23a1f;
   position: fixed;
   inset: 0 0 0 auto;
@@ -131,7 +131,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   width: 100%;
-  border: 1px solid #19201e2e;
+  border: 1px solid #19201e24;
 }
 
 .socialLink {
@@ -146,16 +146,16 @@
 }
 
 .socialLink + .socialLink {
-  border-left: 1px solid #19201e2e;
+  border-left: 1px solid #19201e24;
 }
 
 .socialLink:hover {
-  color: #c94426;
-  border-color: #c94426;
+  color: #c23a1f;
+  border-color: #c23a1f;
 }
 
 .socialLink:focus-visible {
-  outline: 2px solid #c94426;
+  outline: 2px solid #c23a1f;
   outline-offset: 2px;
 }
 
@@ -275,4 +275,10 @@
   .drawerCta svg {
     transition: none;
   }
+}
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.drawerCta {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
 }

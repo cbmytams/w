@@ -2,8 +2,9 @@
   --contact-paper: #f5f5ef;
   --contact-ink: #19201e;
   --contact-muted: #515650;
-  --contact-line: rgb(25 32 30 / 16%);
+  --contact-line: #19201e24;
   --contact-accent: #c94426;
+  --contact-accent-text: #c23a1f;
   min-height: 100svh;
   background: var(--contact-paper);
   color: var(--contact-ink);
@@ -28,6 +29,8 @@
   display: block;
   height: 26px;
   width: auto;
+  /* wafia.svg keeps 5.09% of empty space on its left: align the drawn letters. */
+  translate: -5.09% 0;
 }
 
 .back {
@@ -46,8 +49,8 @@
 }
 
 .back:hover {
-  color: var(--contact-accent);
-  border-color: var(--contact-accent);
+  color: var(--contact-accent-text);
+  border-color: var(--contact-accent-text);
 }
 
 .back:focus-visible {
@@ -68,7 +71,7 @@
 
 .eyebrow {
   margin: 0 0 20px;
-  color: var(--contact-accent);
+  color: var(--contact-accent-text);
   font-size: 11px;
   font-weight: 760;
   letter-spacing: 0.14em;
@@ -118,7 +121,7 @@
   font-family: var(--font-outfit), sans-serif;
   font-size: 15px;
   font-weight: 600;
-  color: var(--contact-accent);
+  color: var(--contact-accent-text);
 }
 
 .row label {
@@ -146,7 +149,7 @@
 
 .row input::placeholder,
 .row textarea::placeholder {
-  color: rgb(25 32 30 / 34%);
+  color: #6c706b;
 }
 
 .row input:focus-visible,
@@ -202,7 +205,7 @@
 }
 
 .note span {
-  color: var(--contact-accent);
+  color: var(--contact-accent-text);
 }
 
 .submit {
@@ -416,4 +419,10 @@
   .locales a {
     min-width: 36px;
   }
+}
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.submit {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
 }

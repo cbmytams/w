@@ -3,13 +3,13 @@
   --method-ink: #19201e;
   --method-muted: #515650;
   --method-accent: #c23a1f;
-  --method-rule: #19201e26;
+  --method-rule: #19201e24;
   --method-ease: cubic-bezier(0.22, 1, 0.36, 1);
   background: var(--method-paper);
   color: var(--method-ink);
   font-family: var(--font-plus-jakarta), sans-serif;
   letter-spacing: 0;
-  scroll-margin-top: 100px;
+  scroll-margin-top: var(--site-header-height);
 }
 
 .inner {
@@ -138,6 +138,11 @@
   font:
     650 18px/1.2 var(--font-outfit),
     sans-serif;
+  /* The font shorthand resets the heading rule of globals.css. */
+  font-variant-ligatures: none;
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
   text-transform: uppercase;
 }
 .copy p {
@@ -226,9 +231,6 @@
 }
 
 @media (max-width: 600px) {
-  .section {
-    scroll-margin-top: 84px;
-  }
   .inner {
     padding: 30px 7% 34px;
   }

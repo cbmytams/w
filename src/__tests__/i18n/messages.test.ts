@@ -60,3 +60,25 @@ describe("message catalogues", () => {
     });
   });
 });
+
+/**
+ * French typography. The fonts have no narrow no-break space (U+202F), so the
+ * catalogue uses U+00A0, written as an escape in the JSON files so it stays
+ * visible in a diff.
+ */
+describe("French typography", () => {
+  const RULES: Array<[string, RegExp]> = [
+    ["ordinary space before ? ! ; : »", / [?!;:»]/],
+    ["ordinary space after «", /« /],
+    ["straight apostrophe", /'/],
+    ["number glued to its unit", /\d(?:[hMK]\b|%)/],
+    ["dash used as a separator", / [–—] /],
+  ];
+
+  it.each(files)("%s follows the rules", (file) => {
+    const offences = strings(load(REFERENCE, file)).flatMap((s) =>
+      RULES.filter(([, rule]) => rule.test(s)).map(([name]) => `${name}: ${s}`)
+    );
+    expect(offences).toEqual([]);
+  });
+});

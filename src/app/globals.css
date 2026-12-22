@@ -92,6 +92,34 @@ body {
   position: relative;
 }
 
+/* Height of the fixed site header (FloatingNavigation: 80px + 1px rule, 72px + 1px
+   up to 850px). Anchored sections use it as scroll-margin-top. */
+:root {
+  --site-header-height: 81px;
+}
+
+@media (max-width: 850px) {
+  :root {
+    --site-header-height: 73px;
+  }
+}
+
+/* Brand charter 5.1: no ligatures in headings (Outfit). */
+h1,
+h2,
+h3,
+h4 {
+  font-variant-ligatures: none;
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
+}
+
+/* Running text: avoid a last line made of a single word. */
+:where(p, li, dd, blockquote, figcaption) {
+  text-wrap: pretty;
+}
+
 /* GPU acceleration opt-in for animated layers only */
 .gpu-accelerated {
   transform: translateZ(0);
@@ -718,9 +746,11 @@ body {
   }
 }
 
+/* Selected text: an ink block with ivory text (charter v1.2). A dark surface flips the
+   pair by setting --selection-bg and --selection-ink on itself. */
 ::selection {
-  background: rgba(255, 210, 100, 0.2);
-  color: #fff;
+  background: var(--selection-bg, #19201e);
+  color: var(--selection-ink, #f5f5f2);
 }
 
 /* ============================================

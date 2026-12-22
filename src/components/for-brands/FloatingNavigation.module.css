@@ -6,7 +6,7 @@
   z-index: 60;
   background: var(--nav-paper);
   color: var(--nav-ink);
-  border-bottom: 1px solid #20242016;
+  border-bottom: 1px solid #19201e24;
   transition:
     background-color 240ms,
     color 240ms,
@@ -44,6 +44,8 @@
   display: block;
   width: 100%;
   height: auto;
+  /* wafia.svg keeps 5.09% of empty space on its left: align the drawn letters. */
+  translate: -5.09% 0;
 }
 .header[data-tone="dark"] .logo img {
   filter: invert(1);
@@ -164,7 +166,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #19201e30;
+  border-bottom: 1px solid #19201e24;
 }
 .mobileTop button,
 .menuButton {
@@ -189,7 +191,7 @@
   font-size: 29px;
   line-height: 1.2;
   padding: 23px 0;
-  border-bottom: 1px solid #19201e25;
+  border-bottom: 1px solid #19201e24;
 }
 .mobileLinks a span {
   font:
@@ -249,4 +251,16 @@
   .contact {
     transition: none;
   }
+}
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.header[data-tone="dark"],
+.contact,
+.mobileContact {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
+}
+.header[data-tone="dark"] .contact {
+  --selection-bg: #19201e;
+  --selection-ink: #f5f5f2;
 }

@@ -1,8 +1,8 @@
 .footer {
   --legal-paper: #f5f5ef;
   --legal-ink: #5c615a;
-  --legal-line: rgb(25 32 30 / 12%);
-  --legal-accent: #c94426;
+  --legal-line: #19201e24;
+  --legal-accent: #c23a1f;
   background: var(--legal-paper);
   border-top: 1px solid var(--legal-line);
   font-family: var(--font-plus-jakarta), sans-serif;

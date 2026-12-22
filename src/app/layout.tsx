@@ -121,17 +121,14 @@ export default async function RootLayout({
   return (
     <html
       lang={toLanguageTag(locale)}
-      className="scroll-smooth"
+      className={`${plusJakarta.variable} ${outfit.variable} scroll-smooth`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <head>
         {nonce ? <meta property="csp-nonce" content={nonce} /> : null}
       </head>
-      <body
-        className={`${plusJakarta.variable} ${outfit.variable} antialiased font-sans`}
-        suppressHydrationWarning
-      >
+      <body className="antialiased font-sans" suppressHydrationWarning>
         <GoogleAnalytics />
         <BfCacheScrollRecovery />
         <script

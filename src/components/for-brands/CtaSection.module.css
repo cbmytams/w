@@ -178,3 +178,13 @@
     transition: none;
   }
 }
+
+/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
+.section {
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
+}
+.cta {
+  --selection-bg: #19201e;
+  --selection-ink: #f5f5f2;
+}

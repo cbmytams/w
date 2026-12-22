@@ -1,23 +1,23 @@
 {
-  "title": "Nos réalisations : trois marques, trois terrains d’expression.",
+  "title": "Nos réalisations\u00a0: trois marques, trois terrains d’expression.",
   "viewCase": "Voir le cas client",
   "viewCaseAria": "Voir le cas client {client}",
   "resultsAria": "Résultats {client}",
   "proofHeading": "Cas client",
   "closeAria": "Fermer le cas client",
   "brandMarkAlt": "Logo officiel CJ",
-  "dialogContact": "Et pour votre marque ?",
+  "dialogContact": "Et pour votre marque\u00a0?",
   "studies": [
     {
       "client": "BASIC-FIT",
       "context": "Boost Your Mood / Fitness",
-      "title": "Et toi, comment boostes-tu ton humeur ?",
-      "detail": "Le brief tient en un Reel : une accroche sur l’humeur, la routine d’entraînement, le moment d’après (balade, lecture, repas sain), puis une note inspirante qui invite l’audience à répondre. wafia assure le casting de dix profils lifestyle et fitness, rédige le brief d’intention et laisse chaque créateur l’adapter à son univers : aucune réplique imposée, le hashtag #BoostYourMood comme seul fil rouge. Résultat : des TikTok et Reels crédibles, qui vivent au-delà de la première diffusion et dans lesquels chacun peut se reconnaître.",
+      "title": "Et toi, comment boostes-tu ton humeur\u00a0?",
+      "detail": "Le brief tient en un Reel\u00a0: une accroche sur l’humeur, la routine d’entraînement, le moment d’après (balade, lecture, repas sain), puis une note inspirante qui invite l’audience à répondre. wafia assure le casting de dix profils lifestyle et fitness, rédige le brief d’intention et laisse chaque créateur l’adapter à son univers\u00a0: aucune réplique imposée, le hashtag #BoostYourMood comme seul fil rouge. Résultat\u00a0: des TikTok et Reels crédibles, qui vivent au-delà de la première diffusion et dans lesquels chacun peut se reconnaître.",
       "scope": "Campagne Boost Your Mood · Casting de 10 créateurs · Brief créatif · TikTok & Reels",
       "proof": [
         { "value": "10", "label": "créateurs activés" },
-        { "value": "6M", "label": "vues organiques" },
-        { "value": "21,44%", "label": "d’engagement" }
+        { "value": "6\u00a0M", "label": "vues organiques" },
+        { "value": "21,44\u00a0%", "label": "d’engagement" }
       ]
     },
     {
@@ -31,7 +31,7 @@
       "scope": "Activation de créateurs · Couverture événementielle · Contenus sociaux",
       "proof": [
         { "value": "67", "label": "créateurs mobilisés" },
-        { "value": "11M", "label": "impressions" },
+        { "value": "11\u00a0M", "label": "impressions" },
         { "value": "+150", "label": "contenus" }
       ]
     },
@@ -40,7 +40,7 @@
       "subtitle": "50e ÉDITION",
       "context": "Couverture média / Paris Expo",
       "title": "Le salon se vit sur place. Et bien au-delà.",
-      "description": "Quatre jours au rythme du salon : interviews, innovations et formats courts. Une couverture pensée pour faire vivre l’événement sur les réseaux.",
+      "description": "Quatre jours au rythme du salon\u00a0: interviews, innovations et formats courts. Une couverture pensée pour faire vivre l’événement sur les réseaux.",
       "imageAlt": "Révélation automobile photographiée par le public au salon EQUIP AUTO Paris",
       "detail": "À Paris Expo, wafia déploie un dispositif média et campagne pour couvrir les innovations du salon en temps réel. Une content factory réunit 23 créateurs et journalistes autour d’interviews, de live et de formats courts. L’approche newsroom relie les temps forts sur place aux usages des réseaux sociaux, pour parler aux professionnels comme au grand public.",
       "scope": "Dispositif média & campagne · Interviews · Content factory · Live",
@@ -53,21 +53,21 @@
   ],
   "showcase": {
     "kicker": "Production créateur",
-    "previewCount": "{count} previews",
+    "previewCount": "{count} extraits",
     "heading": "BASIC-FIT",
     "title": "Du contenu qui fait bouger les lignes.",
-    "description": "Campagne Boost Your Mood : dix créateurs racontent comment le sport change leur humeur, pour engager une nouvelle génération autour du sport au quotidien.",
+    "description": "Campagne Boost Your Mood\u00a0: dix créateurs racontent comment le sport change leur humeur, pour engager une nouvelle génération autour du sport au quotidien.",
     "ctaAria": "Voir le cas client Basic-Fit",
-    "railAria": "Previews vidéo Basic-Fit",
+    "railAria": "Extraits vidéo Basic-Fit",
     "services": ["Influence", "Création", "Production", "Ads"],
     "tagline": "Des idées à leur diffusion.",
     "followersLabel": "{followers} abonnés",
     "profileAria": "Voir le profil TikTok {handle} de {talent}",
     "previews": [
-      { "followers": "5,8M" },
-      { "followers": "1,6M" },
-      { "followers": "2M" },
-      { "followers": "256K" }
+      { "followers": "5,8\u00a0M" },
+      { "followers": "1,6\u00a0M" },
+      { "followers": "2\u00a0M" },
+      { "followers": "256\u00a0k" }
     ]
   }
 }
