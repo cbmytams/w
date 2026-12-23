@@ -81,7 +81,8 @@
 }
 .coverNote {
   position: absolute;
-  bottom: 15%;
+  /* On a low window, never closer than 20px to the rule below (65px of bar, 5% of margin). */
+  bottom: max(15%, calc(5% + 85px));
   left: var(--w-gutter);
   display: flex;
   gap: 24px;
@@ -175,8 +176,17 @@
   }
 }
 .chapterNav button[aria-current] {
+  position: relative;
   border-bottom-color: var(--book-white);
-  box-shadow: 0 1px 0 var(--book-white);
+}
+/* Second pixel of the rule. Not a shadow: between two pixels, a shadow drew two hairlines
+   up the sides of the button. */
+.chapterNav button[aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -2px;
+  height: 1px;
+  background: var(--book-white);
 }
 .chapterNav button[aria-current] svg {
   opacity: 1;
@@ -231,11 +241,36 @@
   align-items: center;
   gap: 12px;
   min-height: 44px;
+  flex: none;
   margin-top: auto;
   margin-bottom: 26px;
   padding-top: 20px;
   font-size: 14px;
   font-weight: 500;
+}
+/* On a computer the panel has the height of the scene, and its last link stands on the
+   rule below. The chapter takes what is left: a paragraph or a list that does not fit in
+   full wraps into a second column, outside the box, and is not drawn. The link never
+   reaches the rule, whatever the window or the language. */
+@media (min-width: 769px) {
+  .chapterNav {
+    flex: none;
+  }
+  .pitches {
+    flex: 0 1 auto;
+    min-height: 0;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  .pitch {
+    display: flex;
+    flex-flow: column wrap;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .pitch > * {
+    flex: none;
+    width: 100%;
+  }
 }
 /* The two links of the scene are an arrow after a few words, without a rule: under the
    pointer the arrow moves, as on every action link. */
@@ -314,18 +349,17 @@
   height: auto;
   filter: invert(1);
 }
-@media (min-width: 1600px) {
+@media (min-width: 1600px) and (min-height: 881px) {
   .intro h1 {
     font-size: 80px;
   }
   .intro p {
     font-size: 19px;
   }
+}
+@media (min-width: 1600px) and (min-height: 1000px) {
   .pitch h2 {
     font-size: 36px;
-  }
-  .pitch p {
-    font-size: 14px;
   }
 }
 @media (max-width: 1100px) and (min-width: 769px) {
@@ -349,6 +383,36 @@
     display: none;
   }
 }
+/* A laptop window: the panel starts higher and tightens, so the list still fits. */
+@media (max-height: 880px) and (min-width: 769px) {
+  .disciplines {
+    margin-top: 20px;
+  }
+  .chapterPanel {
+    top: 22%;
+    bottom: calc(5% + 72px);
+  }
+  .chapterNav {
+    margin-bottom: 22px;
+  }
+  .pitch h2 {
+    font-size: 27px;
+    margin-bottom: 14px;
+  }
+  .pitch p {
+    line-height: 1.55;
+  }
+  .pitch ul {
+    margin-top: 12px;
+  }
+  .pitch li {
+    padding: 4px 0;
+  }
+  .chapterCta {
+    margin-bottom: 14px;
+    padding-top: 12px;
+  }
+}
 @media (max-height: 740px) and (min-width: 769px) {
   .intro {
     top: 15%;
@@ -368,16 +432,20 @@
     bottom: calc(5% + 72px);
   }
   .chapterNav {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
   }
   .pitch h2 {
     font-size: 25px;
+    margin-bottom: 10px;
+  }
+  .pitch p {
+    line-height: 1.5;
   }
   .pitch ul {
-    margin-top: 10px;
+    margin-top: 8px;
   }
   .pitch li {
-    padding: 4px 0;
+    padding: 2px 0;
   }
   .chapterCta {
     margin-bottom: 12px;
@@ -392,6 +460,36 @@
   }
   .intro h1 {
     font-size: 50px;
+  }
+}
+@media (max-height: 880px) and (min-width: 769px) and (max-width: 1100px) {
+  .pitch h2 {
+    font-size: 25px;
+  }
+}
+@media (max-height: 670px) and (min-width: 769px) {
+  .disciplines {
+    display: none;
+  }
+}
+/* A window both narrow and low: the two actions stand one above the other, so the list of
+   services gives way, then the paragraph. */
+@media (max-height: 860px) and (min-width: 769px) and (max-width: 1020px) {
+  .intro h1 {
+    font-size: 44px;
+    margin-bottom: 18px;
+  }
+  .actions {
+    gap: 12px 32px;
+    margin-top: 22px;
+  }
+  .disciplines {
+    display: none;
+  }
+}
+@media (max-height: 720px) and (min-width: 769px) and (max-width: 1020px) {
+  .intro p {
+    display: none;
   }
 }
 
