@@ -21,12 +21,12 @@ ENV NODE_ENV=production
 
 RUN addgroup -S nodejs && adduser -S nextjs -G nodejs
 
-COPY --from=builder /app/public ./public
-COPY --from=builder /app/.next/standalone ./
-COPY --from=builder /app/.next/static ./.next/static
-
-# Fix permissions for nextjs user
-RUN chown -R nextjs:nodejs /app && chmod -R 755 /app
+# Ownership is set while copying: a later `chown -R` would store the whole app (1 GB) a second time in every image,
+# and the unchanged public/ layer could not be shared between two versions.
+RUN chown nextjs:nodejs /app
+COPY --chown=nextjs:nodejs --from=builder /app/public ./public
+COPY --chown=nextjs:nodejs --from=builder /app/.next/standalone ./
+COPY --chown=nextjs:nodejs --from=builder /app/.next/static ./.next/static
 
 USER nextjs
 EXPOSE 3000
