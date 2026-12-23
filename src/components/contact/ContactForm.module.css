@@ -160,6 +160,13 @@
   field-sizing: content;
 }
 
+/* A browser that cannot grow the area gives the grip back. */
+@supports not (field-sizing: content) {
+  .row textarea {
+    resize: vertical;
+  }
+}
+
 .hint {
   display: flex;
   flex-wrap: wrap;
@@ -369,6 +376,12 @@
   align-items: center;
 }
 
+/* Without "Retour" after them the codes close the bar: the last one ends on the page
+   margin, its 44px box runs past it. */
+.topEndAlone .locales {
+  margin-right: -14px;
+}
+
 .locales a {
   display: inline-flex;
   align-items: center;
@@ -481,6 +494,6 @@
 
   /* The last code then ends on the page margin; its 44px box runs past it. */
   .locales {
-    margin-right: -12px;
+    margin-right: -14px;
   }
 }

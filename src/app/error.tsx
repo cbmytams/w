@@ -6,10 +6,8 @@ import * as Sentry from "@sentry/nextjs";
 import { useTranslations } from "next-intl";
 import { ArrowUpRight } from "lucide-react";
 import { OrbLink } from "@/components/navigation/OrbLink";
+import { CONTACT_EMAIL } from "@/lib/mail-link";
 import styles from "@/components/StatePage.module.css";
-
-/** Public contact address, the one printed in the legal notice. */
-const CONTACT_EMAIL = "contact@wafia.fr";
 
 export default function Error({
   error,

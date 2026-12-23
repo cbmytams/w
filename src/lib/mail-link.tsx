@@ -1,3 +1,4 @@
+/** Public contact address, the one printed in the legal notice. */
 export const CONTACT_EMAIL = "contact@wafia.fr";
 
 /** A text in which the agency's address becomes a link to write to it. */

@@ -147,7 +147,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Sus datos se utilizan para responder a su solicitud de contacto o de presupuesto y para estudiar su candidatura (medidas precontractuales, art. 6.1.b del RGPD), así como para garantizar la seguridad del sitio (interés legítimo, art. 6.1.f del RGPD)."
+              "text": "Sus datos se utilizan para responder a su solicitud de contacto o de presupuesto y para estudiar su candidatura (medidas precontractuales, art.\u00a06.1.b del RGPD), así como para garantizar la seguridad del sitio (interés legítimo, art.\u00a06.1.f del RGPD)."
             }
           ]
         },
@@ -215,7 +215,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Puede rechazar o eliminar las cookies en cualquier momento desde los ajustes de su navegador (Chrome, Safari, Firefox, Edge), o seguir la guía de la CNIL."
+              "text": "Puede rechazar o eliminar las cookies en cualquier momento desde los ajustes de su navegador (Chrome, Safari, Firefox, Edge), o seguir la guía\u00a0de\u00a0la\u00a0CNIL."
             },
             {
               "type": "links",

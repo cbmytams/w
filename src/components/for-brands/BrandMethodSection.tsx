@@ -62,8 +62,8 @@ function LitStep({
   still: boolean;
 }) {
   // The rail reaches each column at (index / total) * SWEEP; the step lights
-  // just behind it.
-  const delay = 0.15 + (index / total) * SWEEP;
+  // just behind it. With reduced motion nothing travels: the five steps fade in together.
+  const delay = still ? 0 : 0.15 + (index / total) * SWEEP;
 
   return (
     <li className={styles.step}>
@@ -104,10 +104,12 @@ export function BrandMethodSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const reduceMotion = useReducedMotion();
   // Time-based, played once on arrival: it shows however the section is
-  // reached (scroll, nav anchor, reload). Reduced motion keeps the fills and
-  // fades; the travelling dot and the lift are dropped.
+  // reached (scroll, nav anchor, reload). Reduced motion keeps the fades only:
+  // the rail is full at once, the travelling dot and the lift are dropped.
   const lit = useInView(sectionRef, { once: true, amount: 0.3 });
-  const sweep = { duration: SWEEP, ease: "linear" } as const;
+  const sweep: Transition = reduceMotion
+    ? { duration: 0 }
+    : { duration: SWEEP, ease: "linear" };
   const dot: Transition = {
     duration: SWEEP,
     ease: "linear",

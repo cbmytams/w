@@ -629,6 +629,9 @@ export default function BrandBookScene({
         const unit = 8 / height;
         const viewWidth = (8 * width) / height;
         const gap = 14;
+        // More air above the label under the closed notebook, where the screen has
+        // the height for it: the label stays out of the notebook's shadow.
+        const gapAboveCoverNote = height > 700 ? 24 : gap;
         const fit = (
           top: number,
           bottom: number,
@@ -649,7 +652,7 @@ export default function BrandBookScene({
         });
         const closed = fit(
           intro.offsetTop + intro.offsetHeight + gap,
-          cover.getBoundingClientRect().top - origin - gap,
+          cover.getBoundingClientRect().top - origin - gapAboveCoverNote,
           0.65,
           (viewWidth * 0.37) / PAGE_W,
           PAGE_H * 1.08

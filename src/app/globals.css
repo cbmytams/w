@@ -316,6 +316,12 @@ svg.lucide {
   cursor: pointer;
 }
 
+/* "Retour" sits in a bar beside other texts: the 1px of its rule is given back above,
+   so its text shares their baseline. */
+.w-link[data-arrow="back"] {
+  padding-top: 1px;
+}
+
 .w-link svg {
   flex: none;
   width: 18px;

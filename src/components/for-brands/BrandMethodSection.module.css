@@ -140,7 +140,8 @@
   color: var(--method-muted);
   font-size: 14px;
   line-height: 1.6;
-  text-wrap: pretty;
+  /* A short text in a narrow column: lines of even length, no word left alone. */
+  text-wrap: balance;
 }
 
 /* The row of an ordinary screen: the five titles share one line of the grid and the five

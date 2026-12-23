@@ -133,7 +133,6 @@
 @media (hover: hover) {
   .socialLink:hover {
     color: var(--drawer-accent);
-    border-color: var(--drawer-accent);
   }
 }
 

@@ -50,13 +50,20 @@
   border-bottom: 1px solid var(--faq-line);
 }
 
+/* The heading only names the question for assistive tools: it draws nothing of its own. */
+.heading {
+  margin: 0;
+  font: inherit;
+}
+
 .trigger {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 46px;
   align-items: center;
   width: 100%;
-  min-height: 64px;
-  padding: 14px 0;
+  /* The same space above and below a question, on one line or on two. */
+  min-height: 72px;
+  padding: 24px 0;
   color: inherit;
   text-align: left;
   background: transparent;
@@ -110,8 +117,12 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  /* The strokes of the sign end on the edge of the rule (10px of box, 5px inside the icon). */
-  margin-right: -15px;
+  /* The strokes of the sign end on the edge of the rule (10px of box, 5px inside the icon),
+     their round end included (half a stroke). */
+  margin-right: -14.25px;
+  /* The 44px box of the sign is no taller than a line of text for the row: a question on
+     one line is not given more room than a question on two. */
+  margin-block: -11px;
   color: var(--faq-ink);
 }
 
@@ -152,6 +163,8 @@
 
   .trigger {
     grid-template-columns: minmax(0, 1fr) 44px;
+    min-height: 64px;
+    padding: 20px 0;
   }
 
   .label {

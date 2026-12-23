@@ -15,6 +15,31 @@ function getFocusableElements(container: HTMLElement) {
   );
 }
 
+// Safari does not give the focus to a button on a click: the control under the last
+// press stands in for it, so the focus still comes back where the visitor was.
+const RECENT_PRESS_MS = 1500;
+let lastPressed: HTMLElement | null = null;
+let lastPressedAt = 0;
+
+if (typeof document !== "undefined") {
+  document.addEventListener(
+    "pointerdown",
+    (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      lastPressed = target?.closest<HTMLElement>(FOCUSABLE_SELECTOR) ?? null;
+      lastPressedAt = performance.now();
+    },
+    true
+  );
+}
+
+function elementToReturnTo() {
+  const current = document.activeElement as HTMLElement | null;
+  if (current && current !== document.body) return current;
+  const recent = performance.now() - lastPressedAt < RECENT_PRESS_MS;
+  return recent ? lastPressed : null;
+}
+
 export function useFocusTrap(
   containerRef: RefObject<HTMLElement | null>,
   active: boolean
@@ -25,7 +50,7 @@ export function useFocusTrap(
     const container = containerRef.current;
     if (!container) return;
 
-    const previouslyFocused = document.activeElement as HTMLElement | null;
+    const previouslyFocused = elementToReturnTo();
 
     const focusable = getFocusableElements(container);
     if (focusable.length > 0) {
@@ -66,7 +91,7 @@ export function useFocusTrap(
     document.addEventListener("keydown", handleTabKey);
     return () => {
       document.removeEventListener("keydown", handleTabKey);
-      previouslyFocused?.focus?.();
+      if (previouslyFocused?.isConnected) previouslyFocused.focus();
     };
   }, [active, containerRef]);
 }

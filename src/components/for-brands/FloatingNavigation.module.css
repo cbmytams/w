@@ -241,9 +241,10 @@
   color: var(--w-grey);
 }
 
+/* The number sits on the baseline of its title, as in the questions. */
 .mobileLinks a {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 14px;
   font-family: var(--w-font-title);
   font-size: 29px;
@@ -263,8 +264,9 @@
 
 /* The strokes of the arrow end on the page margin, like the cross above them. */
 .mobileLinks a svg {
+  align-self: center;
   margin-left: auto;
-  margin-right: -5px;
+  margin-right: -4.25px;
   flex-shrink: 0;
   transition:
     transform var(--w-fast) var(--w-ease),
@@ -276,10 +278,16 @@
   .mobileLinks a:hover svg {
     transform: translateX(3px);
   }
+
+  /* An arrow that points down moves down. */
+  .mobileLinks a:hover svg.down {
+    transform: translateY(3px);
+  }
 }
 
 @media (hover: hover) and (prefers-reduced-motion: reduce) {
-  .mobileLinks a:hover svg {
+  .mobileLinks a:hover svg,
+  .mobileLinks a:hover svg.down {
     transform: none;
     opacity: 0.6;
   }

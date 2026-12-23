@@ -233,7 +233,12 @@ export function FloatingNavigation({
               {isRouteNavigation ? (
                 <ArrowRight size={24} strokeWidth={1.5} aria-hidden="true" />
               ) : (
-                <ArrowDown size={24} strokeWidth={1.5} aria-hidden="true" />
+                <ArrowDown
+                  className={styles.down}
+                  size={24}
+                  strokeWidth={1.5}
+                  aria-hidden="true"
+                />
               )}
             </NavLink>
           ))}

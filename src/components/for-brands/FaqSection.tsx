@@ -89,25 +89,28 @@ function FaqItem({
         ease: MOTION.ease,
       }}
     >
-      <button
-        id={triggerId}
-        type="button"
-        className={styles.trigger}
-        aria-controls={panelId}
-        aria-expanded={isOpen}
-        onClick={onToggle}
-      >
-        {/* The number sits on the first line of its question, as in the legal pages. */}
-        <span className={styles.label}>
-          <span className={styles.number}>
-            {String(index + 1).padStart(2, "0")}
+      {/* A heading around each question: a screen reader can walk the list by titles. */}
+      <h3 className={styles.heading}>
+        <button
+          id={triggerId}
+          type="button"
+          className={styles.trigger}
+          aria-controls={isOpen ? panelId : undefined}
+          aria-expanded={isOpen}
+          onClick={onToggle}
+        >
+          {/* The number sits on the first line of its question, as in the legal pages. */}
+          <span className={styles.label}>
+            <span className={styles.number}>
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <span className={styles.question}>{question}</span>
           </span>
-          <span className={styles.question}>{question}</span>
-        </span>
-        <span className={styles.icon} data-open={isOpen}>
-          <Plus aria-hidden="true" size={24} />
-        </span>
-      </button>
+          <span className={styles.icon} data-open={isOpen}>
+            <Plus aria-hidden="true" size={24} />
+          </span>
+        </button>
+      </h3>
 
       <AnimatePresence initial={false}>
         {isOpen ? (

@@ -3,11 +3,9 @@
 import { Link } from "@/i18n/navigation";
 import { usePathname } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
+import { CONTACT_EMAIL } from "@/lib/mail-link";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import styles from "./SiteFooter.module.css";
-
-/** Public contact address, the one printed in the legal notice. */
-const CONTACT_EMAIL = "contact@wafia.fr";
 
 const LINKS = [
   { key: "mentions", href: "/legal/mentions" },

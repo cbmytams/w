@@ -61,6 +61,7 @@ export function CaseStudiesSection() {
   const section = useRef<HTMLElement>(null);
   const caseRefs = useRef<Array<HTMLElement | null>>([]);
   const dialog = useRef<HTMLDialogElement>(null);
+  const opener = useRef<HTMLButtonElement | null>(null);
   const [isOpen, setIsOpen] = useState(false);
   const [selected, setSelected] = useState(0);
   const study = studies[selected];
@@ -105,10 +106,18 @@ export function CaseStudiesSection() {
     return () => observer.disconnect();
   }, []);
 
-  function openCase(index: number) {
+  function openCase(index: number, from: HTMLButtonElement) {
+    opener.current = from;
     setSelected(index);
     setIsOpen(true);
     dialog.current?.showModal();
+  }
+
+  // The browser gives the focus back to the button that opened the window, except where a
+  // click does not focus a button (Safari): the button is remembered and focused again.
+  function closeCase() {
+    setIsOpen(false);
+    opener.current?.focus();
   }
 
   return (
@@ -129,7 +138,7 @@ export function CaseStudiesSection() {
             ref={(node) => {
               caseRefs.current[index] = node;
             }}
-            onOpen={() => openCase(index)}
+            onOpen={(from) => openCase(index, from)}
           />
         ) : (
           <article
@@ -187,7 +196,7 @@ export function CaseStudiesSection() {
                 <p className={styles.description}>{item.description}</p>
                 <button
                   className={styles.link}
-                  onClick={() => openCase(index)}
+                  onClick={(event) => openCase(index, event.currentTarget)}
                   aria-haspopup="dialog"
                   aria-label={t("viewCaseAria", { client: item.client })}
                 >
@@ -216,7 +225,7 @@ export function CaseStudiesSection() {
         ref={dialog}
         className={styles.dialog}
         aria-labelledby="case-dialog-title"
-        onClose={() => setIsOpen(false)}
+        onClose={closeCase}
       >
         <div className={styles.dialogTop}>
           <span>{study.context}</span>

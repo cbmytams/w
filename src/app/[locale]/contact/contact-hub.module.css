@@ -166,6 +166,6 @@
 
   /* The last code then ends on the page margin; its 44px box runs past it. */
   .locales {
-    margin-right: -12px;
+    margin-right: -14px;
   }
 }

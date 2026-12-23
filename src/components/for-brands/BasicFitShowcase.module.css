@@ -3,7 +3,6 @@
   --basic-ink: var(--w-ink);
   --basic-muted: var(--w-grey);
   --basic-rule: var(--w-rule);
-  --basic-accent: var(--w-orange);
   /* The block is light inside a dark section: the focus ring of that section follows. */
   --case-accent: var(--w-orange-text);
   background: var(--basic-paper);
@@ -47,6 +46,12 @@
   margin: -13px -16px -13px -14px;
   color: var(--basic-ink);
   cursor: pointer;
+}
+
+/* The point of the triangle reaches further right than the two bars: it is brought back
+   onto the page margin. */
+.toggle .play {
+  transform: translateX(-1.5px);
 }
 
 .layout {
@@ -291,13 +296,29 @@
     align-items: end;
   }
 
-  .copy .description,
-  .copy .cta {
+  /* The headline sits under the mark; the text and the button share the other column,
+     the last line of the text level with the last line of the headline. */
+  .copy .brandLogo {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .copy .title {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .copy .description {
     grid-column: 2;
+    grid-row: 1 / span 2;
+    margin: 0;
   }
 
   .copy .cta {
+    grid-column: 2;
+    grid-row: 3;
     justify-self: start;
+    margin-top: 28px;
   }
 
   .previewCard {
@@ -317,6 +338,14 @@
     display: block;
   }
 
+  .copy .description {
+    margin: 17px 0 22px;
+  }
+
+  .copy .cta {
+    margin-top: 0;
+  }
+
   .brandLogo {
     width: min(255px, 100%);
     height: 74px;
@@ -324,10 +353,6 @@
 
   .title {
     margin-top: 18px;
-  }
-
-  .description {
-    margin-block: 17px 22px;
   }
 
   /* The strip bleeds to both screen edges; its first tile starts on the page gutter,
@@ -354,14 +379,18 @@
     scroll-snap-align: start;
   }
 
-  /* The four trades wrap when the screen is narrow: the slash then closes a line
-     instead of opening the next one. */
+  /* The four trades wrap when the screen is narrow: two and two rather than three and
+     one, and the slash closes a line instead of opening the next one. */
   .footer {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 9px;
+    display: block;
     margin-top: 24px;
     letter-spacing: 0.04em;
+    text-wrap: balance;
+  }
+
+  .footer span {
+    display: inline-block;
+    margin-bottom: 4px;
   }
 
   .footer span + span::before {
@@ -370,12 +399,14 @@
 
   .footer span:not(:last-of-type)::after {
     content: "/";
-    margin-left: 9px;
+    margin: 0 9px;
   }
 
+  /* In a block, justify-self still applies: the tagline starts on the margin, like the trades. */
   .footer small {
-    flex-basis: 100%;
-    margin-top: 8px;
+    display: block;
+    justify-self: start;
+    margin-top: 4px;
   }
 }
 

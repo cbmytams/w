@@ -78,7 +78,8 @@ const previews: readonly Preview[] = [
 ];
 
 type BasicFitShowcaseProps = {
-  readonly onOpen: () => void;
+  /** Receives the button that was pressed: the focus goes back to it when the window closes. */
+  readonly onOpen: (from: HTMLButtonElement) => void;
 };
 
 export const BasicFitShowcase = forwardRef<HTMLElement, BasicFitShowcaseProps>(
@@ -138,12 +139,7 @@ export const BasicFitShowcase = forwardRef<HTMLElement, BasicFitShowcaseProps>(
     }, []);
 
     return (
-      <article
-        ref={ref}
-        className={styles.case}
-        data-nav-tone="light"
-        data-revealed="false"
-      >
+      <article ref={ref} className={styles.case} data-nav-tone="light">
         <div className={styles.kicker}>
           <span>{t("showcase.kicker")}</span>
           <i />
@@ -156,7 +152,7 @@ export const BasicFitShowcase = forwardRef<HTMLElement, BasicFitShowcaseProps>(
             title={paused ? t("showcase.play") : t("showcase.pause")}
           >
             {paused ? (
-              <Play size={18} aria-hidden="true" />
+              <Play className={styles.play} size={18} aria-hidden="true" />
             ) : (
               <Pause size={18} aria-hidden="true" />
             )}
@@ -178,7 +174,7 @@ export const BasicFitShowcase = forwardRef<HTMLElement, BasicFitShowcaseProps>(
             <p className={styles.description}>{t("showcase.description")}</p>
             <button
               className={`w-button ${styles.cta}`}
-              onClick={onOpen}
+              onClick={(event) => onOpen(event.currentTarget)}
               aria-haspopup="dialog"
               aria-label={t("showcase.ctaAria")}
             >

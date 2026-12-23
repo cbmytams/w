@@ -81,7 +81,6 @@ const FIELDS: Record<ContactVariant, readonly FieldSpec[]> = {
 
 // A request that gets no answer is given up after this delay.
 const SEND_TIMEOUT_MS = 15_000;
-// The address a failure message points to.
 // The counter appears once the text comes close to the limit.
 const COUNTER_FROM = 0.85;
 
@@ -297,7 +296,13 @@ export function ContactForm({ variant }: { variant: ContactVariant }) {
             priority
           />
         </Link>
-        <div className={styles.topEnd}>
+        <div
+          className={
+            status === "sent"
+              ? `${styles.topEnd} ${styles.topEndAlone}`
+              : styles.topEnd
+          }
+        >
           <LocaleSwitcher className={styles.locales} />
           {/* Once the dossier is sent, the button of the page is the one way back. */}
           {status !== "sent" && (

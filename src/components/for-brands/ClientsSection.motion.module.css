@@ -83,6 +83,14 @@
   }
 }
 
+/* Under the pointer the two rails and their pulse hold still: a logo can be read. */
+@media (hover: hover) {
+  .corridor:hover .marqueeTrack,
+  .corridor:hover .scanner {
+    animation-play-state: paused;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marqueeTrack {
     animation: none;
