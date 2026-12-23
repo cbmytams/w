@@ -63,7 +63,8 @@ export const siteConfig = {
   url: resolveSiteOrigin(),
   locale: "fr_FR",
   logo: "/wafia.svg",
-  ogImage: "/opengraph-image",
+  // The version makes social networks fetch the picture again when it changes.
+  ogImage: "/opengraph-image?v=2",
   twitterHandle: "",
   socials: resolveSiteSocials(),
 } as const;
