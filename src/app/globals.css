@@ -411,6 +411,14 @@ svg.lucide {
   overflow-wrap: anywhere;
 }
 
+/* No joined letters anywhere: the text font melts "fi" into one sign, and the "i" of "wafia"
+   loses its dot. Important, because every `font:` shorthand sets ligatures back to normal. */
+*,
+*::before,
+*::after {
+  font-variant-ligatures: none !important;
+}
+
 /* Brand charter 5.1: no ligatures in headings (Outfit). */
 h1,
 h2,

@@ -74,6 +74,10 @@ function texture(canvas: HTMLCanvasElement, maxAnisotropy = 4) {
   return map;
 }
 
+/** Keeps letters apart: a canvas cannot turn ligatures off, and the font melts "fi" into one
+    sign without a dot. A zero-width non-joiner between the two letters prevents it. */
+const apart = (text: string) => text.replace(/[ft](?=[fijlt])/g, "$&\u200c");
+
 function wrap(
   ctx: CanvasRenderingContext2D,
   text: string,
@@ -83,7 +87,7 @@ function wrap(
   lineHeight: number
 ) {
   let line = "";
-  for (const word of text.split(" ")) {
+  for (const word of apart(text).split(" ")) {
     if (ctx.measureText(`${line}${word}`).width > width && line) {
       ctx.fillText(line.trim(), x, y);
       line = "";
@@ -106,7 +110,7 @@ function coverTexture(
   ctx.fillStyle = "#f4f2e8";
   ctx.font = `500 28px ${font}`;
   copy.coverDisciplines.forEach((line, n) =>
-    ctx.fillText(line, 90, 120 + n * 42)
+    ctx.fillText(apart(line), 90, 120 + n * 42)
   );
   const whiteLogo = document.createElement("canvas");
   whiteLogo.width = 470;
@@ -124,10 +128,10 @@ function coverTexture(
   ctx.fillRect(95, 1040, 92, 4);
   ctx.fillStyle = "#f4f2e8";
   ctx.font = `400 32px ${font}`;
-  ctx.fillText(copy.coverTitle, 95, 1170);
+  ctx.fillText(apart(copy.coverTitle), 95, 1170);
   ctx.fillStyle = "#afb6aa";
   ctx.font = `400 23px ${font}`;
-  ctx.fillText(copy.coverTagline, 95, 1230);
+  ctx.fillText(apart(copy.coverTagline), 95, 1230);
   return texture(canvas, maxAnisotropy);
 }
 

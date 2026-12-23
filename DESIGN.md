@@ -27,7 +27,7 @@ Trois oranges, chacun selon le fond. N'en introduire aucun autre.
 
 ## Typographie
 
-Outfit pour les titres et grands chiffres; Plus Jakarta Sans pour la lecture. Titres courts et directs, phrases de campagne concrètes, libellés en petites capitales. Aucun crénage négatif. Les vrais chiffres du projet restent associés à leur unité.
+Outfit pour les titres et grands chiffres; Plus Jakarta Sans pour la lecture. Titres courts et directs, phrases de campagne concrètes, libellés en petites capitales. Aucune lettre soudée (`font-variant-ligatures: none` partout, dans `globals.css`) : la police soudait « fi » et le « i » de « wafia » perdait son point. Aucun crénage négatif. Les vrais chiffres du projet restent associés à leur unité.
 
 ## Grille et composants
 
