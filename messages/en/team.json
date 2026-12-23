@@ -1,22 +1,21 @@
 {
   "section": {
-    "eyebrow": "The hands-on team",
+    "eyebrow": "The team",
     "title": "Experts<br></br>in the field.<br></br>And in culture.",
     "body": "Good campaigns feel obvious. They don’t push. They find the right rhythm, the right face, the right way to exist. That’s what the wafia team sets out to build.",
     "discover": "Meet the team",
     "portraitsAria": "The wafia team",
-    "caption": "From brief to idea · from idea to content",
     "noteAria": "How we work",
     "note": "People.<br></br>Ideas.<br></br>Real work."
   },
   "drawer": {
     "closeBackdropAria": "Close the team introduction",
     "closeAria": "Close",
-    "eyebrow": "The hands-on team",
+    "eyebrow": "The team",
     "title": "The team behind<br></br>what feels obvious.",
     "intro": "We’re not here to add noise around a brand. We look for what can genuinely catch on: a simple idea, the right presence, content people want to watch.",
     "portraitAlt": "Portrait of {name}",
-    "linkedinAria": "{name} on LinkedIn",
+    "linkedinAria": "{name} on LinkedIn (new tab)",
     "emailAria": "Email {name}",
     "paperLabel": "On paper",
     "realLifeLabel": "In real life",

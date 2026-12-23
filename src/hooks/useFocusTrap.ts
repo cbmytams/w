@@ -47,6 +47,13 @@ export function useFocusTrap(
       const last = items[items.length - 1];
       const activeElement = document.activeElement as HTMLElement | null;
 
+      // After a click on an empty area the focus sits on the page: bring it back.
+      if (!activeElement || !container.contains(activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+        return;
+      }
+
       if (event.shiftKey && activeElement === first) {
         event.preventDefault();
         last.focus();

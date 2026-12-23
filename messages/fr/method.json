@@ -1,10 +1,10 @@
 {
   "title": "Notre méthode",
-  "subtitle": "Du diagnostic à l’impact",
+  "subtitle": "Cinq étapes, un seul cadre",
   "steps": [
     {
       "title": "Audit",
-      "description": "Votre marque, vos publics, vos objectifs. On part du terrain."
+      "description": "Votre marque, vos publics, vos objectifs. Nous partons du terrain."
     },
     {
       "title": "Stratégie",
@@ -19,7 +19,7 @@
       "description": "Du brief au dernier montage. Des contenus faits pour leur public."
     },
     {
-      "title": "Diffusion & reporting",
+      "title": "Diffusion & bilan",
       "description": "Amplifier, mesurer, réutiliser. Faire durer ce qui fonctionne."
     }
   ]

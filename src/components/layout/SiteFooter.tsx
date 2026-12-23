@@ -6,6 +6,9 @@ import { useTranslations } from "next-intl";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import styles from "./SiteFooter.module.css";
 
+/** Public contact address, the one printed in the legal notice. */
+const CONTACT_EMAIL = "contact@wafia.fr";
+
 const LINKS = [
   { key: "mentions", href: "/legal/mentions" },
   { key: "privacy", href: "/legal/privacy" },
@@ -24,6 +27,15 @@ export function SiteFooter() {
     <footer className={styles.footer}>
       <nav className={styles.nav} aria-label={t("navAriaLabel")}>
         <ul>
+          <li>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className={styles.contact}
+              aria-label={`${t("contactAria")} (${CONTACT_EMAIL})`}
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </li>
           {LINKS.map((link) => (
             <li key={link.href}>
               <Link href={link.href}>{t(`links.${link.key}`)}</Link>

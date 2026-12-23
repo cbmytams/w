@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowDown, ArrowRight, Menu, X } from "lucide-react";
 import { OrbLink } from "@/components/navigation/OrbLink";
 import { LocaleSwitcher } from "@/components/layout/LocaleSwitcher";
 import styles from "./FloatingNavigation.module.css";
@@ -123,20 +123,22 @@ export function FloatingNavigation({
     estimateHref ? (
       <OrbLink
         href={estimateHref}
-        className={mobile ? styles.mobileContact : styles.contact}
+        className={`w-button ${mobile ? styles.mobileContact : styles.contact}`}
+        data-tone={!mobile && dark ? "light" : undefined}
         onClick={mobile ? closeMenu : undefined}
       >
-        {t("contact")} <ArrowUpRight size={16} aria-hidden="true" />
+        {t("contact")} <ArrowRight aria-hidden="true" />
       </OrbLink>
     ) : (
       <button
-        className={mobile ? styles.mobileContact : styles.contact}
+        className={`w-button ${mobile ? styles.mobileContact : styles.contact}`}
+        data-tone={!mobile && dark ? "light" : undefined}
         onClick={() => {
           if (mobile) closeMenu();
           onEstimateClick?.();
         }}
       >
-        {t("contact")} <ArrowUpRight size={16} aria-hidden="true" />
+        {t("contact")} <ArrowRight aria-hidden="true" />
       </button>
     );
 
@@ -187,30 +189,39 @@ export function FloatingNavigation({
           </div>
           <button
             ref={menuButton}
-            className={styles.menuButton}
+            className={`w-icon-button ${styles.menuButton}`}
             aria-label={t("openMenu")}
+            title={t("openMenu")}
             aria-haspopup="dialog"
             onClick={openMenu}
           >
-            <Menu size={23} />
+            <Menu size={24} strokeWidth={1.5} />
           </button>
         </div>
       </header>
       <dialog
         ref={dialog}
         className={styles.mobileMenu}
-        aria-labelledby="brands-menu-title"
+        aria-label={mobileNavAriaLabel ?? t("mobileNavAriaLabel")}
         onClose={restoreMenu}
       >
         <div className={styles.mobileTop}>
-          <span className={styles.logo} id="brands-menu-title">
+          <span className={styles.logo}>
             <Image src="/wafia.svg" width={711} height={231} alt="wafia" />
           </span>
-          <button autoFocus onClick={closeMenu} aria-label={t("closeMenu")}>
-            <X size={25} />
+          <button
+            autoFocus
+            className="w-icon-button"
+            onClick={closeMenu}
+            aria-label={t("closeMenu")}
+            title={t("closeMenu")}
+          >
+            <X size={24} strokeWidth={1.5} />
           </button>
         </div>
-        <p className={styles.mobileLabel}>{mobileLabel ?? t("mobileLabel")}</p>
+        <p className={`w-label ${styles.mobileLabel}`}>
+          {mobileLabel ?? t("mobileLabel")}
+        </p>
         <nav
           aria-label={mobileNavAriaLabel ?? t("mobileNavAriaLabel")}
           className={styles.mobileLinks}
@@ -219,7 +230,11 @@ export function FloatingNavigation({
             <NavLink key={href} href={href} onClick={closeMenu}>
               <span>0{index + 1}</span>
               {label}
-              <ArrowUpRight size={22} />
+              {isRouteNavigation ? (
+                <ArrowRight size={24} strokeWidth={1.5} aria-hidden="true" />
+              ) : (
+                <ArrowDown size={24} strokeWidth={1.5} aria-hidden="true" />
+              )}
             </NavLink>
           ))}
         </nav>

@@ -1,17 +1,17 @@
 {
   "error": {
-    "metaTitle": "Error – wafia",
+    "metaTitle": "Error | wafia",
     "eyebrow": "Error 500",
     "title": "Algo ha salido mal",
-    "description": "Inténtalo de nuevo o contáctanos si el problema continúa.",
+    "description": "El problema es nuestro. Inténtalo de nuevo en un momento.",
     "retry": "Reintentar",
-    "support": "Soporte"
+    "support": "Escríbenos"
   },
   "notFound": {
-    "metaDescription": "La página que buscas no existe. Encuentra todos nuestros recursos sobre marketing de influencia.",
+    "metaDescription": "Esta dirección no lleva a ninguna página del sitio de wafia.",
     "title": "Página no encontrada",
-    "description": "La URL que buscas parece incorrecta o la página se ha movido. Volvamos a una conexión más estable.",
+    "description": "Esta dirección no lleva a ninguna página. Puede que haya cambiado o que contenga una errata.",
     "home": "Volver al inicio",
-    "contact": "Hablar con la agencia"
+    "contact": "Contáctanos"
   }
 }

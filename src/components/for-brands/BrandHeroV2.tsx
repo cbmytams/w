@@ -12,7 +12,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
-import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { chapterAt, type BookChapterCopy } from "./brand-book-content";
 import styles from "./BrandBook.module.css";
 
@@ -43,7 +43,7 @@ export function BrandHeroV2() {
     transform(scrollYProgress.get(), [0.04, 0.22], [1, 0.96])
   );
   const stageColor = useTransform(() =>
-    transform(scrollYProgress.get(), [0.06, 0.3], ["#f5f5f2", "#151716"])
+    transform(scrollYProgress.get(), [0.06, 0.3], ["#f5f5f2", "#121513"])
   );
   const chapterOpacity = useTransform(() =>
     transform(scrollYProgress.get(), [0.23, 0.32], [0, 1])
@@ -106,14 +106,19 @@ export function BrandHeroV2() {
           </h1>
           <p>{t("intro.text")}</p>
           <div className={styles.actions}>
-            <Link href="#case-studies" className={styles.primary}>
-              {t("intro.seeWork")} <ArrowUpRight size={18} />
+            <Link
+              href="#case-studies"
+              className={`w-button ${styles.primary}`}
+              data-arrow="down"
+            >
+              {t("intro.seeWork")} <ArrowDown aria-hidden="true" />
             </Link>
             <button
               onClick={() => goToChapter(0)}
-              className={styles.textButton}
+              className={`w-link ${styles.textButton}`}
+              data-arrow="down"
             >
-              {t("intro.openBook")} <ArrowDown size={16} />
+              {t("intro.openBook")} <ArrowDown aria-hidden="true" />
             </button>
           </div>
           <div className={styles.disciplines}>
@@ -171,7 +176,7 @@ export function BrandHeroV2() {
                 >
                   <span>0{index + 1}</span>
                   {item.service}
-                  <ArrowUpRight size={15} />
+                  <ArrowDown size={15} aria-hidden="true" />
                 </button>
               ))}
             </nav>
@@ -194,7 +199,7 @@ export function BrandHeroV2() {
               ))}
             </div>
             <Link href="/contact/brands" className={styles.chapterCta}>
-              {t("panel.cta")} <ArrowUpRight size={17} />
+              {t("panel.cta")} <ArrowRight size={18} aria-hidden="true" />
             </Link>
           </motion.aside>
           <div className={styles.bottomLine}>
@@ -215,11 +220,7 @@ export function BrandHeroV2() {
                   ? t("bottomLine.next")
                   : t("bottomLine.nextChapter")
                 : t("bottomLine.discover")}{" "}
-              {opened && chapter === 3 ? (
-                <ArrowRight size={16} />
-              ) : (
-                <ArrowDown size={16} />
-              )}
+              <ArrowDown size={18} aria-hidden="true" />
             </button>
           </div>
         </div>

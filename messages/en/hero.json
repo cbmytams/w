@@ -1,8 +1,8 @@
 {
-  "sectionLabel": "wafia, from first brief to distribution",
+  "sectionLabel": "wafia, influencer marketing agency for brands",
   "intro": {
     "title": "Creator<br></br>campaigns,<br></br><accent>structured.</accent>",
-    "text": "The right idea. The right creators. Content that lasts. wafia brings influence, creative, production and ads together to move your brand forward.",
+    "text": "The right idea. The right creators. Content that lasts. Influence, creative, production, ads: wafia brings all four together to move your brand forward.",
     "seeWork": "See our work",
     "openBook": "Open the book",
     "disciplines": ["Influence", "Creative", "Production", "Ads"]
@@ -17,11 +17,11 @@
   "panel": {
     "ariaLabel": "Our expertise",
     "navAriaLabel": "Book chapters",
-    "cta": "Let’s build your campaign"
+    "cta": "Talk about your campaign"
   },
   "bottomLine": {
     "closed": "YOUR BRAND HAS A STORY. LET’S MAKE IT RESONATE.",
-    "opened": "ONE TEAM. FROM BRIEF TO DISTRIBUTION.",
+    "opened": "ONE TEAM. FOUR DISCIPLINES.",
     "discover": "Discover",
     "nextChapter": "Next chapter",
     "next": "Continue"

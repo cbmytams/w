@@ -12,7 +12,7 @@ export function PageShell({ nav, children, className }: PageShellProps) {
     <main
       id="main-content"
       className={cn(
-        "min-h-screen relative overflow-x-hidden text-slate-900 dark:text-white bg-transparent",
+        "min-h-screen relative overflow-x-hidden bg-transparent",
         className
       )}
     >

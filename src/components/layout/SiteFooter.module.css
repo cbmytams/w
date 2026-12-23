@@ -1,18 +1,17 @@
 .footer {
-  --legal-paper: #f5f5ef;
-  --legal-ink: #5c615a;
-  --legal-line: #19201e24;
-  --legal-accent: #c23a1f;
-  background: var(--legal-paper);
-  border-top: 1px solid var(--legal-line);
-  font-family: var(--font-plus-jakarta), sans-serif;
+  --footer-ink: var(--w-grey);
+  /* Above the fixed page background of the stand-alone pages, which hid its rule and its dots. */
+  position: relative;
+  z-index: 1;
+  background: var(--w-ivory);
+  border-top: 1px solid var(--w-rule);
+  font-family: var(--w-font-text);
 }
 
 .nav {
-  width: 88%;
-  max-width: 1500px;
+  width: calc(100% - 2 * var(--w-gutter));
   margin: 0 auto;
-  padding-block: 19px 21px;
+  padding-block: 20px;
 }
 
 .nav ul {
@@ -33,40 +32,65 @@
 }
 
 .nav li + li::before {
-  color: rgb(25 32 30 / 26%);
+  color: var(--w-grey);
   content: "·";
-  font-size: 13px;
+  font-size: var(--w-label);
   line-height: 1;
 }
 
 .nav a {
-  color: var(--legal-ink);
-  font-size: 12.5px;
-  font-weight: 520;
+  position: relative;
+  color: var(--footer-ink);
+  font-size: var(--w-label);
+  font-weight: 500;
   text-decoration: none;
-  transition: color 200ms;
+  transition: color var(--w-fast) var(--w-ease);
 }
 
-.nav a:hover {
-  color: var(--legal-accent);
+/* The text keeps its size; the area that takes the click is larger. */
+.nav a::after {
+  content: "";
+  position: absolute;
+  inset: -12px -7px;
+}
+
+/* The way to write to the agency comes first, in ink. */
+.nav a.contact {
+  color: var(--w-ink);
+}
+
+@media (hover: hover) {
+  .nav a:hover {
+    color: var(--w-orange-text);
+  }
 }
 
 .nav a:focus-visible {
-  outline: 2px solid var(--legal-accent);
-  outline-offset: 4px;
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
 }
 
+/* 14px between two codes: their widened click areas (7px each side) meet without overlapping. */
 .locales {
   display: flex;
-  gap: 10px;
+  gap: 14px;
 }
 
 .locales a[aria-current="true"] {
-  color: #19201e;
+  color: var(--w-ink);
   font-weight: 700;
 }
 
+/* A language code dims more than a text link under the press, as in the top bar. */
+.locales a:active {
+  opacity: 0.4;
+}
+
 @media (pointer: coarse) {
+  .nav a::after {
+    content: none;
+  }
+
   .nav a {
     display: inline-flex;
     align-items: center;
@@ -75,7 +99,12 @@
   }
 
   .nav ul {
-    gap: 0 8px;
+    gap: 8px;
+  }
+
+  /* The links are 44px boxes here and wrap: a dot would open a line on its own. */
+  .nav li + li::before {
+    display: none;
   }
 
   .locales a {
@@ -91,12 +120,15 @@
 }
 
 @media (max-width: 560px) {
-  .nav {
-    padding-block: 20px;
+  .nav ul {
+    gap: 8px 22px;
   }
 
-  .nav ul {
-    gap: 10px 22px;
+  /* The language codes keep a line of their own, whatever the length of the links. */
+  .nav li:last-child {
+    display: flex;
+    justify-content: center;
+    flex-basis: 100%;
   }
 
   .nav li + li::before {

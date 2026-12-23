@@ -3,7 +3,7 @@ import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { LocaleSwitcher } from "@/components/layout/LocaleSwitcher";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { pageAlternates } from "@/lib/seo";
 import styles from "./contact-hub.module.css";
 
@@ -26,7 +26,7 @@ export default async function ContactPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "contact" });
 
   return (
-    <main className={styles.section}>
+    <main id="main-content" className={styles.section}>
       <div className={styles.top}>
         <Link
           href="/"
@@ -43,8 +43,8 @@ export default async function ContactPage({ params }: Props) {
         </Link>
         <div className={styles.topEnd}>
           <LocaleSwitcher className={styles.locales} />
-          <Link href="/" className={styles.back}>
-            <ArrowLeft aria-hidden="true" size={15} />
+          <Link href="/" className={`w-link ${styles.back}`} data-arrow="back">
+            <ArrowLeft aria-hidden="true" />
             {t("common.back")}
           </Link>
         </div>
@@ -54,11 +54,13 @@ export default async function ContactPage({ params }: Props) {
         <h1 className={styles.title}>{t("hub.title")}</h1>
         <p className={styles.intro}>{t("hub.intro")}</p>
         <div className={styles.choices}>
-          <Link href="/contact/brands" className={styles.primary}>
+          <Link href="/contact/brands" className="w-button">
             {t("hub.brandsCta")}
+            <ArrowRight aria-hidden="true" />
           </Link>
-          <Link href="/contact/talents" className={styles.secondary}>
+          <Link href="/contact/talents" className="w-link">
             {t("hub.talentsCta")}
+            <ArrowRight aria-hidden="true" />
           </Link>
         </div>
       </div>

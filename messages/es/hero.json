@@ -1,8 +1,8 @@
 {
-  "sectionLabel": "wafia, del primer brief a la difusión",
+  "sectionLabel": "wafia, agencia de marketing de influencers para marcas",
   "intro": {
     "title": "Campañas con<br></br>creadores<br></br><accent>estructuradas.</accent>",
-    "text": "La idea acertada. Los creadores adecuados. Contenidos que perduran. wafia reúne influencia, creatividad, producción y ads para impulsar tu marca.",
+    "text": "La idea acertada. Los creadores adecuados. Contenidos que perduran. Influencia, creatividad, producción, ads: wafia reúne las cuatro para impulsar tu marca.",
     "seeWork": "Ver nuestro trabajo",
     "openBook": "Abrir el dosier",
     "disciplines": ["Influencia", "Creatividad", "Producción", "Ads"]
@@ -12,16 +12,16 @@
     "tagline": "De las ideas a su difusión."
   },
   "bookHeader": {
-    "title": "El dosier de wafia"
+    "title": "El dosier wafia"
   },
   "panel": {
     "ariaLabel": "Nuestras especialidades",
     "navAriaLabel": "Capítulos del dosier",
-    "cta": "Construyamos tu campaña"
+    "cta": "Hablar de tu campaña"
   },
   "bottomLine": {
     "closed": "TU MARCA TIENE UNA HISTORIA. HAGÁMOSLA RESONAR.",
-    "opened": "UN EQUIPO. DEL BRIEF A LA DIFUSIÓN.",
+    "opened": "UN EQUIPO. CUATRO DISCIPLINAS.",
     "discover": "Descubrir",
     "nextChapter": "Capítulo siguiente",
     "next": "Continuar"
@@ -48,16 +48,16 @@
       "deliverables": [
         "Concepto y territorio de campaña",
         "Dirección de arte y guiones",
-        "Adaptaciones social-first"
+        "Adaptaciones pensadas para redes"
       ],
-      "caption": "Una idea reconocible. Contenidos que solo se parecen a ti.",
+      "caption": "Una idea reconocible. Contenidos que\u00a0solo\u00a0se\u00a0parecen\u00a0a\u00a0ti.",
       "footer": "TU SINGULARIDAD. NUESTRO PUNTO DE PARTIDA."
     },
     {
       "service": "Producción",
       "headline": ["UN CONTENIDO.", "VARIAS", "VIDAS."],
       "promise": "Produce hoy lo que difundirás mañana.",
-      "body": "Desde el rodaje hasta la exportación final, creamos contenidos pensados para tus usos: redes sociales, e-commerce, campañas paid. Los formatos y los derechos se definen desde el principio.",
+      "body": "Desde el rodaje hasta la exportación final, creamos contenidos pensados para tus usos: redes sociales, e-commerce, campañas de publicidad. Los formatos y los derechos se definen desde el principio.",
       "deliverables": [
         "Rodaje, foto y UGC",
         "Montaje y adaptaciones multiformato",
@@ -70,11 +70,11 @@
       "service": "Ads",
       "headline": ["LA CREACIÓN", "ATRAE.", "LOS ADS", "AMPLIFICAN."],
       "promise": "Dale a tus mejores contenidos los medios para llegar más lejos.",
-      "body": "Conectamos creatividad y compra de medios: selección de contenidos, pruebas de ángulos, amplificación y optimización. Tu presupuesto sigue a lo que funciona, con una lectura clara de los resultados.",
+      "body": "Conectamos creatividad y publicidad: selección de contenidos, pruebas de ángulos, amplificación y optimización. Tu presupuesto sigue a lo que funciona, con una lectura clara de los resultados.",
       "deliverables": [
         "Social ads y creator ads",
         "Pruebas creativas y optimización",
-        "Reporting orientado a objetivos"
+        "Balance orientado a objetivos"
       ],
       "caption": "Probar. Entender. Amplificar. Y volver a poner la creatividad a trabajar.",
       "footer": "LA ATENCIÓN ES UN COMIENZO. LA ACCIÓN, EL OBJETIVO."

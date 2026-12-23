@@ -52,7 +52,7 @@
   width: var(--clients-dot-size);
   height: var(--clients-dot-size);
   border-radius: 50%;
-  background: #fff8ef;
+  background: var(--w-ivory);
   box-shadow:
     0 0 0 3px color-mix(in srgb, var(--clients-accent) 13%, transparent),
     0 0 11px 4px color-mix(in srgb, var(--clients-accent) 54%, transparent),

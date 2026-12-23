@@ -6,6 +6,7 @@ import { Plus } from "lucide-react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import type { FaqItem } from "@/constants/faq";
+import { MOTION } from "@/lib/motion";
 import styles from "./FaqSection.module.css";
 
 const VIEWPORT = { once: true, amount: 0.28 } as const;
@@ -13,7 +14,9 @@ const VIEWPORT = { once: true, amount: 0.28 } as const;
 export function FaqSection() {
   const t = useTranslations("faq");
   const items = t.raw("items") as FaqItem[];
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  // Several answers may stay open: opening one never closes another, so the
+  // question under the pointer does not move.
+  const [open, setOpen] = useState<ReadonlySet<number>>(() => new Set([0]));
   const reduceMotion = useReducedMotion();
 
   return (
@@ -25,7 +28,7 @@ export function FaqSection() {
           animate={reduceMotion ? { opacity: 1, y: 0 } : undefined}
           whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
           viewport={VIEWPORT}
-          transition={{ duration: 0.52, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: MOTION.slow, ease: MOTION.ease }}
         >
           <p className={styles.eyebrow}>{t("eyebrow")}</p>
           <h2 id="faq-title">{t.rich("title", { br: () => <br /> })}</h2>
@@ -37,10 +40,14 @@ export function FaqSection() {
               key={item.q}
               answer={item.a}
               index={index}
-              isOpen={openIndex === index}
+              isOpen={open.has(index)}
               question={item.q}
               reduceMotion={Boolean(reduceMotion)}
-              onToggle={() => setOpenIndex(openIndex === index ? null : index)}
+              onToggle={() => {
+                const next = new Set(open);
+                if (!next.delete(index)) next.add(index);
+                setOpen(next);
+              }}
             />
           ))}
         </div>
@@ -77,9 +84,9 @@ function FaqItem({
       whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
       viewport={VIEWPORT}
       transition={{
-        duration: 0.48,
+        duration: MOTION.slow,
         delay: reduceMotion ? 0 : index * 0.035,
-        ease: [0.22, 1, 0.36, 1],
+        ease: MOTION.ease,
       }}
     >
       <button
@@ -90,12 +97,15 @@ function FaqItem({
         aria-expanded={isOpen}
         onClick={onToggle}
       >
-        <span className={styles.number}>
-          {String(index + 1).padStart(2, "0")}
+        {/* The number sits on the first line of its question, as in the legal pages. */}
+        <span className={styles.label}>
+          <span className={styles.number}>
+            {String(index + 1).padStart(2, "0")}
+          </span>
+          <span className={styles.question}>{question}</span>
         </span>
-        <span className={styles.question}>{question}</span>
         <span className={styles.icon} data-open={isOpen}>
-          <Plus aria-hidden="true" size={21} strokeWidth={1.8} />
+          <Plus aria-hidden="true" size={24} />
         </span>
       </button>
 
@@ -112,8 +122,8 @@ function FaqItem({
             }
             exit={reduceMotion ? { opacity: 0 } : { height: 0, opacity: 0 }}
             transition={{
-              duration: reduceMotion ? 0.16 : 0.28,
-              ease: [0.22, 1, 0.36, 1],
+              duration: reduceMotion ? 0 : MOTION.fast,
+              ease: MOTION.ease,
             }}
           >
             <p>{answer}</p>

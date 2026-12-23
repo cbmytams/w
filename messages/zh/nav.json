@@ -1,22 +1,22 @@
 {
   "brandLinks": {
-    "cases": "我们的作品",
-    "process": "我们的方法",
-    "faq": "常见问题"
+    "cases": "我\u2060们\u2060的作\u2060品",
+    "process": "我\u2060们\u2060的方\u2060法",
+    "faq": "常\u2060见问\u2060题"
   },
-  "mobileLabel": "品牌服务",
+  "mobileLabel": "品\u2060牌服\u2060务",
   "navAriaLabel": "品牌导航",
   "mobileNavAriaLabel": "品牌移动端导航",
-  "contact": "联系我们",
+  "contact": "联\u2060系我\u2060们",
   "homeAriaLabel": "wafia，首页",
-  "openMenu": "打开菜单",
-  "closeMenu": "关闭菜单",
-  "language": "语言",
-  "switchTo": "将网站切换为{language}",
+  "openMenu": "打\u2060开菜\u2060单",
+  "closeMenu": "关\u2060闭菜\u2060单",
+  "language": "语\u2060言",
+  "switchTo": "将\u2060网\u2060站切\u2060换为{language}",
   "languages": {
     "fr": "Français",
     "en": "English",
     "es": "Español",
-    "zh": "中文"
+    "zh": "中\u2060文"
   }
 }

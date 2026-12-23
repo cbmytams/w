@@ -1,9 +1,9 @@
 .section {
-  --clients-paper: #f5f5ef;
-  --clients-ink: #19201e;
-  --clients-rule: #19201e24;
-  --clients-accent: #c94426;
-  --clients-gutter: 6%;
+  --clients-paper: var(--w-ivory);
+  --clients-ink: var(--w-ink);
+  --clients-rule: var(--w-rule);
+  --clients-accent: var(--w-orange);
+  --clients-gutter: var(--w-gutter);
   --clients-header-height: 92px;
   --clients-corridor-height: 138px;
   --clients-logo-width: clamp(150px, 14vw, 208px);
@@ -13,8 +13,8 @@
   overflow: hidden;
   background: var(--clients-paper);
   color: var(--clients-ink);
-  border-block: 1px solid #19201e24;
-  font-family: var(--font-plus-jakarta), sans-serif;
+  border-block: 1px solid var(--w-rule);
+  font-family: var(--w-font-text);
   letter-spacing: 0;
 }
 
@@ -34,9 +34,7 @@
 
 .trustSignal h2 {
   margin: 0;
-  font:
-    520 clamp(22px, 2vw, 27px) / 1 var(--font-outfit),
-    sans-serif;
+  font: 500 var(--w-title-2) / 1 var(--w-font-title);
   /* The font shorthand resets the heading rule of globals.css. */
   font-variant-ligatures: none;
   font-feature-settings:
@@ -56,15 +54,7 @@
   align-items: center;
   height: var(--clients-corridor-height);
   overflow: hidden;
-  background:
-    linear-gradient(
-      180deg,
-      #ffffff80,
-      transparent 24%,
-      transparent 76%,
-      #19201e05
-    ),
-    var(--clients-paper);
+  background: var(--clients-paper);
 }
 
 .corridor::before,
@@ -133,7 +123,6 @@
 
 @media (max-width: 800px) {
   .section {
-    --clients-gutter: 7%;
     --clients-header-height: 82px;
     --clients-corridor-height: 124px;
     --clients-logo-width: 148px;

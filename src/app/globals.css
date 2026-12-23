@@ -8,8 +8,8 @@
 
 :root {
   /* --- Core Colors --- */
-  --background: #ffffff;
-  --foreground: #0a0a0a;
+  --background: #f5f5f2;
+  --foreground: #19201e;
 
   /* --- Brand Gradient (Orange → Red) --- */
   --brand-primary: #c94426;
@@ -41,19 +41,9 @@
   --shadow-brand-strong: rgba(249, 115, 22, 0.4);
 }
 
-/* Dark mode overrides — class-based (for manual toggle) */
-.dark {
-  --background: #0b111a;
-  --foreground: #f8fafc;
-}
-
-/* Dark mode overrides — system preference (automatic) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0b111a;
-    --foreground: #f8fafc;
-  }
-}
+/* The site has one light theme (lot B, F19). The page behind every section is ivory:
+   no automatic dark scheme, and the "dark" class that the route script still puts on
+   the home and contact pages no longer changes the page colours. */
 
 @theme inline {
   --color-background: var(--background);
@@ -93,15 +83,326 @@ body {
 }
 
 /* Height of the fixed site header (FloatingNavigation: 80px + 1px rule, 72px + 1px
-   up to 850px). Anchored sections use it as scroll-margin-top. */
+   up to 900px). Anchored sections use it as scroll-margin-top. */
 :root {
   --site-header-height: 81px;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 900px) {
   :root {
     --site-header-height: 73px;
   }
+}
+
+/* ============================================
+   WAFIA TOKENS (brand charter v1.2, DESIGN.md "Réglages communs")
+   Page modules read these. A new colour, text size, space or duration is added
+   here and in DESIGN.md first, never inside a module.
+   ============================================ */
+:root {
+  /* Colours */
+  --w-ivory: #f5f5f2;
+  --w-ink: #19201e;
+  --w-night: #121513;
+  --w-grey: #6c706b; /* secondary text on light */
+  --w-grey-light: #b6bbb5; /* secondary text on dark, never text on light */
+  --w-orange: #c94426; /* large text and solid shapes on light */
+  --w-orange-text: #c23a1f; /* small text, links and focus rings on light */
+  --w-orange-dark: #f45a32; /* on dark surfaces only */
+  --w-rule: #19201e24; /* 1px hairline on light */
+  --w-rule-dark: #f5f5f224; /* 1px hairline on dark */
+  --w-ink-hover: #2c3431; /* interface state of an ink button (charter 4.5) */
+  --w-ivory-hover: #e6e6e1; /* interface state of an ivory button */
+  --w-ink-press: #3d4744; /* pressed ink button: one step past the hover (ivory label at 8.7:1) */
+  --w-ivory-press: #d6d6d0; /* pressed ivory button */
+
+  /* Type */
+  --w-font-title: var(--font-outfit), sans-serif;
+  --w-font-text: var(--font-plus-jakarta), system-ui, sans-serif;
+  --w-display: clamp(40px, 4.45vw, 64px);
+  --w-title-1: clamp(34px, 3.5vw, 50px);
+  --w-title-2: clamp(24px, 2.25vw, 32px);
+  --w-title-3: 18px;
+  --w-lead: clamp(18px, 1.55vw, 22px);
+  --w-text: 17px;
+  --w-text-dense: 15px; /* multi-column text on desktop, 17px on phones */
+  --w-label: 13px;
+  --w-label-tracking: 0.08em;
+  /* Under the label that opens a section or a page, before its title. */
+  --w-label-gap: 20px;
+  --w-leading: 1.6;
+
+  /* Space */
+  --w-gutter: 6vw;
+  --w-space-s: 32px;
+  --w-space-m: 64px;
+  --w-space-l: 96px;
+
+  /* Motion: a short one for controls, a long one for panels, one curve */
+  --w-fast: 180ms;
+  --w-slow: 420ms;
+  --w-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Distance between a control and its focus ring, the same everywhere. */
+  --w-focus-offset: 4px;
+  /* The main button never gets narrower than this, so two buttons of a page match. */
+  --w-button-min: 250px;
+  /* The number of a list (questions, form fields, legal sections, phone menu). */
+  --w-number: 600 15px/1 var(--w-font-title);
+  /* Height of the footer on one line (20 + 20 + 1 + 20): a short page takes it off its
+     own height, so the footer shows without scrolling. */
+  --w-footer-height: 61px;
+
+  /* Controls and icons */
+  --w-control: 52px;
+  --w-icon-stroke: 1.5;
+}
+
+@media (max-width: 850px) {
+  :root {
+    --w-gutter: 7vw;
+    --w-text-dense: 17px;
+    --w-space-m: 48px;
+    --w-space-l: 64px;
+  }
+}
+
+/* One stroke for every line icon (lucide draws at 2 by default). */
+svg.lucide {
+  stroke-width: var(--w-icon-stroke);
+}
+
+/* A page under the fixed bar of the home page (legal pages): it starts one section space
+   below the bar, like the pages that carry their own bar. */
+.w-under-bar {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  padding-top: calc(var(--site-header-height) + var(--w-space-m));
+  padding-bottom: var(--w-space-l);
+  background: var(--w-ivory);
+}
+
+/* Skip link: off the screen until the keyboard reaches it, then above the fixed bar, in
+   the place of the logo, which it covers whole. */
+.w-skip-link {
+  position: fixed;
+  top: 14px;
+  left: calc(var(--w-gutter) - 16px);
+  z-index: 70;
+  padding: 14px 16px;
+  background: var(--w-ivory);
+  color: var(--w-ink);
+  font: 500 var(--w-text-dense) / 1.3 var(--w-font-text);
+  transform: translateY(-300%);
+}
+
+.w-skip-link:focus {
+  transform: none;
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
+}
+
+/* Small uppercase label (charter 5.2: 13px, weight 500, spaced letters). */
+.w-label {
+  font: 500 var(--w-label) / 1.3 var(--w-font-text);
+  letter-spacing: var(--w-label-tracking);
+  text-transform: uppercase;
+}
+
+/* Main button: one shape everywhere. Ink on light surfaces, ivory on dark ones
+   (data-tone="light"). Square corners, 52px high, 18px arrow. */
+.w-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-width: var(--w-button-min);
+  min-height: var(--w-control);
+  padding: 0 22px;
+  border: 0;
+  border-radius: 0;
+  background: var(--w-ink);
+  color: var(--w-ivory);
+  font: 500 15px/1.2 var(--w-font-text);
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--w-fast) var(--w-ease);
+  --selection-bg: #f5f5f2;
+  --selection-ink: #19201e;
+}
+
+.w-button svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  stroke-width: var(--w-icon-stroke);
+  transition: transform var(--w-fast) var(--w-ease);
+}
+
+.w-button[data-tone="light"] {
+  background: var(--w-ivory);
+  color: var(--w-ink);
+  --selection-bg: #19201e;
+  --selection-ink: #f5f5f2;
+}
+
+.w-button:focus-visible {
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
+}
+
+.w-button[data-tone="light"]:focus-visible {
+  outline-color: var(--w-orange-dark);
+}
+
+/* A button that is waiting turns grey, at full strength: its label stays readable (4.6:1). */
+.w-button:disabled {
+  background: var(--w-grey);
+  cursor: progress;
+}
+
+/* On a phone the main button takes the whole line, everywhere. */
+@media (max-width: 700px) {
+  .w-button {
+    width: 100%;
+  }
+}
+
+@media (hover: hover) {
+  .w-button:not(:disabled):hover {
+    background: var(--w-ink-hover);
+  }
+
+  .w-button[data-tone="light"]:hover {
+    background: var(--w-ivory-hover);
+  }
+
+  .w-button:not(:disabled):hover svg {
+    transform: translateX(3px);
+  }
+
+  .w-button[data-arrow="down"]:not(:disabled):hover svg {
+    transform: translateY(3px);
+  }
+}
+
+/* A press shows at once, by a background of its own, one step past the hover: it still shows
+   when motion is reduced. Written after the hover so the press wins under a mouse. */
+.w-button:not(:disabled):active {
+  background: var(--w-ink-press);
+  transform: scale(0.98);
+}
+
+.w-button[data-tone="light"]:not(:disabled):active {
+  background: var(--w-ivory-press);
+}
+
+/* Second-level action: text, a hairline underneath, an arrow. */
+.w-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid currentcolor;
+  background: none;
+  color: inherit;
+  font: 500 15px/1.2 var(--w-font-text);
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.w-link svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  stroke-width: var(--w-icon-stroke);
+  transition: transform var(--w-fast) var(--w-ease);
+}
+
+.w-link:focus-visible {
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
+}
+
+.w-link:active {
+  opacity: 0.6;
+}
+
+/* Every other link and button dims under the press: the browser's own tap highlight is off.
+   Kept light (one pseudo-class), so a module can still set its own pressed state. */
+:is(a, button):where(:not(.w-button)):active {
+  opacity: 0.6;
+}
+
+/* A button made of one icon (close, menu, pause): it dims under the pointer and under the press. */
+.w-icon-button {
+  transition: opacity var(--w-fast) var(--w-ease);
+}
+
+@media (hover: hover) {
+  .w-icon-button:hover {
+    opacity: 0.65;
+  }
+}
+
+/* After the hover, so the press wins under a mouse too. */
+.w-icon-button:active {
+  opacity: 0.4;
+}
+
+@media (hover: hover) {
+  .w-link:hover svg {
+    transform: translateX(3px);
+  }
+
+  .w-link[data-arrow="down"]:hover svg {
+    transform: translateY(3px);
+  }
+
+  .w-link[data-arrow="back"]:hover svg {
+    transform: translateX(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .w-button,
+  .w-button svg,
+  .w-link svg,
+  .w-icon-button {
+    transition: none;
+  }
+
+  .w-button:not(:disabled):active {
+    transform: none;
+  }
+}
+
+/* No sliding arrow when motion is reduced: under the pointer it dims instead. */
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  .w-link:hover svg,
+  .w-link[data-arrow="down"]:hover svg,
+  .w-link[data-arrow="back"]:hover svg {
+    transform: none;
+    opacity: 0.6;
+  }
+
+  /* A button already answers by its background: its arrow just stays in place. */
+  .w-button:not(:disabled):hover svg,
+  .w-button[data-arrow="down"]:not(:disabled):hover svg {
+    transform: none;
+  }
+}
+
+/* Chinese has no spaces: a heading breaks after punctuation, not inside a word,
+   unless a line would otherwise overflow. */
+:lang(zh) :is(h1, h2, h3, h4) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 /* Brand charter 5.1: no ligatures in headings (Outfit). */
@@ -384,7 +685,7 @@ h4 {
    that don't have their own focus-visible styles */
 :focus-visible {
   outline: 2px solid currentColor;
-  outline-offset: 2px;
+  outline-offset: var(--w-focus-offset);
 }
 
 /* Remove the default outline only when not focus-visible

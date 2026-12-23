@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Barlow_Condensed } from "next/font/google";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, X } from "lucide-react";
+import { ArrowRight, X } from "lucide-react";
 import { BasicFitShowcase } from "./BasicFitShowcase";
 import styles from "./CaseStudiesSection.module.css";
 
@@ -177,7 +177,6 @@ export function CaseStudiesSection() {
                   </span>
                 )}
                 <i />
-                <span>{item.context}</span>
               </div>
               <div className={styles.copy}>
                 <h3 className={`${styles.client} ${condensed.className}`}>
@@ -192,7 +191,7 @@ export function CaseStudiesSection() {
                   aria-haspopup="dialog"
                   aria-label={t("viewCaseAria", { client: item.client })}
                 >
-                  {t("viewCase")} <ArrowRight size={15} aria-hidden="true" />
+                  {t("viewCase")} <ArrowRight size={18} aria-hidden="true" />
                 </button>
               </div>
             </div>
@@ -200,7 +199,7 @@ export function CaseStudiesSection() {
               className={styles.proofs}
               aria-label={t("resultsAria", { client: item.client })}
             >
-              <span className={styles.proofHeading}>{t("proofHeading")}</span>
+              <span className={styles.proofHeading}>{item.context}</span>
               <dl>
                 {item.proof.map(({ value, label }) => (
                   <div key={label}>
@@ -223,14 +222,16 @@ export function CaseStudiesSection() {
           <span>{study.context}</span>
           <button
             autoFocus
+            className="w-icon-button"
             onClick={() => dialog.current?.close()}
             aria-label={t("closeAria")}
+            title={t("closeAria")}
           >
-            <X size={23} />
+            <X size={24} aria-hidden="true" />
           </button>
         </div>
         <h2 id="case-dialog-title" className={condensed.className}>
-          {study.client} {study.subtitle}
+          {study.client} <span>{study.subtitle}</span>
         </h2>
         <p className={styles.dialogTitle}>{study.title}</p>
         <p className={styles.dialogBody}>{study.detail}</p>
@@ -245,10 +246,10 @@ export function CaseStudiesSection() {
         </dl>
         <Link
           href="/contact/brands"
-          className={styles.dialogContact}
+          className={`w-button ${styles.dialogContact}`}
           onClick={() => dialog.current?.close()}
         >
-          {t("dialogContact")} <ArrowUpRight size={18} />
+          {t("dialogContact")} <ArrowRight aria-hidden="true" />
         </Link>
       </dialog>
     </section>

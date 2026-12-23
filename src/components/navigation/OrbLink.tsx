@@ -13,6 +13,9 @@ interface OrbLinkProps {
   onFocus?: () => void;
   prefetch?: boolean;
   onClick?: (event: MouseEvent) => void;
+  /** Passed to the shared button styles (.w-button, .w-link). */
+  "data-tone"?: "light";
+  "data-arrow"?: "down";
 }
 
 /**
@@ -32,6 +35,8 @@ export function OrbLink({
   onFocus,
   prefetch,
   onClick,
+  "data-tone": dataTone,
+  "data-arrow": dataArrow,
 }: OrbLinkProps) {
   const navigateWithOrb = useOrbNavigate();
   const target = resolveOrbTarget(href);
@@ -53,6 +58,8 @@ export function OrbLink({
       onFocus={onFocus}
       prefetch={prefetch}
       onClick={handleClick}
+      data-tone={dataTone}
+      data-arrow={dataArrow}
     >
       {children}
     </Link>

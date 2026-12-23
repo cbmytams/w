@@ -6,22 +6,23 @@
     },
     "brands": {
       "title": "Contact marques",
-      "description": "Parlez-nous de votre campagne créateurs. Réponse sous 24\u00a0h."
+      "description": "Parlez-nous de votre campagne créateurs. Réponse sous 24 h."
     },
     "talents": {
       "title": "Contact talents",
-      "description": "Parlez-nous de votre carrière. Réponse sous 24\u00a0h."
+      "description": "Parlez-nous de votre carrière. Réponse sous 24 h."
     }
   },
   "common": {
     "logoAlt": "wafia",
     "homeAriaLabel": "wafia, accueil",
-    "back": "Retour"
+    "back": "Retour",
+    "newTab": "nouvel onglet"
   },
   "hub": {
     "eyebrow": "Contact",
     "title": "Parlons de votre projet.",
-    "intro": "Une campagne de marque ou un parcours de talent\u00a0: choisissez votre entrée, nous revenons vers vous sous 24\u00a0h.",
+    "intro": "Une campagne de marque ou un parcours de talent : choisissez votre entrée, nous revenons vers vous sous 24 h.",
     "brandsCta": "Je suis une marque",
     "talentsCta": "Je suis un talent"
   },
@@ -29,7 +30,7 @@
     "brands": {
       "eyebrow": "Contact marques",
       "title": "Remplissez le dossier.",
-      "intro": "Le brief qui lance tout\u00a0: votre marque, vos coordonnées, votre projet. Vous recevez sous 24\u00a0h un premier cadrage.",
+      "intro": "Le brief qui lance tout : votre marque, vos coordonnées, votre projet. Vous recevez sous 24 h un premier cadrage.",
       "fields": {
         "company": {
           "label": "Entreprise",
@@ -40,22 +41,22 @@
           "placeholder": "Prénom Nom"
         },
         "email": {
-          "label": "E-mail pro",
+          "label": "E-mail professionnel",
           "placeholder": "vous@marque.fr"
         },
         "objective": {
           "label": "Votre projet",
-          "placeholder": "Contexte, enjeux, timing."
+          "placeholder": "Contexte, enjeux, calendrier."
         }
       }
     },
     "talents": {
       "eyebrow": "Contact talents",
       "title": "Remplissez le dossier.",
-      "intro": "Qui vous êtes, où vous suivre, où vous voulez aller. Nous revenons vers vous sous 24\u00a0h.",
+      "intro": "Qui vous êtes, où vous suivre, où vous voulez aller. Nous revenons vers vous sous 24 h.",
       "fields": {
         "name": {
-          "label": "Nom complet",
+          "label": "Votre nom",
           "placeholder": "Prénom Nom"
         },
         "instagram": {
@@ -72,17 +73,28 @@
         }
       }
     },
-    "hint": "20 caractères minimum.",
-    "error": "L’envoi a échoué. Vérifiez votre connexion puis réessayez.",
-    "note": "<highlight>Réponse sous 24\u00a0h.</highlight> Un interlocuteur, pas un tunnel de vente.",
+    "hint": "Quelques lignes suffisent (20 caractères au minimum).",
+    "errors": {
+      "company": "Indiquez le nom de votre entreprise.",
+      "name": "Indiquez votre nom.",
+      "instagram": "Indiquez votre compte Instagram.",
+      "email": "Vérifiez cette adresse. Exemple : {example}",
+      "message": "Ajoutez quelques mots (20 caractères au minimum).",
+      "offline": "Pas de connexion. Vérifiez votre réseau, puis réessayez.",
+      "timeout": "Pas de réponse après 15 secondes. Réessayez ; si cela se reproduit, écrivez‑nous à contact@wafia.fr.",
+      "server": "L’envoi n’a pas abouti, de notre côté. Réessayez dans un instant ou écrivez‑nous à contact@wafia.fr.",
+      "rateLimit": "Trop d’envois en peu de temps. Réessayez dans quelques minutes."
+    },
+    "counter": "{count} sur {max} caractères",
+    "note": "<highlight>Un interlocuteur.</highlight> Pas un tunnel de vente.",
     "sending": "Envoi en cours",
     "submit": "Envoyer le dossier",
-    "rgpd": "En envoyant ce dossier, vous acceptez que WAFIA traite vos données pour répondre à votre demande (conservation 3 ans). Droits d’accès, de rectification et de suppression\u00a0: contact@wafia.fr. <privacy>Politique de confidentialité</privacy>",
+    "rgpd": "En envoyant ce dossier, vous acceptez que WAFIA traite vos données pour répondre à votre demande (conservation 3 ans). Droits d’accès, de rectification et de suppression : contact@wafia.fr. <privacy>Politique de confidentialité</privacy>",
     "success": {
       "eyebrow": "Dossier reçu",
       "title": "Merci, c’est bien reçu.",
-      "text": "Nous revenons vers vous sous 24\u00a0h.",
-      "back": "Retour"
+      "text": "Nous revenons vers vous sous 24 h.",
+      "back": "Retour à l’accueil"
     }
   }
 }

@@ -5,6 +5,7 @@ import { motion, useInView, type Transition } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { MOTION } from "@/lib/motion";
 import styles from "./BrandMethodSection.module.css";
 
 type MethodStep = {
@@ -14,24 +15,36 @@ type MethodStep = {
 
 const SWEEP = 1.8;
 const DIM = 0.5;
-const MUTED = "#9aa09a";
-const ACCENT = "#c23a1f";
-const EASE = [0.22, 1, 0.36, 1] as const;
+const MUTED = "#6c706b";
+const INK = "#19201e";
+const EASE = MOTION.ease;
 
+// The dot of the rail. The page transition blocks `initial` on first mount, so
+// the resting state is also given to `animate`: without it the dot stayed in
+// view at the start of the rail and never moved. Four keyframes, to match the
+// four `times` of the transition.
+const DOT_REST_X = { left: "0%", opacity: 0 };
+const DOT_RUN_X = { left: ["0%", "5%", "95%", "100%"], opacity: [0, 1, 1, 0] };
+const DOT_REST_Y = { top: "0%", opacity: 0 };
+const DOT_RUN_Y = { top: ["0%", "5%", "95%", "100%"], opacity: [0, 1, 1, 0] };
+
+// With reduced motion the step only fades in: it does not rise.
 const stepVariants = {
-  idle: { opacity: DIM, y: 8 },
-  lit: (delay: number) => ({
+  idle: ({ still }: StepMotion) => ({ opacity: DIM, y: still ? 0 : 8 }),
+  lit: ({ delay }: StepMotion) => ({
     opacity: 1,
     y: 0,
-    transition: { delay, duration: 0.6, ease: EASE },
+    transition: { delay, duration: MOTION.slow, ease: EASE },
   }),
 };
+
+type StepMotion = { delay: number; still: boolean };
 
 const numberVariants = {
   idle: { color: MUTED },
   lit: (delay: number) => ({
-    color: ACCENT,
-    transition: { delay, duration: 0.6 },
+    color: INK,
+    transition: { delay, duration: MOTION.slow },
   }),
 };
 
@@ -40,11 +53,13 @@ function LitStep({
   index,
   total,
   lit,
+  still,
 }: {
   step: MethodStep;
   index: number;
   total: number;
   lit: boolean;
+  still: boolean;
 }) {
   // The rail reaches each column at (index / total) * SWEEP; the step lights
   // just behind it.
@@ -55,7 +70,7 @@ function LitStep({
       <motion.div
         className={styles.stepInner}
         variants={stepVariants}
-        custom={delay}
+        custom={{ delay, still }}
         initial="idle"
         animate={lit ? "lit" : "idle"}
       >
@@ -67,9 +82,12 @@ function LitStep({
           >
             {String(index + 1).padStart(2, "0")}
           </motion.span>
-          <span className={styles.connector}>
-            <ArrowRight size={16} strokeWidth={1} />
-          </span>
+          {/* A mark between two steps: the last one has none. */}
+          {index < total - 1 && (
+            <span className={styles.connector}>
+              <ArrowRight size={16} />
+            </span>
+          )}
         </div>
         <div className={styles.copy}>
           <h3>{step.title}</h3>
@@ -121,10 +139,8 @@ export function BrandMethodSection() {
           {!reduceMotion && (
             <motion.i
               className={styles.head}
-              initial={{ left: "0%", opacity: 0 }}
-              animate={
-                lit ? { left: "100%", opacity: [0, 1, 1, 0] } : undefined
-              }
+              initial={DOT_REST_X}
+              animate={lit ? DOT_RUN_X : DOT_REST_X}
               transition={dot}
             />
           )}
@@ -142,10 +158,8 @@ export function BrandMethodSection() {
             {!reduceMotion && (
               <motion.i
                 className={styles.headV}
-                initial={{ top: "0%", opacity: 0 }}
-                animate={
-                  lit ? { top: "100%", opacity: [0, 1, 1, 0] } : undefined
-                }
+                initial={DOT_REST_Y}
+                animate={lit ? DOT_RUN_Y : DOT_REST_Y}
                 transition={dot}
               />
             )}
@@ -158,6 +172,7 @@ export function BrandMethodSection() {
                 index={index}
                 total={steps.length}
                 lit={lit}
+                still={Boolean(reduceMotion)}
               />
             ))}
           </ol>

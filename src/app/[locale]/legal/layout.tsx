@@ -28,9 +28,7 @@ export default async function LegalLayout({
         navAriaLabel={t("nav.ariaLabel")}
         mobileNavAriaLabel={t("nav.mobileAriaLabel")}
       />
-      <div className="relative z-10 min-h-screen bg-[#f5f5f2] px-5 pt-[7.5rem] pb-28 sm:px-8 sm:pt-[8.75rem]">
-        <div className="mx-auto max-w-3xl">{children}</div>
-      </div>
+      <div className="w-under-bar">{children}</div>
     </PageShell>
   );
 }

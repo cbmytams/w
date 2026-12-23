@@ -6,22 +6,23 @@
     },
     "brands": {
       "title": "Contacto para marcas",
-      "description": "Cuéntanos tu campaña con creadores. Respuesta en 24 h."
+      "description": "Cuéntanos tu campaña con creadores. Respuesta en 24 h."
     },
     "talents": {
       "title": "Contacto para talentos",
-      "description": "Cuéntanos tu trayectoria. Respuesta en 24 h."
+      "description": "Cuéntanos tu trayectoria. Respuesta en 24 h."
     }
   },
   "common": {
     "logoAlt": "wafia",
     "homeAriaLabel": "wafia, inicio",
-    "back": "Volver"
+    "back": "Volver",
+    "newTab": "nueva pestaña"
   },
   "hub": {
     "eyebrow": "Contacto",
     "title": "Hablemos de tu proyecto.",
-    "intro": "Una campaña de marca o una trayectoria como talento: elige tu punto de entrada y te respondemos en 24 h.",
+    "intro": "Una campaña de marca o una trayectoria como talento: elige tu punto de entrada y te respondemos en 24 h.",
     "brandsCta": "Soy una marca",
     "talentsCta": "Soy un talento"
   },
@@ -29,7 +30,7 @@
     "brands": {
       "eyebrow": "Contacto marcas",
       "title": "Completa el dosier.",
-      "intro": "El brief que lo pone todo en marcha: tu marca, tus datos de contacto, tu proyecto. En 24 h recibes un primer planteamiento.",
+      "intro": "El brief que lo pone todo en marcha: tu marca, tus datos de contacto, tu proyecto. En 24 h recibes un primer planteamiento.",
       "fields": {
         "company": {
           "label": "Empresa",
@@ -52,10 +53,10 @@
     "talents": {
       "eyebrow": "Contacto talentos",
       "title": "Completa el dosier.",
-      "intro": "Quién eres, dónde seguirte, adónde quieres llegar. Te respondemos en 24 h.",
+      "intro": "Quién eres, dónde seguirte, adónde quieres llegar. Te respondemos en 24 h.",
       "fields": {
         "name": {
-          "label": "Nombre completo",
+          "label": "Tu nombre",
           "placeholder": "Nombre y apellidos"
         },
         "instagram": {
@@ -72,17 +73,28 @@
         }
       }
     },
-    "hint": "Mínimo 20 caracteres.",
-    "error": "El envío ha fallado. Comprueba tu conexión e inténtalo de nuevo.",
-    "note": "<highlight>Respuesta en 24 h.</highlight> Un interlocutor, no un embudo de ventas.",
+    "hint": "Bastan unas líneas (mínimo\u00a020\u00a0caracteres).",
+    "errors": {
+      "company": "Indica el nombre de tu empresa.",
+      "name": "Indica tu nombre.",
+      "instagram": "Indica tu cuenta de Instagram.",
+      "email": "Revisa esta dirección. Ejemplo: {example}",
+      "message": "Añade unas palabras (mínimo\u00a020\u00a0caracteres).",
+      "offline": "Sin conexión. Comprueba tu red e inténtalo de nuevo.",
+      "timeout": "Sin respuesta tras 15 segundos. Inténtalo de nuevo; si vuelve a ocurrir, escríbenos a contact@wafia.fr.",
+      "server": "El envío no se ha completado por nuestra parte. Inténtalo de nuevo en un momento o escríbenos a contact@wafia.fr.",
+      "rateLimit": "Demasiados envíos en poco tiempo. Inténtalo de nuevo en unos minutos."
+    },
+    "counter": "{count} de {max} caracteres",
+    "note": "<highlight>Un interlocutor.</highlight> No un embudo de ventas.",
     "sending": "Enviando",
     "submit": "Enviar el dosier",
-    "rgpd": "Al enviar este dosier, aceptas que WAFIA trate tus datos para responder a tu solicitud (conservación: 3 años). Derechos de acceso, rectificación y supresión: contact@wafia.fr. <privacy>Política de privacidad</privacy>",
+    "rgpd": "Al enviar este dosier, aceptas que WAFIA trate tus datos para responder a tu solicitud (conservación: 3 años). Derechos de acceso, rectificación y supresión: contact@wafia.fr. <privacy>Política de privacidad</privacy>",
     "success": {
       "eyebrow": "Dosier recibido",
       "title": "Gracias, lo hemos recibido.",
-      "text": "Te respondemos en 24 h.",
-      "back": "Volver"
+      "text": "Te respondemos en 24 h.",
+      "back": "Volver al inicio"
     }
   }
 }

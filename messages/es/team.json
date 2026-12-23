@@ -1,22 +1,21 @@
 {
   "section": {
-    "eyebrow": "El equipo operativo",
+    "eyebrow": "El equipo",
     "title": "Expertos<br></br>en el terreno.<br></br>Y en cultura.",
     "body": "Las buenas campañas tienen algo de evidente. No fuerzan. Encuentran el ritmo justo, el rostro justo, la forma justa de existir. Eso es lo que el equipo de wafia busca construir.",
     "discover": "Conocer al equipo",
     "portraitsAria": "El equipo de wafia",
-    "caption": "Del brief a la idea · de la idea al contenido",
     "noteAria": "Nuestra forma de trabajar",
-    "note": "Personas.<br></br>Ideas.<br></br>Cosas concretas."
+    "note": "Personas.<br></br>Ideas.<br></br>Lo concreto."
   },
   "drawer": {
     "closeBackdropAria": "Cerrar la presentación del equipo",
     "closeAria": "Cerrar",
-    "eyebrow": "El equipo operativo",
+    "eyebrow": "El equipo",
     "title": "El equipo detrás<br></br>de lo evidente.",
     "intro": "No venimos a añadir ruido en torno a una marca. Buscamos lo que de verdad puede calar: una idea simple, una presencia acertada, un contenido que da ganas de verse.",
     "portraitAlt": "Retrato de {name}",
-    "linkedinAria": "LinkedIn de {name}",
+    "linkedinAria": "LinkedIn de {name} (nueva pestaña)",
     "emailAria": "Escribir a {name}",
     "paperLabel": "Sobre el papel",
     "realLifeLabel": "En la vida real",

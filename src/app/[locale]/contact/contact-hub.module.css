@@ -1,146 +1,91 @@
 .section {
-  min-height: 100svh;
-  background: #f5f5ef;
-  color: #19201e;
-  font-family: var(--font-plus-jakarta), sans-serif;
+  display: flex;
+  flex-direction: column;
+  /* The footer of the site follows: the page leaves it its line, so nothing scrolls on a
+     screen where everything fits. */
+  min-height: calc(100svh - var(--w-footer-height));
+  background: var(--w-ivory);
+  color: var(--w-ink);
+  font-family: var(--w-font-text);
 }
 
+/* Same bar as the home page: 80px high, a rule from edge to edge, the logo 96px wide. */
 .top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 88%;
-  max-width: 1500px;
-  margin: 0 auto;
-  padding: 26px 0;
+  /* 80px of bar plus the rule under it, as on the home page. */
+  box-sizing: content-box;
+  height: 80px;
+  padding: 0 var(--w-gutter);
+  border-bottom: 1px solid var(--w-rule);
 }
 
 .logo {
   display: inline-flex;
+  align-items: center;
+  flex: none;
+  width: 96px;
+  min-height: 44px;
 }
 
+/* The viewBox of the logo keeps 5.09 % of empty space on the left. */
 .logo img {
   display: block;
-  height: 26px;
-  width: auto;
-  /* wafia.svg keeps 5.09% of empty space on its left: align the drawn letters. */
+  width: 100%;
+  height: auto;
   translate: -5.09% 0;
 }
 
-.back {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #19201e;
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px solid #19201e24;
-  padding-bottom: 3px;
-  transition:
-    color 0.2s ease,
-    border-color 0.2s ease;
-}
-
-.back:hover {
-  color: #c23a1f;
-  border-color: #c23a1f;
-}
-
-.back:focus-visible {
-  outline: 2px solid #c23a1f;
-  outline-offset: 3px;
-}
-
+/* The block sits in the middle of the screen height instead of its top corner. */
 .inner {
-  width: 88%;
-  max-width: 1500px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: calc(100% - 2 * var(--w-gutter));
   margin: 0 auto;
-  padding: clamp(40px, 8vw, 110px) 0;
+  padding: var(--w-space-m) 0 var(--w-space-l);
 }
 
 .eyebrow {
-  margin: 0 0 20px;
-  color: #c23a1f;
-  font-size: 11px;
-  font-weight: 760;
-  letter-spacing: 0.14em;
+  margin: 0 0 var(--w-label-gap);
+  color: var(--w-orange-text);
+  font: 500 var(--w-label) / 1 var(--w-font-text);
+  letter-spacing: var(--w-label-tracking);
   text-transform: uppercase;
 }
 
 .title {
   margin: 0;
-  font-family: var(--font-outfit), sans-serif;
-  font-size: clamp(40px, 5vw, 72px);
-  font-weight: 700;
-  line-height: 0.98;
+  font: 600 var(--w-display) / 1.1 var(--w-font-title);
   text-transform: uppercase;
   text-wrap: balance;
 }
 
 .intro {
   margin: 22px 0 0;
-  max-width: 52ch;
-  color: #515650;
-  font-size: 15px;
-  line-height: 1.65;
+  /* Never wider than the rule of the two choices below. */
+  max-width: min(52ch, 640px);
+  font-size: var(--w-text);
+  line-height: var(--w-leading);
 }
 
 .choices {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  align-items: center;
+  gap: 14px 32px;
   margin-top: 36px;
   padding-top: 30px;
-  border-top: 2px solid #19201e;
+  border-top: 2px solid var(--w-ink);
   max-width: 640px;
 }
 
-.primary,
-.secondary {
-  display: inline-flex;
-  align-items: center;
-  padding: 17px 30px;
-  font-family: var(--font-outfit), sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: none;
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease;
-}
-
-.primary {
-  background: #19201e;
-  color: #f5f5ef;
-}
-
-.secondary {
-  border: 1px solid rgb(25 32 30 / 30%);
-  color: #19201e;
-}
-
-.secondary:hover {
-  border-color: #c23a1f;
-  color: #c23a1f;
-}
-
-.primary:focus-visible,
-.secondary:focus-visible {
-  outline: 2px solid #c23a1f;
-  outline-offset: 3px;
-}
-
-@media (max-width: 700px) {
-  .top,
-  .inner {
-    width: 86%;
-  }
-
-  .primary,
-  .secondary {
-    width: 100%;
-    justify-content: center;
+/* On a narrow screen the thick rule runs to the page gutter, like everything else. */
+@media (max-width: 850px) {
+  .choices {
+    max-width: none;
   }
 }
 
@@ -161,38 +106,39 @@
   justify-content: center;
   min-width: 44px;
   min-height: 44px;
-  color: #19201e;
-  font-size: 12px;
-  font-weight: 600;
+  color: var(--w-ink);
+  font-size: var(--w-label);
+  /* As in the bar of the home page: regular, bold for the current language. */
+  font-weight: 400;
   text-decoration: none;
   opacity: 0.7;
-  transition: opacity 0.2s ease;
+  transition: opacity var(--w-fast) var(--w-ease);
 }
 
-.locales a:hover,
 .locales a[aria-current="true"] {
   opacity: 1;
+}
+
+@media (hover: hover) {
+  .locales a:hover {
+    opacity: 1;
+  }
+}
+
+/* After the hover and the current state: the press wins over both. */
+.locales a:active,
+.locales a[aria-current="true"]:active {
+  opacity: 0.4;
 }
 
 .locales a[aria-current="true"] {
   font-weight: 700;
 }
 
+.logo:focus-visible,
 .locales a:focus-visible {
-  outline: 2px solid #c23a1f;
-  outline-offset: 3px;
-}
-
-@media (pointer: coarse) {
-  .back {
-    position: relative;
-  }
-
-  .back::after {
-    content: "";
-    position: absolute;
-    inset: -12px -8px;
-  }
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -201,18 +147,25 @@
   }
 }
 
-@media (max-width: 400px) {
-  .topEnd {
-    gap: 8px;
+@media (max-width: 900px) {
+  .top {
+    height: 72px;
   }
 
-  .locales a {
-    min-width: 36px;
+  .logo {
+    width: 88px;
   }
 }
 
-/* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
-.primary {
-  --selection-bg: #f5f5f2;
-  --selection-ink: #19201e;
+/* On a narrow phone the four language links keep their 44px: "Retour" goes,
+   the logo already leads to the home page. */
+@media (max-width: 400px) {
+  .back {
+    display: none;
+  }
+
+  /* The last code then ends on the page margin; its 44px box runs past it. */
+  .locales {
+    margin-right: -12px;
+  }
 }

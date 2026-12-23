@@ -12,6 +12,7 @@ import {
   BRAND_TEAM_PROFILES,
   type BrandTeamProfileCopy,
 } from "@/components/for-brands/brand-team-content";
+import { MOTION } from "@/lib/motion";
 import styles from "./BrandTeamDrawer.module.css";
 
 type BrandTeamDrawerProps = {
@@ -64,7 +65,7 @@ export function BrandTeamDrawer({ open, onClose }: BrandTeamDrawerProps) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: MOTION.fast, ease: MOTION.ease }}
           />
           <motion.aside
             ref={panelRef}
@@ -78,17 +79,18 @@ export function BrandTeamDrawer({ open, onClose }: BrandTeamDrawerProps) {
             exit={reduceMotion ? { opacity: 0 } : { x: "100%" }}
             transition={
               reduceMotion
-                ? { duration: 0.18 }
+                ? { duration: MOTION.fast }
                 : { type: "spring", stiffness: 290, damping: 34, mass: 0.9 }
             }
           >
             <button
               type="button"
               onClick={onClose}
-              className={styles.close}
+              className={`w-icon-button ${styles.close}`}
               aria-label={t("drawer.closeAria")}
+              title={t("drawer.closeAria")}
             >
-              <X aria-hidden="true" size={28} strokeWidth={1.6} />
+              <X aria-hidden="true" size={24} />
             </button>
 
             <div className={styles.drawerHeader}>
@@ -122,22 +124,24 @@ export function BrandTeamDrawer({ open, onClose }: BrandTeamDrawerProps) {
                         aria-label={t("drawer.linkedinAria", {
                           name: profile.name,
                         })}
+                        title={t("drawer.linkedinAria", {
+                          name: profile.name,
+                        })}
                         className={styles.socialLink}
                       >
-                        <Linkedin
-                          aria-hidden="true"
-                          size={17}
-                          strokeWidth={1.8}
-                        />
+                        <Linkedin aria-hidden="true" size={18} />
                       </a>
                       <a
                         href={`mailto:${profile.email}`}
                         aria-label={t("drawer.emailAria", {
                           name: profile.name,
                         })}
+                        title={t("drawer.emailAria", {
+                          name: profile.name,
+                        })}
                         className={styles.socialLink}
                       >
-                        <Mail aria-hidden="true" size={17} strokeWidth={1.8} />
+                        <Mail aria-hidden="true" size={18} />
                       </a>
                     </div>
                   </div>
@@ -159,9 +163,12 @@ export function BrandTeamDrawer({ open, onClose }: BrandTeamDrawerProps) {
               ))}
             </div>
 
-            <Link href="/contact/brands" className={styles.drawerCta}>
+            <Link
+              href="/contact/brands"
+              className={`w-button ${styles.drawerCta}`}
+            >
               {t("drawer.cta")}
-              <ArrowRight aria-hidden="true" size={19} strokeWidth={1.8} />
+              <ArrowRight aria-hidden="true" />
             </Link>
           </motion.aside>
         </>

@@ -3,6 +3,7 @@
  * Re-usable across multiple routes for consistent input validation.
  */
 import { z } from "zod";
+import { CONTACT_EMAIL_PATTERN } from "./contact-fields";
 
 // ============================================
 // Contact Form
@@ -17,7 +18,7 @@ export const ContactFormSchema = z.object({
   email: z
     .string()
     .trim()
-    .email("Adresse email invalide")
+    .regex(CONTACT_EMAIL_PATTERN, "Adresse email invalide")
     .max(160, "L'adresse email est trop longue"),
   company: z
     .string()

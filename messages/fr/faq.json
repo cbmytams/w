@@ -1,30 +1,30 @@
 {
-  "eyebrow": "FAQ",
+  "eyebrow": "Questions",
   "title": "Vos questions.<br></br>Nos réponses.",
   "items": [
     {
-      "q": "Travaillez-vous avec des startups\u00a0?",
+      "q": "Vous travaillez avec des startups\u00a0?",
       "a": "Oui. Le bon sujet n’est pas la taille de la marque, mais la clarté du moment\u00a0: ce qu’il faut raconter, à qui, et avec quelle ambition."
     },
     {
-      "q": "Peut-on tester sur une seule campagne\u00a0?",
-      "a": "Oui. Une première campagne peut servir de terrain propre\u00a0: on apprend vite, on garde ce qui marche et on construit la suite avec plus de précision."
+      "q": "Peut‑on commencer par une seule campagne\u00a0?",
+      "a": "Oui. Une première campagne peut servir de terrain propre\u00a0: nous apprenons vite, nous gardons ce qui marche et nous construisons la suite avec plus de précision."
     },
     {
-      "q": "Vous faites uniquement de l’influence\u00a0?",
-      "a": "Non. On part de l’idée, puis on assemble les bons créateurs, les bons formats, la production et la diffusion. L’influence devient plus forte quand elle a une vraie direction."
+      "q": "Vous ne faites que de l’influence\u00a0?",
+      "a": "Non. Nous partons de l’idée, puis nous assemblons les bons créateurs, les bons formats, la production et la diffusion. L’influence devient plus forte quand elle a une vraie direction."
     },
     {
-      "q": "Comment mesure-t-on les résultats\u00a0?",
-      "a": "On regarde ce qui aide à décider\u00a0: attention, engagement, trafic, réutilisation des contenus, coût par résultat et qualité des signaux. Pas seulement les chiffres qui brillent."
+      "q": "Comment mesurez‑vous les résultats\u00a0?",
+      "a": "Nous regardons ce qui aide à décider\u00a0: attention, engagement, trafic, réutilisation des contenus, coût par résultat et qualité des signaux. Pas seulement les chiffres qui brillent."
     },
     {
-      "q": "Les droits d’utilisation sont gérés\u00a0?",
-      "a": "Oui. Quand un contenu mérite de durer, il faut pouvoir le réutiliser simplement\u00a0: en organique, en paid, sur les bons canaux et au bon moment."
+      "q": "Vous gérez les droits d’usage des contenus\u00a0?",
+      "a": "Oui. Les droits d’usage sont cadrés dès le départ, avec les formats. Quand un contenu mérite de durer, il faut pouvoir le réutiliser simplement\u00a0: en organique, en publicité, sur les bons canaux et au bon moment."
     },
     {
-      "q": "C’est notre première campagne d’influence. Vous nous aidez\u00a0?",
-      "a": "Oui. On pose le cadre avec vous, puis on avance étape par étape\u00a0: idée, talents, formats, production, diffusion, lecture des résultats."
+      "q": "C’est notre première campagne d’influence. Vous nous accompagnez\u00a0?",
+      "a": "Oui. Nous posons le cadre avec vous, puis nous avançons étape par étape\u00a0: idée, talents, formats, production, diffusion, lecture des résultats."
     }
   ]
 }

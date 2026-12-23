@@ -1,8 +1,9 @@
 {
   "navAriaLabel": "法律信息",
+  "contactAria": "给wafia写信",
   "links": {
-    "mentions": "法律声明",
-    "privacy": "隐私政策",
-    "cookies": "Cookie政策"
+    "mentions": "法\u2060律声\u2060明",
+    "privacy": "隐\u2060私政\u2060策",
+    "cookies": "Cookie政\u2060策"
   }
 }

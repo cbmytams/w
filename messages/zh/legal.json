@@ -1,62 +1,62 @@
 {
-  "courtesyNotice": "本译文仅供参考，以法语版本为准。",
+  "courtesyNotice": "本\u2060译\u2060文仅\u2060供\u2060参\u2060考，以\u2060法\u2060语版\u2060本为\u2060准。",
   "nav": {
     "links": {
-      "mentions": "法律声明",
-      "privacy": "隐私",
+      "mentions": "法\u2060律声\u2060明",
+      "privacy": "隐\u2060私",
       "cookies": "Cookie"
     },
-    "mobileLabel": "法律信息",
+    "mobileLabel": "法\u2060律信\u2060息",
     "ariaLabel": "法律信息导航",
     "mobileAriaLabel": "法律信息移动端导航"
   },
   "page": {
-    "eyebrow": "正式文件",
-    "updated": "最后更新：{date}"
+    "eyebrow": "正\u2060式文\u2060件",
+    "updated": "最\u2060后更\u2060新：{date}"
   },
   "documents": {
     "mentions": {
-      "title": "法律声明",
-      "description": "wafia网站的发布方、托管服务与知识产权信息。",
-      "lede": "wafia.fr网站的发布方与托管方。",
+      "title": "法\u2060律声\u2060明",
+      "description": "wafia网\u2060站\u2060的发\u2060布\u2060方、托\u2060管服\u2060务与\u2060知\u2060识产\u2060权信\u2060息。",
+      "lede": "wafia.fr网\u2060站\u2060的发\u2060布\u2060方与\u2060托\u2060管\u2060方。",
       "updatedAt": "2026年12月19日",
       "sections": [
         {
-          "title": "发布方",
+          "title": "发\u2060布\u2060方",
           "blocks": [
             {
               "type": "facts",
               "items": [
                 {
-                  "label": "公司",
+                  "label": "公\u2060司",
                   "value": "WAFIA (SASU)"
                 },
                 {
-                  "label": "注册地址",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "label": "注\u2060册地\u2060址",
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve‑le‑Roi, France"
                 },
                 {
-                  "label": "商业与公司注册处（RCS）",
+                  "label": "商\u2060业与\u2060公\u2060司注\u2060册处（RCS）",
                   "value": "Créteil 929 439 735"
                 },
                 {
-                  "label": "注册资本",
-                  "value": "1000欧元"
+                  "label": "注\u2060册资\u2060本",
+                  "value": "1000欧\u2060元"
                 },
                 {
-                  "label": "欧盟增值税号",
+                  "label": "欧\u2060盟增\u2060值税\u2060号",
                   "value": "FR 91 929 439 735"
                 },
                 {
-                  "label": "出版负责人",
+                  "label": "出\u2060版负\u2060责\u2060人",
                   "value": "Sasha GUETTAT"
                 },
                 {
-                  "label": "联系方式",
+                  "label": "联\u2060系\u2060方\u2060式",
                   "value": "contact@wafia.fr"
                 },
                 {
-                  "label": "电话",
+                  "label": "电\u2060话",
                   "value": "+33 7 67 36 74 70"
                 }
               ]
@@ -64,21 +64,21 @@
           ]
         },
         {
-          "title": "托管",
+          "title": "托\u2060管",
           "blocks": [
             {
               "type": "facts",
               "items": [
                 {
-                  "label": "托管方",
+                  "label": "托\u2060管\u2060方",
                   "value": "OVH SAS"
                 },
                 {
-                  "label": "地址",
-                  "value": "2 rue Kellermann, 59100 Roubaix — France"
+                  "label": "地\u2060址",
+                  "value": "2 rue Kellermann, 59100 Roubaix, France"
                 },
                 {
-                  "label": "电话",
+                  "label": "电\u2060话",
                   "value": "1007"
                 }
               ]
@@ -86,38 +86,38 @@
           ]
         },
         {
-          "title": "知识产权",
+          "title": "知\u2060识产\u2060权",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "本网站的内容、标志及wafia品牌均受知识产权法保护。未经WAFIA事先书面许可，禁止任何复制或使用。"
+              "text": "本\u2060网\u2060站\u2060的内\u2060容、标\u2060志及wafia品\u2060牌均\u2060受知\u2060识产\u2060权法保\u2060护。未\u2060经WAFIA事\u2060先书\u2060面许\u2060可，禁\u2060止任\u2060何复\u2060制或\u2060使\u2060用。"
             }
           ]
         }
       ]
     },
     "privacy": {
-      "title": "隐私政策",
-      "description": "wafia网站上您的个人数据的收集、使用与保护。",
-      "lede": "WAFIA如何处理通过wafia.fr提交的数据。",
+      "title": "隐\u2060私政\u2060策",
+      "description": "wafia网\u2060站\u2060上您\u2060的个\u2060人数\u2060据\u2060的收\u2060集、使\u2060用与\u2060保\u2060护。",
+      "lede": "WAFIA如\u2060何处\u2060理通\u2060过wafia.fr提\u2060交\u2060的数\u2060据。",
       "updatedAt": "2026年12月19日",
       "sections": [
         {
-          "title": "数据控制者",
+          "title": "数\u2060据控\u2060制\u2060者",
           "blocks": [
             {
               "type": "facts",
               "items": [
                 {
-                  "label": "公司",
+                  "label": "公\u2060司",
                   "value": "WAFIA (SASU)"
                 },
                 {
-                  "label": "注册地址",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "label": "注\u2060册地\u2060址",
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve‑le‑Roi, France"
                 },
                 {
-                  "label": "联系方式",
+                  "label": "联\u2060系\u2060方\u2060式",
                   "value": "contact@wafia.fr"
                 }
               ]
@@ -125,107 +125,107 @@
           ]
         },
         {
-          "title": "收集的数据",
+          "title": "收\u2060集\u2060的数\u2060据",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "仅限处理您的请求所必需的数据："
+              "text": "仅\u2060限处\u2060理您\u2060的请\u2060求所\u2060必\u2060需\u2060的数\u2060据："
             },
             {
               "type": "list",
               "items": [
-                "姓名",
-                "电子邮箱地址",
-                "电话号码",
-                "您的社交媒体链接（申请时提供）"
+                "姓\u2060名",
+                "电\u2060子邮\u2060箱地\u2060址",
+                "电\u2060话号\u2060码",
+                "您\u2060的社\u2060交媒\u2060体链\u2060接（申\u2060请\u2060时提\u2060供）"
               ]
             }
           ]
         },
         {
-          "title": "处理目的与法律依据",
+          "title": "处\u2060理目\u2060的与\u2060法\u2060律依\u2060据",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "您的数据用于答复您的联系或报价请求、审核您的申请（合同订立前措施，依据GDPR（通用数据保护条例）第6条第1款b项），以及保障本网站的安全（正当利益，依据GDPR第6条第1款f项）。"
+              "text": "您\u2060的数\u2060据用\u2060于答\u2060复您\u2060的联\u2060系或\u2060报\u2060价请\u2060求、审\u2060核您\u2060的申\u2060请（合\u2060同订\u2060立\u2060前措\u2060施，依\u2060据GDPR（通\u2060用数\u2060据保\u2060护条\u2060例）第6条\u2060第1款b项），以\u2060及保\u2060障本\u2060网\u2060站\u2060的安\u2060全（正\u2060当利\u2060益，依\u2060据GDPR第6条\u2060第1款f项）。"
             }
           ]
         },
         {
-          "title": "保存期限与接收方",
+          "title": "保\u2060存期\u2060限与\u2060接\u2060收\u2060方",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "联系数据自最后一次沟通之日起保存3年，申请材料保存2年。上述数据仅供WAFIA团队及其分包商使用：OVH（托管）、Sentry（技术错误监控）和Upstash（表单保护）。其中部分分包商可能位于欧盟境外，适用欧盟委员会的标准合同条款。"
+              "text": "联\u2060系数\u2060据自最\u2060后一\u2060次沟\u2060通\u2060之日\u2060起保\u2060存3年，申\u2060请材\u2060料保\u2060存2年。上\u2060述数\u2060据仅\u2060供WAFIA团\u2060队及\u2060其分\u2060包\u2060商使\u2060用：OVH（托\u2060管）、Sentry（技\u2060术错\u2060误监\u2060控）和Upstash（表\u2060单保\u2060护）。其\u2060中部\u2060分分\u2060包\u2060商可\u2060能位\u2060于欧\u2060盟境\u2060外，适\u2060用欧\u2060盟\u2060委\u2060员\u2060会\u2060的标\u2060准合\u2060同条\u2060款。"
             }
           ]
         },
         {
-          "title": "您的权利",
+          "title": "您\u2060的权\u2060利",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "根据GDPR第15至22条，您享有访问权、更正权、删除权、限制处理权、数据可携带权和反对权，并有权随时撤回同意。如需行使上述权利，请通过contact@wafia.fr联系我们。"
+              "text": "根\u2060据GDPR第15至22条，您享\u2060有访\u2060问\u2060权、更\u2060正\u2060权、删\u2060除\u2060权、限\u2060制处\u2060理\u2060权、数\u2060据\u2060可\u2060携\u2060带\u2060权和\u2060反\u2060对\u2060权，并\u2060有\u2060权随\u2060时撤\u2060回同\u2060意。如\u2060需行\u2060使上\u2060述权\u2060利，请\u2060通\u2060过contact@wafia.fr联\u2060系我\u2060们。"
             }
           ]
         },
         {
-          "title": "投诉",
+          "title": "投\u2060诉",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "您可以向CNIL（法国数据保护机构）提出投诉，地址：3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07。"
+              "text": "您可\u2060以向CNIL（法\u2060国数\u2060据保\u2060护机\u2060构）提\u2060出投\u2060诉，地\u2060址：3\u00a0place de\u00a0Fontenoy, TSA\u00a080715, 75334\u00a0Paris Cedex 07。"
             }
           ]
         }
       ]
     },
     "cookies": {
-      "title": "Cookie政策",
-      "description": "关于wafia网站所用Cookie及其管理方式的说明。",
-      "lede": "wafia.fr上设置的Cookie及其管理方式。",
+      "title": "Cookie政\u2060策",
+      "description": "关\u2060于wafia网\u2060站所\u2060用Cookie及\u2060其管\u2060理方\u2060式\u2060的说\u2060明。",
+      "lede": "wafia.fr上设\u2060置\u2060的Cookie及\u2060其管\u2060理方\u2060式。",
       "updatedAt": "2026年12月19日",
       "sections": [
         {
-          "title": "什么是Cookie？",
+          "title": "什\u2060么是Cookie？",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "访问网站时存储在您设备上的文本文件，用于在有限时间内记住某些信息。"
+              "text": "访\u2060问网\u2060站\u2060时存\u2060储在\u2060您设\u2060备上\u2060的文\u2060本文\u2060件，用\u2060于在\u2060有\u2060限时\u2060间\u2060内记\u2060住某\u2060些信\u2060息。"
             }
           ]
         },
         {
-          "title": "所用Cookie",
+          "title": "所\u2060用Cookie",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "wafia.fr不设置任何广告Cookie、社交网络像素或受众统计工具。"
+              "text": "wafia.fr不\u2060设\u2060置任\u2060何广\u2060告Cookie、社\u2060交网\u2060络像\u2060素或\u2060受\u2060众统\u2060计工\u2060具。"
             },
             {
               "type": "list",
               "items": [
-                "Sentry — 技术错误检测，有效期为会话期间。"
+                "Sentry：技\u2060术错\u2060误检\u2060测，有\u2060效\u2060期为\u2060会\u2060话期\u2060间。"
               ]
             }
           ]
         },
         {
-          "title": "您的选择",
+          "title": "您\u2060的选\u2060择",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "您可以随时通过浏览器设置（Chrome、Safari、Firefox、Edge）拒绝或删除Cookie，也可以参阅CNIL的指南。"
+              "text": "您可\u2060以随\u2060时通\u2060过浏\u2060览\u2060器设\u2060置（Chrome、Safari、Firefox、Edge）拒\u2060绝或\u2060删\u2060除Cookie，也\u2060可\u2060以参\u2060阅CNIL的指\u2060南。"
             },
             {
               "type": "links",
               "items": [
                 {
-                  "label": "CNIL Cookie指南（法语）",
+                  "label": "CNIL Cookie指\u2060南（法\u2060语）",
                   "href": "https://www.cnil.fr/fr/cookies-les-outils-pour-les-maitriser"
                 },
                 {
-                  "label": "隐私政策",
+                  "label": "隐\u2060私政\u2060策",
                   "href": "/legal/privacy"
                 }
               ]

@@ -1,17 +1,17 @@
 {
   "error": {
-    "metaTitle": "Error – wafia",
+    "metaTitle": "Error | wafia",
     "eyebrow": "Error 500",
     "title": "Something went wrong",
-    "description": "Try again, or contact us if the problem persists.",
+    "description": "The problem is on our side. Try again in a moment.",
     "retry": "Try again",
-    "support": "Support"
+    "support": "Write to us"
   },
   "notFound": {
-    "metaDescription": "The page you requested doesn’t exist. Find all our resources on influencer marketing.",
-    "title": "Page not found",
-    "description": "The URL you’re looking for looks incorrect, or the page has moved. Let’s get you back on a more stable connection.",
+    "metaDescription": "This address does not lead to any page of the wafia site.",
+    "title": "Page not\u00a0found",
+    "description": "This address does not lead to any page. It may have changed, or it may contain\u00a0a\u00a0typo.",
     "home": "Back to home",
-    "contact": "Contact the agency"
+    "contact": "Contact us"
   }
 }

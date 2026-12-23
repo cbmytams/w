@@ -1,8 +1,8 @@
 {
-  "sectionLabel": "wafia, du premier brief à la diffusion",
+  "sectionLabel": "wafia, agence d’influence pour les marques",
   "intro": {
     "title": "Des campagnes<br></br>créateurs<br></br><accent>structurées.</accent>",
-    "text": "Une idée juste. Les bons créateurs. Des contenus qui restent. wafia réunit influence, création, production et ads pour faire avancer votre marque.",
+    "text": "Une idée juste. Les bons créateurs. Des contenus qui restent. Influence, création, production, ads : wafia réunit les quatre pour faire avancer votre marque.",
     "seeWork": "Voir nos réalisations",
     "openBook": "Ouvrir le dossier",
     "disciplines": ["Influence", "Création", "Production", "Ads"]
@@ -17,11 +17,11 @@
   "panel": {
     "ariaLabel": "Nos expertises",
     "navAriaLabel": "Chapitres du dossier",
-    "cta": "Construisons votre campagne"
+    "cta": "Parler de votre campagne"
   },
   "bottomLine": {
-    "closed": "VOTRE MARQUE A UNE HISTOIRE. DONNONS-LUI DE L’ÉCHO.",
-    "opened": "UNE ÉQUIPE. DU BRIEF À LA DIFFUSION.",
+    "closed": "VOTRE MARQUE A UNE HISTOIRE. DONNONS‑LUI DE L’ÉCHO.",
+    "opened": "UNE ÉQUIPE. QUATRE MÉTIERS.",
     "discover": "Découvrir",
     "nextChapter": "Chapitre suivant",
     "next": "La suite"
@@ -48,7 +48,7 @@
       "deliverables": [
         "Concept & territoire de campagne",
         "Direction artistique & scripts",
-        "Déclinaisons social-first"
+        "Déclinaisons pensées pour les réseaux"
       ],
       "caption": "Une idée reconnaissable. Des contenus qui ne ressemblent qu’à vous.",
       "footer": "VOTRE SINGULARITÉ. NOTRE POINT DE DÉPART."
@@ -57,7 +57,7 @@
       "service": "Production",
       "headline": ["UN CONTENU.", "PLUSIEURS", "VIES."],
       "promise": "Produisez aujourd’hui ce que vous diffuserez demain.",
-      "body": "Du tournage au dernier export, nous fabriquons des contenus pensés pour vos usages\u00a0: réseaux sociaux, e-commerce, campagnes paid. Les formats et les droits sont cadrés dès le départ.",
+      "body": "Du tournage au dernier export, nous fabriquons des contenus pensés pour vos usages : réseaux sociaux, e-commerce, campagnes publicitaires. Les formats et les droits sont cadrés dès le départ.",
       "deliverables": [
         "Tournage, photo & UGC",
         "Montage & adaptations multiformats",
@@ -70,11 +70,11 @@
       "service": "Ads",
       "headline": ["LA CRÉATION", "ATTIRE.", "LES ADS", "AMPLIFIENT."],
       "promise": "Donnez à vos meilleurs contenus les moyens d’aller plus loin.",
-      "body": "Nous relions création et achat média\u00a0: sélection des contenus, tests d’angles, amplification et optimisation. Votre budget suit ce qui fonctionne, avec une lecture claire des résultats.",
+      "body": "Nous relions création et publicité : sélection des contenus, tests d’angles, amplification et optimisation. Votre budget suit ce qui fonctionne, avec une lecture claire des résultats.",
       "deliverables": [
         "Social ads & creator ads",
         "Tests créatifs & optimisation",
-        "Reporting orienté objectifs"
+        "Bilan orienté objectifs"
       ],
       "caption": "Tester. Comprendre. Amplifier. Et remettre la création au travail.",
       "footer": "L’ATTENTION EST UN DÉBUT. L’ACTION EST L’OBJECTIF."

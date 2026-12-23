@@ -6,22 +6,23 @@
     },
     "brands": {
       "title": "Brand Contact",
-      "description": "Tell us about your creator campaign. Reply within 24 hours."
+      "description": "Tell us about your creator campaign. Reply within 24 hours."
     },
     "talents": {
       "title": "Talent Contact",
-      "description": "Tell us about your career. Reply within 24 hours."
+      "description": "Tell us about your career. Reply within 24 hours."
     }
   },
   "common": {
     "logoAlt": "wafia",
     "homeAriaLabel": "wafia, home",
-    "back": "Back"
+    "back": "Back",
+    "newTab": "new tab"
   },
   "hub": {
     "eyebrow": "Contact",
-    "title": "Let’s talk about your project.",
-    "intro": "A brand campaign or a talent journey: choose your way in, and we’ll get back to you within 24 hours.",
+    "title": "Tell us about your project.",
+    "intro": "A brand campaign or a talent journey: choose your way in, and we’ll get back to you within 24 hours.",
     "brandsCta": "I’m a brand",
     "talentsCta": "I’m a talent"
   },
@@ -29,7 +30,7 @@
     "brands": {
       "eyebrow": "Brand contact",
       "title": "Complete your file.",
-      "intro": "The brief that starts everything: your brand, your contact details, your project. Within 24 hours, you receive an initial scoping.",
+      "intro": "The brief that starts everything: your brand, your contact details, your project. Within 24 hours, you receive an initial scoping.",
       "fields": {
         "company": {
           "label": "Company",
@@ -52,10 +53,10 @@
     "talents": {
       "eyebrow": "Talent contact",
       "title": "Complete your file.",
-      "intro": "Who you are, where to follow you, where you want to go. We’ll get back to you within 24 hours.",
+      "intro": "Who you are, where to follow you, where you want to go. We’ll get back to you within 24 hours.",
       "fields": {
         "name": {
-          "label": "Full name",
+          "label": "Your name",
           "placeholder": "First name Last name"
         },
         "instagram": {
@@ -72,17 +73,28 @@
         }
       }
     },
-    "hint": "20 characters minimum.",
-    "error": "Sending failed. Check your connection, then try again.",
-    "note": "<highlight>Reply within 24 hours.</highlight> One point of contact, not a sales funnel.",
+    "hint": "A few lines are enough (20\u00a0characters\u00a0minimum).",
+    "errors": {
+      "company": "Enter your company name.",
+      "name": "Enter your name.",
+      "instagram": "Enter your Instagram handle.",
+      "email": "Check this address. Example: {example}",
+      "message": "Add a few words (20\u00a0characters\u00a0minimum).",
+      "offline": "No connection. Check your network, then try again.",
+      "timeout": "No answer after 15\u00a0seconds. Try again; if it happens again, write to us at contact@wafia.fr.",
+      "server": "Sending failed on our side. Try again in a moment, or write to us at contact@wafia.fr.",
+      "rateLimit": "Too many attempts in a short time. Try again in a few minutes."
+    },
+    "counter": "{count} of {max} characters",
+    "note": "<highlight>One point of contact.</highlight> Not a sales funnel.",
     "sending": "Sending",
     "submit": "Send your file",
-    "rgpd": "By sending this file, you agree that WAFIA may process your data to answer your request (retained for 3 years). Rights of access, rectification and erasure: contact@wafia.fr. <privacy>Privacy policy</privacy>",
+    "rgpd": "By sending this file, you agree that WAFIA may process your data to answer your request (retained for 3 years). Rights of access, rectification and erasure: contact@wafia.fr. <privacy>Privacy policy</privacy>",
     "success": {
       "eyebrow": "File received",
       "title": "Thank you, we’ve got it.",
-      "text": "We’ll get back to you within 24 hours.",
-      "back": "Back"
+      "text": "We’ll get back to you within 24 hours.",
+      "back": "Back to home"
     }
   }
 }

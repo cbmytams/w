@@ -1,19 +1,19 @@
 .section {
-  --method-paper: #f5f5f2;
-  --method-ink: #19201e;
-  --method-muted: #515650;
-  --method-accent: #c23a1f;
-  --method-rule: #19201e24;
-  --method-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --method-paper: var(--w-ivory);
+  --method-ink: var(--w-ink);
+  --method-muted: var(--w-grey);
+  --method-accent: var(--w-orange-text);
+  --method-rule: var(--w-rule);
+  --method-ease: var(--w-ease);
   background: var(--method-paper);
   color: var(--method-ink);
-  font-family: var(--font-plus-jakarta), sans-serif;
+  font-family: var(--w-font-text);
   letter-spacing: 0;
   scroll-margin-top: var(--site-header-height);
 }
 
 .inner {
-  padding: 36px 6% 42px;
+  padding: var(--w-space-s) var(--w-gutter);
 }
 .header {
   display: flex;
@@ -25,15 +25,13 @@
 .header h2,
 .header p {
   margin: 0;
-  font-size: 12px;
-  line-height: 1.5;
+  font: 500 var(--w-label) / 1.5 var(--w-font-text);
+  letter-spacing: var(--w-label-tracking);
   text-transform: uppercase;
 }
-.header h2 {
-  font-weight: 700;
-}
+
 .header p {
-  font-weight: 500;
+  color: var(--method-muted);
 }
 
 .rail {
@@ -104,17 +102,16 @@
   margin-bottom: 16px;
 }
 .number {
-  color: var(--method-accent);
-  font:
-    600 18px/1 var(--font-outfit),
-    sans-serif;
+  /* Grey, then ink once the step is lit: orange numbers nothing. */
+  color: var(--method-muted);
+  font: 600 var(--w-title-3) / 1 var(--w-font-title);
   font-variant-numeric: tabular-nums;
 }
 .connector {
   display: flex;
   align-items: center;
   flex: 1;
-  color: #777d76;
+  color: var(--w-grey);
 }
 .connector::before {
   content: "";
@@ -126,18 +123,10 @@
 .connector svg {
   flex: 0 0 16px;
   margin-left: -8px;
-  transition: transform 0.4s var(--method-ease);
-}
-@media (hover: hover) {
-  .step:hover .connector svg {
-    transform: translateX(4px);
-  }
 }
 .copy h3 {
   margin: 0 0 8px;
-  font:
-    650 18px/1.2 var(--font-outfit),
-    sans-serif;
+  font: 600 var(--w-title-3) / 1.2 var(--w-font-title);
   /* The font shorthand resets the heading rule of globals.css. */
   font-variant-ligatures: none;
   font-feature-settings:
@@ -154,19 +143,43 @@
   text-wrap: pretty;
 }
 
+/* The row of an ordinary screen: the five titles share one line of the grid and the five
+   texts another, so the texts start level even when a title needs two lines (English,
+   Spanish). */
+@media (min-width: 1100px) {
+  .steps {
+    grid-template-rows: auto auto auto;
+  }
+
+  .step,
+  .stepInner {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+  }
+
+  .copy {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+  }
+}
+
 @media (max-width: 1099px) {
   .rail {
     display: none;
   }
+  /* 7px of room above and below: the dot of the rail is drawn whole at both ends. */
   .trackArea {
-    padding-left: 26px;
+    padding: 7px 0 7px 26px;
+    margin-block: -7px;
     overflow: clip;
   }
   .trackArea::before {
     content: "";
     position: absolute;
-    top: 0;
-    bottom: 0;
+    top: 7px;
+    bottom: 7px;
     left: 15px;
     width: 1px;
     background: var(--method-rule);
@@ -174,8 +187,8 @@
   .railV {
     display: block;
     position: absolute;
-    top: 0;
-    bottom: 0;
+    top: 7px;
+    bottom: 7px;
     left: 14px;
     width: 2px;
   }
@@ -208,10 +221,11 @@
   .stepInner {
     display: grid;
     grid-template-columns: 56px minmax(0, 1fr);
+    align-items: baseline;
   }
   .marker {
-    align-items: flex-start;
-    margin: 2px 0 0;
+    align-items: baseline;
+    margin: 0;
   }
   .connector {
     display: none;
@@ -227,12 +241,13 @@
   }
   .copy p {
     max-width: 360px;
+    font-size: var(--w-text-dense);
   }
 }
 
 @media (max-width: 600px) {
   .inner {
-    padding: 30px 7% 34px;
+    padding: var(--w-space-s) var(--w-gutter);
   }
   .header {
     flex-wrap: wrap;

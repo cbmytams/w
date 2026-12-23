@@ -3,15 +3,15 @@
     "metaTitle": "Erreur | wafia",
     "eyebrow": "Erreur 500",
     "title": "Une erreur est survenue",
-    "description": "Réessayez ou contactez-nous si le problème persiste.",
+    "description": "Le problème vient de notre côté. Réessayez dans un instant.",
     "retry": "Réessayer",
-    "support": "Support"
+    "support": "Nous écrire"
   },
   "notFound": {
-    "metaDescription": "La page demandée n’existe pas. Retrouvez toutes nos ressources sur l’influence marketing.",
+    "metaDescription": "Cette adresse ne mène à aucune page du site wafia.",
     "title": "Page introuvable",
-    "description": "L’URL que vous recherchez semble incorrecte ou la page a été déplacée. Reprenons une connexion plus stable.",
+    "description": "Cette adresse ne mène à aucune page. Elle a peut-être changé, ou contient une faute de frappe.",
     "home": "Retour à l’accueil",
-    "contact": "Contacter l’agence"
+    "contact": "Nous contacter"
   }
 }

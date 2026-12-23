@@ -1,26 +1,31 @@
 .header {
-  --nav-paper: #f5f5f2;
-  --nav-ink: #19201e;
+  --nav-paper: var(--w-ivory);
+  --nav-ink: var(--w-ink);
+  --nav-rule: var(--w-rule);
+  --nav-accent: var(--w-orange-text);
   position: fixed;
   inset: 0 0 auto;
   z-index: 60;
   background: var(--nav-paper);
   color: var(--nav-ink);
-  border-bottom: 1px solid #19201e24;
+  border-bottom: 1px solid var(--nav-rule);
   transition:
-    background-color 240ms,
-    color 240ms,
-    border-color 240ms;
-  font-family: var(--font-plus-jakarta), sans-serif;
+    background-color var(--w-fast) var(--w-ease),
+    color var(--w-fast) var(--w-ease),
+    border-color var(--w-fast) var(--w-ease);
+  font-family: var(--w-font-text);
   letter-spacing: 0;
 }
+
 .header[data-tone="dark"] {
-  --nav-paper: #151716;
-  --nav-ink: #f5f5f2;
-  border-color: #ffffff20;
+  --nav-paper: var(--w-night);
+  --nav-ink: var(--w-ivory);
+  --nav-rule: var(--w-rule-dark);
+  --nav-accent: var(--w-orange-dark);
 }
+
 .inner {
-  width: 88%;
+  width: calc(100% - 2 * var(--w-gutter));
   margin-inline: auto;
   height: 80px;
   display: grid;
@@ -28,11 +33,13 @@
   align-items: center;
   gap: 24px;
 }
+
 .identity {
   display: flex;
   align-items: center;
   gap: 24px;
 }
+
 .logo {
   display: inline-flex;
   align-items: center;
@@ -40,57 +47,73 @@
   min-height: 44px;
   flex: none;
 }
+
+/* The viewBox of the logo keeps 5.09 % of empty space on the left: pull the artwork
+   back so its first letter sits on the column edge. */
 .logo img {
   display: block;
   width: 100%;
   height: auto;
-  /* wafia.svg keeps 5.09% of empty space on its left: align the drawn letters. */
   translate: -5.09% 0;
 }
+
 .header[data-tone="dark"] .logo img {
   filter: invert(1);
 }
+
 .links {
   display: flex;
   align-items: center;
   gap: 28px;
   height: 100%;
 }
+
+/* 44px high, not the whole bar: the focus ring stays inside the bar. */
 .links a {
   position: relative;
   display: flex;
   align-items: center;
-  height: 100%;
-  font-size: 12px;
+  height: 44px;
+  font-size: var(--w-label);
   white-space: nowrap;
 }
+
 .links a::after {
   content: "";
   position: absolute;
-  bottom: 19px;
+  bottom: 1px;
   left: 0;
   right: 0;
   height: 1px;
-  background: #e54c2c;
+  background: var(--nav-accent);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 200ms;
+  transition: transform var(--w-fast) var(--w-ease);
 }
-.links a:hover::after,
+
 .links a[aria-current]::after {
   transform: scaleX(1);
 }
+
+@media (hover: hover) {
+  .links a:hover::after {
+    transform: scaleX(1);
+  }
+}
+
 .end {
   justify-self: end;
   display: flex;
   align-items: center;
   gap: 18px;
 }
+
 .locales,
 .mobileLocales {
   display: flex;
   align-items: center;
 }
+
 .locales a,
 .mobileLocales a {
   display: inline-flex;
@@ -98,51 +121,64 @@
   justify-content: center;
   min-width: 44px;
   min-height: 44px;
-  font-size: 12px;
+  font-size: var(--w-label);
   opacity: 0.7;
-  transition: opacity 180ms;
+  transition: opacity var(--w-fast) var(--w-ease);
 }
-.locales a:hover,
-.mobileLocales a:hover,
+
 .locales a[aria-current="true"],
 .mobileLocales a[aria-current="true"] {
   opacity: 1;
 }
+
+@media (hover: hover) {
+  .locales a:hover,
+  .mobileLocales a:hover {
+    opacity: 1;
+  }
+}
+
+/* After the hover and the current state: the press wins over both. */
+.locales a:active,
+.mobileLocales a:active,
+.locales a[aria-current="true"]:active,
+.mobileLocales a[aria-current="true"]:active {
+  opacity: 0.4;
+}
+
 .locales a[aria-current="true"],
 .mobileLocales a[aria-current="true"] {
   font-weight: 700;
 }
+
 .mobileLocales {
   margin-top: 18px;
 }
+
 .mobileLocales a {
   justify-content: flex-start;
 }
+
+/* The bar keeps a compact version of the main button (44px, the touch minimum),
+   as wide as its label. */
 .contact {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
+  min-width: 0;
   min-height: 44px;
-  background: var(--nav-ink);
-  color: var(--nav-paper);
-  border-radius: 3px;
-  padding: 13px 18px;
-  font-size: 12px;
-  cursor: pointer;
-  transition: opacity 180ms;
+  padding-inline: 18px;
+  gap: 14px;
+  font-size: 14px;
 }
-.contact:hover {
-  opacity: 0.8;
-}
+
 .menuButton {
   display: none;
 }
+
 .header :is(a, button, summary):focus-visible,
 .mobileMenu :is(a, button):focus-visible {
-  outline: 2px solid #e54c2c;
-  outline-offset: 5px;
+  outline: 2px solid var(--nav-accent, var(--w-orange-text));
+  outline-offset: var(--w-focus-offset);
 }
+
 .mobileMenu {
   position: fixed;
   inset: 0;
@@ -151,23 +187,31 @@
   max-height: none;
   width: 100%;
   height: 100dvh;
-  padding: 0 7% 30px;
+  padding: 0 var(--w-gutter) 30px;
   border: 0;
-  background: #f5f5f2;
-  color: #19201e;
-  font-family: var(--font-plus-jakarta), sans-serif;
+  background: var(--w-ivory);
+  color: var(--w-ink);
+  font-family: var(--w-font-text);
   letter-spacing: 0;
 }
+
 .mobileMenu::backdrop {
-  background: #15171699;
+  background: rgb(18 21 19 / 60%);
 }
+
 .mobileTop {
-  height: 80px;
+  /* 72px plus the rule, like the bar it covers: the logo does not move when the menu opens. */
+  box-sizing: content-box;
+  height: 72px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #19201e24;
+  /* The rule runs from edge to edge, like the one of the bar. */
+  margin-inline: calc(-1 * var(--w-gutter));
+  padding-inline: var(--w-gutter);
+  border-bottom: 1px solid var(--w-rule);
 }
+
 .mobileTop button,
 .menuButton {
   width: 44px;
@@ -176,91 +220,126 @@
   justify-content: center;
   cursor: pointer;
 }
+
+/* The strokes of the icon, not its 44px area, end on the page edge: the three bars
+   stop 13px inside their box, the cross 15px. */
+.menuButton {
+  margin-right: -13px;
+}
+
+.mobileTop button {
+  margin-right: -15px;
+}
+
+.mobileTop button {
+  display: flex;
+}
+
 .mobileLabel {
   margin-top: 44px;
   margin-bottom: 22px;
-  font-size: 12px;
-  text-transform: uppercase;
-  color: #666b66;
+  color: var(--w-grey);
 }
+
 .mobileLinks a {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-family: var(--font-outfit), sans-serif;
+  font-family: var(--w-font-title);
   font-size: 29px;
   line-height: 1.2;
   padding: 23px 0;
-  border-bottom: 1px solid #19201e24;
+  border-bottom: 1px solid var(--w-rule);
 }
+
+/* Same width for 01, 02 and 03: the three titles start on one edge. */
 .mobileLinks a span {
-  font:
-    10px var(--font-plus-jakarta),
-    sans-serif;
-  color: #777;
+  flex: none;
+  width: 22px;
+  font: var(--w-number);
+  font-variant-numeric: tabular-nums;
+  color: var(--w-grey);
 }
+
+/* The strokes of the arrow end on the page margin, like the cross above them. */
 .mobileLinks a svg {
   margin-left: auto;
+  margin-right: -5px;
   flex-shrink: 0;
+  transition:
+    transform var(--w-fast) var(--w-ease),
+    opacity var(--w-fast) var(--w-ease);
 }
+
+/* Under a pointer (a narrow window on a computer), the arrow answers as on any link. */
+@media (hover: hover) {
+  .mobileLinks a:hover svg {
+    transform: translateX(3px);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  .mobileLinks a:hover svg {
+    transform: none;
+    opacity: 0.6;
+  }
+}
+
 .mobileContact {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  width: 100%;
   margin-top: 34px;
-  padding: 19px;
-  background: #19201e;
-  color: #fff;
-  font-size: 14px;
 }
+
 @media (max-width: 1000px) {
   .identity {
     gap: 16px;
   }
+
   .links {
     gap: 18px;
   }
+
   .inner {
     gap: 18px;
   }
+
   .contact {
     gap: 12px;
-    padding: 13px;
+    padding-inline: 14px;
   }
 }
-@media (max-width: 850px) {
+
+@media (max-width: 900px) {
   .inner {
-    width: 86%;
     height: 72px;
     grid-template-columns: 1fr auto;
   }
+
   .logo {
     width: 88px;
   }
+
   .links,
   .end {
     display: none;
   }
+
   .menuButton {
     display: flex;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .header,
   .links a::after,
-  .contact {
+  .locales a,
+  .mobileLocales a {
     transition: none;
   }
 }
 
 /* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
-.header[data-tone="dark"],
-.contact,
-.mobileContact {
+.header[data-tone="dark"] {
   --selection-bg: #f5f5f2;
   --selection-ink: #19201e;
-}
-.header[data-tone="dark"] .contact {
-  --selection-bg: #19201e;
-  --selection-ink: #f5f5f2;
 }

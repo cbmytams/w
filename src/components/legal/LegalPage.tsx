@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { localizedPath, pageAlternates } from "@/lib/seo";
 import { ogDefaults } from "@/lib/social-metadata";
 import { siteConfig } from "@/lib/site";
+import { withMailLink } from "@/lib/mail-link";
 import {
   LEGAL_PATHS,
   type LegalBlock,
@@ -50,15 +52,14 @@ export async function LegalPage({
 }) {
   const t = await getTranslations({ locale, namespace: "legal" });
   const doc = t.raw(`documents.${docKey}`) as LegalDocument;
+  const common = await getTranslations({ locale, namespace: "contact" });
+  const newTab = common("common.newTab");
   const isCourtesyTranslation = locale !== routing.defaultLocale;
 
   return (
     <article className={styles.page}>
       {isCourtesyTranslation ? (
-        <p
-          role="note"
-          className="mb-8 text-[13px] text-[color:var(--legal-muted)]"
-        >
+        <p role="note" className={styles.notice}>
           {t("courtesyNotice")}
         </p>
       ) : null}
@@ -67,18 +68,20 @@ export async function LegalPage({
         <h1 className={styles.title}>{doc.title}</h1>
         <p className={styles.lede}>{doc.lede}</p>
         <p className={styles.meta}>
-          <span className={styles.metaDot} aria-hidden="true" />
           {t("page.updated", { date: doc.updatedAt })}
         </p>
       </header>
 
-      <div className={styles.sections}>
-        {doc.sections.map((section) => (
-          <section key={section.title}>
+      <div>
+        {doc.sections.map((section, index) => (
+          <section key={section.title} className={styles.section}>
+            <span className={styles.number} aria-hidden="true">
+              {String(index + 1).padStart(2, "0")}
+            </span>
             <h2 className={styles.sectionTitle}>{section.title}</h2>
             <div className={styles.body}>
               {section.blocks.map((block, index) => (
-                <LegalBlockRenderer key={index} block={block} />
+                <LegalBlockRenderer key={index} block={block} newTab={newTab} />
               ))}
             </div>
           </section>
@@ -88,17 +91,23 @@ export async function LegalPage({
   );
 }
 
-function LegalBlockRenderer({ block }: { block: LegalBlock }) {
+function LegalBlockRenderer({
+  block,
+  newTab,
+}: {
+  block: LegalBlock;
+  newTab: string;
+}) {
   switch (block.type) {
     case "paragraph":
-      return <p className={styles.paragraph}>{block.text}</p>;
+      return <p className={styles.paragraph}>{withMailLink(block.text)}</p>;
 
     case "list":
       return (
         <ul className={styles.list}>
           {block.items.map((item) => (
             <li key={item} className={styles.listItem}>
-              {item}
+              {withMailLink(item)}
             </li>
           ))}
         </ul>
@@ -110,7 +119,7 @@ function LegalBlockRenderer({ block }: { block: LegalBlock }) {
           {block.items.map((fact) => (
             <div key={fact.label} className={styles.fact}>
               <dt className={styles.factLabel}>{fact.label}</dt>
-              <dd className={styles.factValue}>{fact.value}</dd>
+              <dd className={styles.factValue}>{withMailLink(fact.value)}</dd>
             </div>
           ))}
         </dl>
@@ -125,18 +134,25 @@ function LegalBlockRenderer({ block }: { block: LegalBlock }) {
               return (
                 <a
                   key={item.href}
-                  className={styles.link}
+                  className={`w-link ${styles.link}`}
                   href={item.href}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   {item.label}
+                  <ArrowUpRight aria-hidden="true" />
+                  <span className="sr-only"> ({newTab})</span>
                 </a>
               );
             }
             return (
-              <Link key={item.href} className={styles.link} href={item.href}>
+              <Link
+                key={item.href}
+                className={`w-link ${styles.link}`}
+                href={item.href}
+              >
                 {item.label}
+                <ArrowRight aria-hidden="true" />
               </Link>
             );
           })}

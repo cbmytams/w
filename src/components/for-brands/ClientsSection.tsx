@@ -68,13 +68,14 @@ export async function ClientsSection() {
             className={styles.signalArrow}
             aria-hidden="true"
             size={31}
-            strokeWidth={1.35}
+            strokeWidth={1.5}
           />
         </div>
       </header>
 
       <div
         className={clsx(styles.corridor, motionStyles.corridor)}
+        role="group"
         aria-label={t("corridorAriaLabel")}
       >
         <div className={styles.logoRows}>

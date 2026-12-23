@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { MOTION } from "@/lib/motion";
 import styles from "./CtaSection.module.css";
 
 type CtaSectionProps = {
@@ -39,7 +40,7 @@ export function CtaSection({
           animate={reduceMotion ? { opacity: 1, y: 0 } : undefined}
           whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
           viewport={VIEWPORT}
-          transition={{ duration: 0.56, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: MOTION.slow, ease: MOTION.ease }}
         >
           <p className={styles.eyebrow}>{t("eyebrow")}</p>
           <h2 id="brands-cta-title">{t.rich("title", { br: () => <br /> })}</h2>
@@ -52,15 +53,15 @@ export function CtaSection({
           whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
           viewport={VIEWPORT}
           transition={{
-            duration: 0.56,
+            duration: MOTION.slow,
             delay: reduceMotion ? 0 : 0.08,
-            ease: [0.22, 1, 0.36, 1],
+            ease: MOTION.ease,
           }}
         >
           <p>{t("body")}</p>
-          <Link href={estimateHref} className={styles.cta}>
+          <Link href={estimateHref} className="w-button" data-tone="light">
             {t("button")}
-            <ArrowRight aria-hidden="true" size={20} strokeWidth={1.8} />
+            <ArrowRight aria-hidden="true" />
           </Link>
         </motion.aside>
       </div>

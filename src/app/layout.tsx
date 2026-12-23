@@ -102,11 +102,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  colorScheme: "light dark",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b111a" },
-  ],
+  colorScheme: "light",
+  themeColor: "#f5f5f2",
 };
 
 export default async function RootLayout({
@@ -154,10 +151,7 @@ export default async function RootLayout({
             __html: JSON.stringify(getWebsiteSchema(locale)),
           }}
         />
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900"
-        >
+        <a href="#main-content" className="w-skip-link">
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider>

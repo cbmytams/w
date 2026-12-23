@@ -11,6 +11,7 @@ import {
   type BrandTeamProfileCopy,
 } from "@/components/for-brands/brand-team-content";
 import { BrandTeamDrawer } from "@/components/for-brands/BrandTeamDrawer";
+import { MOTION } from "@/lib/motion";
 import styles from "./TeamSectionBrands.module.css";
 
 const VIEWPORT = { once: true, amount: 0.25 } as const;
@@ -26,12 +27,11 @@ export function TeamSectionBrands() {
     <section id="team" className={styles.section} aria-labelledby="team-title">
       <div className={styles.inner}>
         <motion.div
-          className={styles.copy}
           initial={reduceMotion ? false : { opacity: 0, y: 18 }}
           animate={reduceMotion ? { opacity: 1, y: 0 } : undefined}
           whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
           viewport={VIEWPORT}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: MOTION.slow, ease: MOTION.ease }}
         >
           <p className={styles.eyebrow}>{t("section.eyebrow")}</p>
           <h2 id="team-title" className={styles.title}>
@@ -40,17 +40,18 @@ export function TeamSectionBrands() {
           <p className={styles.body}>{t("section.body")}</p>
           <button
             type="button"
-            className={styles.discover}
+            className={`w-link ${styles.discover}`}
             onClick={() => setIsOpen(true)}
             aria-haspopup="dialog"
           >
             {t("section.discover")}
-            <ArrowRight aria-hidden="true" size={18} strokeWidth={1.8} />
+            <ArrowRight aria-hidden="true" />
           </button>
         </motion.div>
 
         <div
           className={styles.portraits}
+          role="group"
           aria-label={t("section.portraitsAria")}
         >
           {BRAND_TEAM_PROFILES.map((profile, index) => (
@@ -64,9 +65,9 @@ export function TeamSectionBrands() {
               whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
               viewport={VIEWPORT}
               transition={{
-                duration: 0.58,
+                duration: MOTION.slow,
                 delay: reduceMotion ? 0 : 0.1 + index * 0.1,
-                ease: [0.22, 1, 0.36, 1],
+                ease: MOTION.ease,
               }}
             >
               <span className={styles.portraitMedia}>
@@ -82,16 +83,6 @@ export function TeamSectionBrands() {
               <span className={styles.role}>{profileCopy[index].role}</span>
             </motion.button>
           ))}
-          <motion.p
-            className={styles.caption}
-            initial={reduceMotion ? false : { opacity: 0 }}
-            animate={reduceMotion ? { opacity: 1 } : undefined}
-            whileInView={reduceMotion ? undefined : { opacity: 1 }}
-            viewport={VIEWPORT}
-            transition={{ duration: 0.5, delay: reduceMotion ? 0 : 0.32 }}
-          >
-            {t("section.caption")}
-          </motion.p>
         </div>
 
         <motion.aside
@@ -104,9 +95,9 @@ export function TeamSectionBrands() {
           }
           viewport={VIEWPORT}
           transition={{
-            duration: 0.62,
+            duration: MOTION.slow,
             delay: reduceMotion ? 0 : 0.24,
-            ease: [0.22, 1, 0.36, 1],
+            ease: MOTION.ease,
           }}
         >
           {t.rich("section.note", br)}

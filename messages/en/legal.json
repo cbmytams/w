@@ -33,10 +33,10 @@
                 },
                 {
                   "label": "Registered office",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve‑le‑Roi, France"
                 },
                 {
-                  "label": "Trade and Companies Register (RCS)",
+                  "label": "Trade and Companies Register\u00a0(RCS)",
                   "value": "Créteil 929 439 735"
                 },
                 {
@@ -75,7 +75,7 @@
                 },
                 {
                   "label": "Address",
-                  "value": "2 rue Kellermann, 59100 Roubaix — France"
+                  "value": "2 rue Kellermann, 59100 Roubaix, France"
                 },
                 {
                   "label": "Phone",
@@ -114,7 +114,7 @@
                 },
                 {
                   "label": "Registered office",
-                  "value": "8 rue Amédée Simon, 94290 Villeneuve-le-Roi — France"
+                  "value": "8 rue Amédée Simon, 94290 Villeneuve‑le‑Roi, France"
                 },
                 {
                   "label": "Contact",
@@ -143,11 +143,11 @@
           ]
         },
         {
-          "title": "Purposes and legal bases",
+          "title": "Purposes and legal\u00a0bases",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Your data is used to respond to your contact or quote request and to review your application (pre-contractual measures, Art. 6(1)(b) GDPR), and to ensure the security of the site (legitimate interest, Art. 6(1)(f) GDPR)."
+              "text": "Your data is used to respond to your contact or quote request and to review your application (pre‑contractual measures, Art.\u00a06(1)(b) GDPR), and to ensure the security of the site (legitimate interest, Art.\u00a06(1)(f) GDPR)."
             }
           ]
         },
@@ -156,7 +156,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Contact data is kept for 3 years from the last exchange, and applications for 2 years. The data is intended for the teams of WAFIA and its subcontractors: OVH (hosting), Sentry (technical error monitoring) and Upstash (form protection). Some of them may be located outside the European Union, under the European Commission’s standard contractual clauses."
+              "text": "Contact data is kept for 3 years from the last exchange, and applications for 2 years. The data is intended for the teams of WAFIA and its subcontractors: OVH (hosting), Sentry (technical error monitoring) and Upstash (form protection). Some of them may be located outside the European Union, under the European Commission’s standard contractual clauses."
             }
           ]
         },
@@ -174,7 +174,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "You may lodge a complaint with the CNIL (the French data protection authority), 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07."
+              "text": "You may lodge a complaint with the CNIL (the French data protection authority), 3\u00a0place de\u00a0Fontenoy, TSA\u00a080715, 75334 Paris Cedex 07."
             }
           ]
         }
@@ -204,9 +204,7 @@
             },
             {
               "type": "list",
-              "items": [
-                "Sentry — technical error detection, session duration."
-              ]
+              "items": ["Sentry: technical error detection, session duration."]
             }
           ]
         },

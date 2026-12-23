@@ -25,26 +25,64 @@ export default function GlobalError({
         <title>wafia</title>
         <meta name="robots" content="noindex, follow" />
       </head>
-      <body className="min-h-screen flex items-center justify-center px-6">
-        <main
-          id="main-content"
-          className="max-w-lg rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm"
-        >
-          <h1 className="text-2xl font-bold">wafia</h1>
-          <p lang="fr" className="mt-3 text-sm text-slate-600">
+      <body
+        style={{
+          margin: 0,
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          padding: "0 7vw",
+          background: "#f5f5f2",
+          color: "#19201e",
+          fontFamily: "system-ui, sans-serif",
+        }}
+      >
+        <main id="main-content" style={{ maxWidth: "34rem" }}>
+          <h1 style={{ margin: 0, fontSize: "2rem", fontWeight: 600 }}>
+            wafia
+          </h1>
+          <p
+            lang="fr"
+            style={{ margin: "1.25rem 0 0", fontSize: "17px", lineHeight: 1.6 }}
+          >
             Une erreur inattendue est survenue. Réessayez ou revenez plus tard.
           </p>
-          <p lang="en" className="mt-2 text-sm text-slate-600">
+          <p
+            lang="en"
+            style={{
+              margin: "0.5rem 0 0",
+              fontSize: "17px",
+              lineHeight: 1.6,
+              color: "#6c706b",
+            }}
+          >
             An unexpected error occurred. Try again or come back later.
           </p>
           {process.env.NODE_ENV !== "production" && (
-            <pre className="mt-4 rounded-lg bg-slate-100 p-3 text-left text-xs text-slate-700 overflow-auto">
+            <pre
+              style={{
+                margin: "1.5rem 0 0",
+                padding: "12px 0",
+                borderTop: "1px solid #19201e24",
+                fontSize: "13px",
+                overflow: "auto",
+              }}
+            >
               {error.message}
             </pre>
           )}
           <button
             onClick={reset}
-            className="mt-6 inline-flex items-center rounded-full bg-black px-5 py-2 text-sm font-semibold text-white"
+            style={{
+              marginTop: "2rem",
+              minHeight: "52px",
+              padding: "0 22px",
+              border: 0,
+              background: "#19201e",
+              color: "#f5f5f2",
+              font: "600 15px/1.2 system-ui, sans-serif",
+              cursor: "pointer",
+            }}
           >
             <span lang="fr">Réessayer</span>
             <span aria-hidden="true">&nbsp;/&nbsp;</span>

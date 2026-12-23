@@ -1,15 +1,15 @@
 .story {
   --font-heading: var(--font-outfit);
-  --book-paper: #f5f5f2;
-  --book-ink: #19201e;
-  --book-accent: #f45a32;
-  --book-white: #f5f5ef;
-  --book-muted: #b6bbb5;
+  --book-paper: var(--w-ivory);
+  --book-ink: var(--w-ink);
+  --book-accent: var(--w-orange-dark);
+  --book-white: var(--w-ivory);
+  --book-muted: var(--w-grey-light);
   position: relative;
   height: 480svh;
   color: var(--book-ink);
   letter-spacing: 0;
-  font-family: var(--font-plus-jakarta), sans-serif;
+  font-family: var(--w-font-text);
 }
 .stage {
   position: sticky;
@@ -27,12 +27,12 @@
   display: block;
   width: 100%;
   height: 100%;
-  transition: opacity 500ms ease;
+  transition: opacity var(--w-slow) var(--w-ease);
 }
 .intro {
   position: absolute;
   z-index: 2;
-  left: 6%;
+  left: var(--w-gutter);
   top: 16%;
   width: 42%;
   max-width: 620px;
@@ -47,81 +47,66 @@
   margin: 0 0 28px;
 }
 .intro h1 span {
-  color: #c94426;
+  color: var(--w-orange);
 }
 .intro p {
   font-size: 17px;
   line-height: 1.8;
   max-width: 440px;
-  color: #505953;
+  color: var(--w-ink);
 }
 .actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 24px 32px;
   margin-top: 30px;
 }
 .primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  min-height: 44px;
-  background: var(--book-ink);
-  color: var(--book-white);
-  padding: 16px 20px;
-  font-size: 13px;
-  border-radius: 4px;
-  transition: background 180ms;
-}
-.primary:hover {
-  background: #35433c;
+  flex: none;
 }
 .textButton {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  font-size: 12px;
-  cursor: pointer;
-  padding: 10px 0;
-  border-bottom: 1px solid #a0a6a0;
+  flex: none;
 }
 .disciplines {
   margin-top: 45px;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  font-size: 12px;
-  color: #535e57;
+  font-size: var(--w-label);
+  color: var(--w-ink);
 }
 .disciplines span {
-  color: #90978f;
+  color: var(--w-grey);
 }
 .coverNote {
   position: absolute;
   bottom: 15%;
-  left: 6%;
+  left: var(--w-gutter);
   display: flex;
   gap: 24px;
   align-items: baseline;
-  font-size: 12px;
-  color: #535e57;
+  font-size: var(--w-label);
+  color: var(--w-grey);
 }
 .coverNote span:first-child {
   color: var(--book-ink);
-  font-weight: 600;
+  font-weight: 500;
+  letter-spacing: var(--w-label-tracking);
 }
 .bookHeader {
+  /* Same width for every digit: the rule beside « 01 / 04 » keeps its length. */
+  font-variant-numeric: tabular-nums;
   position: absolute;
   top: 17%;
-  left: 6%;
-  right: 6%;
+  left: var(--w-gutter);
+  right: var(--w-gutter);
   display: flex;
   gap: 32px;
   align-items: center;
-  font-size: 12px;
+  font-size: var(--w-label);
+  font-weight: 500;
+  letter-spacing: var(--w-label-tracking);
   text-transform: uppercase;
   color: var(--book-white);
 }
@@ -130,7 +115,7 @@
 }
 .bookHeader > div {
   height: 1px;
-  background: #4e534d;
+  background: var(--w-rule-dark);
   flex: 1;
 }
 .bookHeader i {
@@ -145,7 +130,7 @@
 }
 .chapterPanel {
   position: absolute;
-  right: 6%;
+  right: var(--w-gutter);
   width: 24%;
   top: 26%;
   bottom: calc(5% + 76px);
@@ -164,9 +149,9 @@
   gap: 10px;
   align-items: center;
   min-height: 44px;
-  border-bottom: 1px solid #434a42;
+  border-bottom: 1px solid var(--w-rule-dark);
   padding: 13px 0;
-  font-size: 12px;
+  font-size: var(--w-label);
   text-align: left;
   cursor: pointer;
   color: var(--book-muted);
@@ -176,11 +161,22 @@
   opacity: 0;
 }
 .chapterNav button span {
-  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  font-size: var(--w-label);
 }
-.chapterNav button[aria-current],
-.chapterNav button:hover {
-  color: var(--book-accent);
+/* The current chapter is the bright one, with a heavier rule: orange numbers nothing. */
+.chapterNav button[aria-current] {
+  color: var(--book-white);
+}
+
+@media (hover: hover) {
+  .chapterNav button:hover {
+    color: var(--book-white);
+  }
+}
+.chapterNav button[aria-current] {
+  border-bottom-color: var(--book-white);
+  box-shadow: 0 1px 0 var(--book-white);
 }
 .chapterNav button[aria-current] svg {
   opacity: 1;
@@ -193,13 +189,13 @@
   opacity: 0;
   visibility: hidden;
   transition:
-    opacity 180ms,
-    visibility 0s 180ms;
+    opacity var(--w-fast) var(--w-ease),
+    visibility 0s var(--w-fast);
 }
 .pitch[data-active="true"] {
   opacity: 1;
   visibility: visible;
-  transition: opacity 180ms 60ms;
+  transition: opacity var(--w-fast) var(--w-ease) 60ms;
 }
 .pitch h2 {
   font-family: var(--font-heading);
@@ -212,8 +208,8 @@
 }
 .pitch p {
   color: var(--book-muted);
-  font-size: 12px;
-  line-height: 1.8;
+  font-size: 14px;
+  line-height: 1.65;
 }
 .pitch ul {
   margin-top: 20px;
@@ -221,9 +217,9 @@
   list-style: none;
 }
 .pitch li {
-  font-size: 12px;
+  font-size: 14px;
   padding: 7px 0;
-  color: #d7dcd5;
+  color: var(--w-ivory);
 }
 .pitch li::before {
   content: "+";
@@ -238,23 +234,39 @@
   margin-top: auto;
   margin-bottom: 26px;
   padding-top: 20px;
-  font-size: 12px;
+  font-size: 14px;
+  font-weight: 500;
 }
-.chapterCta:hover {
-  color: var(--book-accent);
+/* The two links of the scene are an arrow after a few words, without a rule: under the
+   pointer the arrow moves, as on every action link. */
+.chapterCta svg,
+.bottomLine button svg {
+  transition: transform var(--w-fast) var(--w-ease);
+}
+
+@media (hover: hover) {
+  .chapterCta:hover svg {
+    transform: translateX(3px);
+  }
+
+  .bottomLine button:hover svg {
+    transform: translateY(3px);
+  }
 }
 .bottomLine {
   position: absolute;
   bottom: 5%;
-  left: 6%;
-  right: 6%;
+  left: var(--w-gutter);
+  right: var(--w-gutter);
   padding-top: 20px;
-  border-top: 1px solid #b8beb6;
+  border-top: 1px solid var(--w-rule);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  font-size: 12px;
+  font-size: var(--w-label);
+  font-weight: 500;
+  letter-spacing: 0.04em;
 }
 .bottomLine button {
   display: inline-flex;
@@ -262,16 +274,25 @@
   align-items: center;
   min-height: 44px;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 14px;
+  letter-spacing: 0;
   padding: 8px 0;
+}
+/* The strokes of the arrow, not its box, end on the page margin. */
+.bottomLine button svg {
+  margin-right: -3px;
 }
 .stage[data-open="true"] .bottomLine {
   color: var(--book-muted);
-  border-color: #444b43;
+  border-color: var(--w-rule-dark);
 }
+/* The ring follows the surface: text orange on the ivory opening, dark orange once the book is open. */
 .story :is(a, button):focus-visible {
-  outline: 2px solid var(--book-accent);
-  outline-offset: 5px;
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
+}
+.stage[data-open="true"] :is(a, button):focus-visible {
+  outline-color: var(--book-accent);
 }
 .fallback {
   position: absolute;
@@ -279,13 +300,12 @@
   left: 54%;
   width: 29%;
   aspect-ratio: 3 / 4;
-  background: #1b201d;
-  color: #f5f5ef;
+  background: var(--w-night);
+  color: var(--w-ivory);
   padding: 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 14px 22px 30px #0002;
   font-size: 15px;
 }
 .fallback img {
@@ -316,8 +336,8 @@
     font-size: 14px;
   }
   .chapterPanel {
-    right: 4%;
-    width: 28%;
+    right: var(--w-gutter);
+    width: 27%;
   }
   .pitch h2 {
     font-size: 25px;
@@ -442,7 +462,7 @@
     height: 500svh;
   }
   .intro {
-    left: 7%;
+    left: var(--w-gutter);
     top: clamp(96px, 11svh, 122px);
     width: 86%;
     max-width: none;
@@ -453,29 +473,19 @@
     margin-bottom: 15px;
   }
   .intro p {
-    font-size: 13px;
-    line-height: 1.65;
-    max-width: 380px;
+    font-size: var(--w-text);
+    line-height: 1.5;
+    max-width: 440px;
   }
+  /* One action per line: a full-width button, then the text link. Neither label wraps. */
   .actions {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(128px, 0.72fr);
-    align-items: end;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: nowrap;
     margin-top: 18px;
-    gap: 18px;
+    gap: 14px;
   }
-  .primary {
-    width: 100%;
-    justify-content: space-between;
-    padding: 13px 15px;
-    font-size: 12px;
-    gap: 12px;
-  }
-  .textButton {
-    justify-content: space-between;
-    width: 100%;
-    padding: 12px 0 13px;
-  }
+
   .disciplines {
     margin-top: 20px;
     line-height: 1.4;
@@ -483,8 +493,8 @@
   }
   .coverNote {
     bottom: 14%;
-    left: 7%;
-    right: 7%;
+    left: var(--w-gutter);
+    right: var(--w-gutter);
     display: grid;
     grid-template-columns: max-content minmax(36px, 1fr) max-content;
     gap: 10px;
@@ -496,26 +506,26 @@
     grid-column: 2;
     grid-row: 1;
     height: 1px;
-    background: #aeb4ac;
+    background: var(--w-rule);
   }
   .coverNote span:first-child {
     grid-column: 1;
   }
   .coverNote span:last-child {
     grid-column: 3;
-    color: #535e57;
+    color: var(--w-grey);
   }
   .bookHeader {
     top: max(12.5%, 80px);
-    left: 7%;
-    right: 7%;
+    left: var(--w-gutter);
+    right: var(--w-gutter);
     gap: 15px;
   }
   .dock {
     position: absolute;
     z-index: 1;
-    left: 7%;
-    right: 7%;
+    left: var(--w-gutter);
+    right: var(--w-gutter);
     bottom: max(16px, 2.4svh);
     display: flex;
     flex-direction: column;
@@ -531,7 +541,7 @@
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0 14px;
-    margin-bottom: 10px;
+    margin-bottom: 16px;
   }
   .chapterNav button {
     min-width: 44px;
@@ -550,6 +560,7 @@
     max-width: 450px;
   }
   .pitch p {
+    font-size: 15px;
     line-height: 1.55;
   }
   .pitch ul {
@@ -558,6 +569,7 @@
   .chapterCta {
     margin: 2px 0 0;
     padding-top: 0;
+    font-size: 15px;
   }
   .bottomLine {
     padding-top: 10px;
@@ -567,24 +579,40 @@
   }
   .bottomLine > span {
     max-width: 210px;
+    text-wrap: balance;
   }
   .bottomLine button {
     white-space: nowrap;
+    font-size: 15px;
   }
   .fallback {
     top: 56%;
     left: 34%;
     width: 32%;
     padding: 14px;
-    font-size: 12px;
+    font-size: var(--w-label);
   }
   .fallback img {
     width: 80%;
   }
 }
+/* From 600px wide the closing line has room for its sentence on one line. */
+@media (min-width: 600px) and (max-width: 768px) and (orientation: portrait) {
+  .bottomLine > span {
+    max-width: none;
+  }
+}
 @media (max-width: 768px) and (orientation: portrait) and (max-height: 700px) {
   .disciplines {
     display: none;
+  }
+  /* Short phones: the chapter text keeps 14px so that it never touches its link,
+     and the opening paragraph 15px so that the book keeps its place. */
+  .pitch p {
+    font-size: 14px;
+  }
+  .intro p {
+    font-size: 15px;
   }
 }
 @media (max-width: 768px) and (orientation: portrait) and (max-height: 640px) {
@@ -603,19 +631,28 @@
   .intro h1 {
     font-size: 36px;
   }
-  .primary {
-    padding: 11px;
-  }
-  .actions {
-    gap: 10px;
-  }
   .pitch h2 {
     font-size: 22px;
   }
 }
+/* From 701px the button is no longer full width (see .w-button): the link goes back
+   beside it, as on a desk screen. */
+@media (min-width: 701px) and (max-width: 768px) and (orientation: portrait) {
+  .actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .story * {
     scroll-behavior: auto;
+  }
+
+  .chapterCta svg,
+  .bottomLine button svg {
+    transition: none;
   }
   .pitch,
   .pitch[data-active="true"] {
@@ -624,8 +661,16 @@
 }
 
 /* Selected text (see ::selection in globals.css): dark surfaces flip the pair. */
-.stage[data-open="true"],
-.primary {
+.stage[data-open="true"] {
   --selection-bg: #f5f5f2;
   --selection-ink: #19201e;
+}
+
+/* No sliding arrow when motion is reduced: under the pointer it dims instead. */
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  .chapterCta:hover svg,
+  .bottomLine button:hover svg {
+    transform: none;
+    opacity: 0.6;
+  }
 }

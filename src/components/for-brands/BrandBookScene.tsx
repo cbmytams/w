@@ -347,7 +347,7 @@ export default function BrandBookScene({
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
       renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.shadowMap.type = THREE.PCFShadowMap;
       renderer.domElement.style.opacity = "0";
       container.appendChild(renderer.domElement);
       // Heavy setup is split by yields so no single task blocks input for long.
@@ -384,6 +384,8 @@ export default function BrandBookScene({
       });
       key.shadow.bias = -0.001;
       key.shadow.normalBias = 0.014;
+      // A wide filter: the shadow under the book has a soft edge, not a cut-out shape.
+      key.shadow.radius = 7;
       scene.add(key);
       const rim = new THREE.DirectionalLight(0xf1f5ff, 1.3);
       rim.position.set(3, -1, 3);

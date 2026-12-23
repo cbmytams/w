@@ -1,33 +1,52 @@
 .case {
-  --basic-paper: #f5f5f2;
-  --basic-ink: #19201e;
-  --basic-muted: #6c706b;
-  --basic-rule: #19201e24;
-  --basic-accent: #c94426;
+  --basic-paper: var(--w-ivory);
+  --basic-ink: var(--w-ink);
+  --basic-muted: var(--w-grey);
+  --basic-rule: var(--w-rule);
+  --basic-accent: var(--w-orange);
+  /* The block is light inside a dark section: the focus ring of that section follows. */
+  --case-accent: var(--w-orange-text);
   background: var(--basic-paper);
   color: var(--basic-ink);
-  padding: 34px 6% 38px;
+  padding: var(--w-space-s) var(--w-gutter);
   border-bottom: 1px solid var(--basic-rule);
-  font-family: var(--font-plus-jakarta), sans-serif;
+  font-family: var(--w-font-text);
   letter-spacing: 0;
 }
 
 .kicker {
   display: grid;
-  grid-template-columns: auto minmax(80px, 1fr) auto;
+  grid-template-columns: auto minmax(80px, 1fr) auto auto;
   gap: 26px;
   align-items: center;
-  margin-bottom: 36px;
+  margin-bottom: 28px;
   color: var(--basic-muted);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.18em;
+  font: 500 var(--w-label) / 1.3 var(--w-font-text);
+  letter-spacing: var(--w-label-tracking);
   text-transform: uppercase;
+}
+
+.kicker > span:first-child {
+  color: var(--basic-ink);
 }
 
 .kicker i {
   height: 1px;
   background: var(--basic-rule);
+}
+
+/* Pause or play for the clips (the only moving content the visitor did not start). */
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  /* The two bars of the icon end on the page margin (4px inside their box). Above and below,
+     the button gives back its height: the row is as high as its label, like the header of
+     the method. */
+  margin: -13px -16px -13px -14px;
+  color: var(--basic-ink);
+  cursor: pointer;
 }
 
 .layout {
@@ -45,7 +64,6 @@
   position: relative;
   width: min(360px, 100%);
   height: clamp(82px, 7.8vw, 118px);
-  filter: drop-shadow(0 14px 26px #c9442614);
 }
 
 .brandLogo img {
@@ -53,63 +71,34 @@
   object-position: left center;
 }
 
-.client {
-  margin: 0;
-  color: var(--basic-accent);
-  font-size: clamp(54px, 6vw, 98px);
-  font-weight: 700;
-  line-height: 0.86;
-  letter-spacing: 0;
-}
-
-.mark {
-  display: block;
-  width: 64px;
-  height: 5px;
-  margin: 22px 0 28px;
-  background: var(--basic-accent);
-}
-
 .title {
-  max-width: 390px;
-  margin: 0;
-  font-family: var(--font-outfit), sans-serif;
+  max-width: 420px;
+  margin: 26px 0 0;
+  text-wrap: pretty;
+  font: 600 var(--w-title-1) / 1.08 var(--w-font-title);
   font-variant-ligatures: none;
   font-feature-settings:
     "liga" 0,
     "calt" 0;
-  font-size: clamp(30px, 3.2vw, 46px);
-  font-weight: 700;
-  line-height: 1.08;
+}
+
+.title:lang(zh) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* Spanish: "Diez creadores," misses the column by one pixel at full size and leaves
+   "Diez" alone on its line. */
+.title:lang(es) {
+  font-size: calc(var(--w-title-1) * 0.92);
 }
 
 .description {
-  max-width: 395px;
+  max-width: 420px;
   margin: 22px 0 28px;
   color: var(--basic-muted);
-  font-size: clamp(14px, 1.15vw, 17px);
-  line-height: 1.55;
-}
-
-.cta {
-  display: inline-flex;
-  min-height: 54px;
-  align-items: center;
-  gap: 18px;
-  background: var(--basic-ink);
-  color: var(--basic-paper);
-  padding: 0 26px;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition:
-    transform 180ms ease,
-    background 180ms ease;
-}
-
-.cta:hover {
-  background: #0d100e;
-  transform: translateY(-1px);
+  font-size: var(--w-text);
+  line-height: var(--w-leading);
 }
 
 .previewRail {
@@ -119,30 +108,33 @@
   min-width: 0;
 }
 
+/* A grid item with an aspect ratio and a min-height is sized from its height unless it
+   is stretched: without this the four tiles are wider than their columns and overlap. */
 .previewCard {
   position: relative;
   display: block;
-  /* Keep each card inside its column: with an aspect ratio, the min-height
-     would otherwise widen it past the track. */
   justify-self: stretch;
   aspect-ratio: 9 / 16;
   min-height: 390px;
   overflow: hidden;
-  background: #111411;
-  color: white;
+  background: var(--w-night);
+  color: var(--w-ivory);
   isolation: isolate;
-  box-shadow: 0 22px 50px #19201e18;
 }
 
+/* Readable shadow under the text laid over the clip (charter, section 6). */
 .previewCard::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background:
-    linear-gradient(180deg, #0000003a 0%, transparent 34%, #000000d9 100%),
-    linear-gradient(90deg, transparent 0%, #c944261f 100%);
+  background: linear-gradient(
+    180deg,
+    rgb(18 21 19 / 34%) 0%,
+    transparent 30%,
+    rgb(18 21 19 / 86%) 100%
+  );
 }
 
 .video {
@@ -155,39 +147,39 @@
   filter: saturate(0.92) contrast(1.04);
 }
 
-.duration,
-.more,
+.external,
 .creator {
   position: absolute;
   z-index: 2;
 }
 
-.duration {
-  top: 16px;
-  left: 16px;
-  font-size: 14px;
-  font-weight: 700;
-  color: #ffffffd8;
+/* The whole tile opens the creator's TikTok profile in a new tab. The arrow sits on
+   a night square: it stays readable whatever the clip shows behind it. */
+.external {
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: var(--w-night);
 }
 
-.more {
-  top: 14px;
-  right: 16px;
-  color: #ffffffcf;
-  letter-spacing: 0.08em;
-}
-.more::before {
-  content: "•••";
+.external svg {
+  transition: transform var(--w-fast) var(--w-ease);
 }
 
+/* Room for a follower count on two lines, aligned from the top: "TikTok" sits on
+   the same line in the four tiles whether the count below wraps or not. */
 .creator {
   left: 10px;
   right: 10px;
-  bottom: 12px;
+  bottom: 10px;
   display: grid;
   grid-template-columns: 38px minmax(0, 1fr);
   gap: 8px;
-  align-items: center;
+  align-items: start;
+  min-height: 48px;
 }
 
 .avatar {
@@ -196,10 +188,9 @@
   width: 38px;
   height: 38px;
   overflow: hidden;
-  border: 1px solid #ffffff8f;
-  border-radius: 999px;
-  background: #f4f1e8;
-  box-shadow: 0 10px 22px #0000004a;
+  border: 1px solid rgb(245 245 242 / 56%);
+  border-radius: 50%;
+  background: var(--w-ivory);
 }
 
 .avatar img {
@@ -211,10 +202,12 @@
 .platform {
   display: flex;
   min-width: 0;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
+  padding-top: 2px;
 }
 
+/* TikTok's own two-colour offset, part of its mark. */
 .platform svg {
   flex: 0 0 auto;
   width: 20px;
@@ -225,27 +218,29 @@
 .platform span {
   display: grid;
   min-width: 0;
-  gap: 1px;
+  gap: 2px;
 }
 
 .platform strong,
 .platform em {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
   font-style: normal;
-  line-height: 1.05;
+  line-height: 1.15;
 }
 
 .platform strong {
-  font-size: 13px;
-  font-weight: 800;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
+/* The follower count is the fact of the tile: on a narrow tile it takes a second
+   line, it is never cut. */
 .platform em {
-  font-size: 12px;
-  letter-spacing: 0.02em;
-  color: #ffffffcf;
+  font-size: var(--w-label);
+  opacity: 0.82;
+  text-wrap: balance;
 }
 
 .footer {
@@ -253,20 +248,18 @@
   grid-template-columns: repeat(4, auto) minmax(0, 1fr);
   gap: 18px;
   align-items: center;
-  margin-top: 34px;
+  margin-top: var(--w-space-s);
   padding-top: 20px;
   border-top: 1px solid var(--basic-rule);
   color: var(--basic-muted);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
+  font: 500 var(--w-label) / 1.3 var(--w-font-text);
+  letter-spacing: var(--w-label-tracking);
   text-transform: uppercase;
 }
 
 .footer span + span::before {
   content: "/";
   margin-right: 18px;
-  color: #19201e73;
 }
 
 .footer small {
@@ -276,15 +269,17 @@
 }
 
 .case :is(a, button):focus-visible {
-  outline: 2px solid var(--basic-accent);
-  outline-offset: 5px;
+  outline: 2px solid var(--w-orange-text);
+  outline-offset: var(--w-focus-offset);
+}
+
+@media (hover: hover) {
+  .previewCard:hover .external svg {
+    transform: translate(2px, -2px);
+  }
 }
 
 @media (max-width: 1180px) {
-  .case {
-    padding-inline: 5%;
-  }
-
   .layout {
     grid-template-columns: 1fr;
   }
@@ -301,21 +296,20 @@
     grid-column: 2;
   }
 
+  .copy .cta {
+    justify-self: start;
+  }
+
   .previewCard {
     min-height: 360px;
   }
 }
 
 @media (max-width: 760px) {
-  .case {
-    padding: 28px 7% 32px;
-  }
-
   .kicker {
-    grid-template-columns: auto minmax(40px, 1fr) auto;
+    grid-template-columns: auto minmax(24px, 1fr) auto auto;
     gap: 12px;
-    margin-bottom: 28px;
-    font-size: 12px;
+    margin-bottom: 24px;
   }
 
   .layout,
@@ -328,34 +322,25 @@
     height: 74px;
   }
 
-  .mark {
-    width: 48px;
-    height: 4px;
-    margin: 17px 0 20px;
-  }
-
   .title {
-    font-size: 31px;
+    margin-top: 18px;
   }
 
   .description {
     margin-block: 17px 22px;
-    font-size: 13px;
   }
 
-  .cta {
-    min-height: 50px;
-    padding-inline: 20px;
-    font-size: 13px;
-  }
-
+  /* The strip bleeds to both screen edges; its first tile starts on the page gutter,
+     and scroll snapping keeps that gutter (scroll-padding). */
   .previewRail {
     display: flex;
     gap: 9px;
-    margin: 28px -7vw 0;
-    padding: 0 7vw 4px;
+    /* 6px above and below: the strip clips what leaves it, the focus ring included. */
+    margin: 22px calc(-1 * var(--w-gutter)) 0;
+    padding: 6px var(--w-gutter);
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--w-gutter);
     scrollbar-width: none;
   }
 
@@ -369,43 +354,42 @@
     scroll-snap-align: start;
   }
 
+  /* The four trades wrap when the screen is narrow: the slash then closes a line
+     instead of opening the next one. */
   .footer {
-    grid-template-columns: repeat(4, auto);
-    gap: 9px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 9px;
     margin-top: 24px;
-    font-size: 12px;
+    letter-spacing: 0.04em;
   }
 
   .footer span + span::before {
-    margin-right: 9px;
+    content: none;
+  }
+
+  .footer span:not(:last-of-type)::after {
+    content: "/";
+    margin-left: 9px;
   }
 
   .footer small {
-    grid-column: 1 / -1;
-    justify-self: start;
+    flex-basis: 100%;
     margin-top: 8px;
   }
 }
 
-@media (max-width: 420px) {
-  .kicker {
-    letter-spacing: 0.12em;
-  }
-
-  .platform strong {
-    font-size: 13px;
-  }
-
-  .platform em {
-    font-size: 12px;
+@media (prefers-reduced-motion: reduce) {
+  .external svg {
+    transition: none;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .cta,
-  .video {
-    transition: none;
+/* No sliding arrow when motion is reduced: under the pointer it dims instead. */
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  .previewCard:hover .external svg {
     transform: none;
+    opacity: 0.6;
   }
 }
 
@@ -414,8 +398,8 @@
   --selection-bg: #19201e;
   --selection-ink: #f5f5f2;
 }
-.previewCard,
-.cta {
+
+.previewCard {
   --selection-bg: #f5f5f2;
   --selection-ink: #19201e;
 }
